@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Axes Bench — Counterform</title>
+<meta name="description" content="Drive five axes in one live Recursive specimen: slant, weight, casual, cursive and monospace. Plus the five registered OpenType axes and how to use them in CSS.">
+<meta name="theme-color" content="#f7f4ee" id="metaTheme">
+<script>
+(function(){var r=document.documentElement;r.classList.add('js');var t=null;try{t=localStorage.getItem('counterform-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}r.dataset.theme=t;var m=document.getElementById('metaTheme');if(m)m.setAttribute('content',t==='dark'?'#0b0b0a':'#f7f4ee');})();
+</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Counterform">
+<meta property="og:title" content="Counterform — Five dials. One file.">
+<meta property="og:description" content="A live five-axis bench in Recursive, the registered OpenType axes, and copyable CSS.">
+<meta property="og:image" content="assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Counterform — Five dials. One file.">
+<meta name="twitter:description" content="A live five-axis bench in Recursive, the registered OpenType axes, and copyable CSS.">
+<meta name="twitter:image" content="assets/img/og.png">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/home.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/more.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="head-inner">
+    <a class="brand" href="index.html" aria-label="Counterform — home">
+      <span class="brand-glyph" aria-hidden="true">Aa</span>
+      <span class="brand-word">Counterform<small>Variable type field guide</small></span>
+    </a>
+    <nav class="nav-pills" aria-label="Primary">
+      <a href="index.html">Specimen</a>
+      <a href="axes.html" aria-current="page">Axes</a>
+      <a href="reading.html">Reading</a>
+      <a href="history.html">History</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="head-actions">
+      <a class="head-ig" href="https://instagram.com/ngixiw" target="_blank" rel="noopener" aria-label="txiaiw on Instagram, @ngixiw (opens in a new tab)">@ngixiw <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <a class="btn btn--accent btn--wa-head" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%27m%20reading%20Counterform%20and%20have%20a%20question." target="_blank" rel="noopener" aria-label="Chat with txiaiw on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>WhatsApp</span></a>
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch theme">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.4 14.2A8.5 8.5 0 0 1 9.8 3.6 8.5 8.5 0 1 0 20.4 14.2Z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile" hidden>
+    <a href="index.html">Specimen <span aria-hidden="true">01</span></a>
+      <a href="axes.html" aria-current="page">Axes <span aria-hidden="true">02</span></a>
+      <a href="reading.html">Reading <span aria-hidden="true">03</span></a>
+      <a href="history.html">History <span aria-hidden="true">04</span></a>
+      <a href="contact.html">Contact <span aria-hidden="true">05</span></a>
+    <div class="mobile-nav-meta">
+      <a href="https://instagram.com/ngixiw" target="_blank" rel="noopener" aria-label="txiaiw on Instagram, @ngixiw (opens in a new tab)"><span>Instagram</span><span>@ngixiw ↗</span></a>
+    </div>
+  </nav>
+  <div class="read-progress" id="readProgress" aria-hidden="true"></div>
+</header>
+<main id="main">
+
+  <section class="page-hero" aria-labelledby="axes-title">
+    <div class="container">
+      <div class="page-hero-top reveal">
+        <p class="eyebrow">02 — Axes bench</p>
+        <div class="hero-tags">
+          <span class="pill pill--soft">5 sliders</span>
+          <span class="pill">Recursive</span>
+          <span class="pill">OpenType 1.8</span>
+        </div>
+      </div>
+      <h1 class="page-title reveal" id="axes-title" data-delay="0.05">Five dials.<br><em>One file.</em></h1>
+      <div class="page-lede reveal" data-delay="0.1">
+        <p>Every variable font is a small design space. An <strong>axis</strong> is one direction through it — weight, width, slant, optical size, or something the designer invented. Turn the dials below and one Recursive file moves through five of them at once.</p>
+        <a class="btn btn--ghost btn--sm" href="#registered">Meet the registered axes
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--flush-top" aria-labelledby="bench-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">The live bench</p>
+          <h2 class="h2" id="bench-heading">One phrase. <em>Five dials.</em></h2>
+        </div>
+        <p class="section-note">Slant and weight are registered axes. CASL, CRSV and MONO are custom axes designed into Recursive. Edit the phrase, push a slider, and watch the CSS follow.</p>
+      </div>
+
+      <div class="axis-panel range-dark reveal" id="axisPanel">
+        <div class="axis-panel-bar">
+          <span class="lab-file">recursive.woff2</span>
+          <div class="axis-tags" aria-hidden="true">
+            <span>slnt</span><span>wght</span><span>CASL</span><span>CRSV</span><span>MONO</span>
+          </div>
+          <button class="mini-btn" type="button" id="axisReset">Reset</button>
+        </div>
+
+        <div class="axis-panel-body">
+          <div class="axis-stage">
+            <span class="axis-watermark" aria-hidden="true">R</span>
+            <div class="axis-stage-meta">
+              <span id="axisMode">Linear · Proportional</span>
+              <span>Recursive · Editable</span>
+            </div>
+            <div class="axis-text" id="axisText" contenteditable="true" role="textbox" aria-label="Editable Recursive specimen" aria-multiline="false" spellcheck="false">Variable, not multiple.</div>
+            <p class="lab-hint">Select the phrase and type your own. Press Enter when you are done.</p>
+          </div>
+
+          <div class="axis-controls">
+            <div class="control">
+              <div class="control-head">
+                <label for="axisSlnt">Slant <code>slnt</code></label>
+                <output id="axisSlntOut" for="axisSlnt">-6</output>
+              </div>
+              <input type="range" id="axisSlnt" min="-15" max="0" step="1" value="-6">
+              <div class="range-ends"><span>-15 · Leaning</span><span>0 · Upright</span></div>
+            </div>
+
+            <div class="control">
+              <div class="control-head">
+                <label for="axisWght">Weight <code>wght</code></label>
+                <output id="axisWghtOut" for="axisWght">620</output>
+              </div>
+              <input type="range" id="axisWght" min="300" max="1000" step="1" value="620">
+              <div class="range-ends"><span>300 · Light</span><span>1000 · Heavy</span></div>
+            </div>
+
+            <div class="control">
+              <div class="control-head">
+                <label for="axisCasl">Casual <code>CASL</code></label>
+                <output id="axisCaslOut" for="axisCasl">0.35</output>
+              </div>
+              <input type="range" id="axisCasl" min="0" max="1" step="0.01" value="0.35">
+              <div class="range-ends"><span>0 · Linear</span><span>1 · Casual</span></div>
+            </div>
+
+            <div class="control">
+              <div class="control-head">
+                <label for="axisCrsv">Cursive <code>CRSV</code></label>
+                <output id="axisCrsvOut" for="axisCrsv">0.5</output>
+              </div>
+              <input type="range" id="axisCrsv" min="0" max="1" step="0.1" value="0.5">
+              <div class="range-ends"><span>0 · Roman forms</span><span>1 · Cursive forms</span></div>
+            </div>
+
+            <div class="control">
+              <div class="control-head">
+                <label for="axisMono">Monospace <code>MONO</code></label>
+                <output id="axisMonoOut" for="axisMono">0.00</output>
+              </div>
+              <input type="range" id="axisMono" min="0" max="1" step="0.01" value="0">
+              <div class="range-ends"><span>0 · Proportional</span><span>1 · Monospace</span></div>
+            </div>
+
+            <div class="css-box">
+              <span class="css-label">Live CSS</span>
+              <code id="axisCss">font-family: "Recursive", sans-serif;
+font-variation-settings:
+  "slnt" -6,
+  "wght" 620,
+  "CASL" 0.35,
+  "CRSV" 0.5,
+  "MONO" 0.00;</code>
+            </div>
+            <div class="lab-foot-actions">
+              <button class="btn btn--chip" type="button" data-copy="#axisCss">Copy CSS</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--flush-top" id="registered" aria-labelledby="registered-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">The standard five</p>
+          <h2 class="h2" id="registered-heading">The registered <em>axes.</em></h2>
+        </div>
+        <p class="section-note">OpenType registers these five axes with lowercase, four-letter tags and standard defaults. A font can narrow a range or pick its own default, but the tag always means the same thing.</p>
+      </div>
+
+      <div class="axis-table-wrap reveal">
+        <table class="axis-table">
+          <caption class="sr-only">The five registered OpenType variable-font axes, what they change, their standard default values, and where to try them in Counterform.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Axis</th>
+              <th scope="col">What it changes</th>
+              <th scope="col">Standard default</th>
+              <th scope="col">Try it here</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Axis"><code>wght</code></td>
+              <td data-label="What it changes">Weight: stroke thickness, from thin to black, with spacing and kerning adjusted along the way.</td>
+              <td data-label="Standard default">400</td>
+              <td data-label="Try it here">Archivo, Fraunces, Recursive</td>
+            </tr>
+            <tr>
+              <td data-label="Axis"><code>wdth</code></td>
+              <td data-label="What it changes">Width: proportions and spacing, from condensed to extended.</td>
+              <td data-label="Standard default">100</td>
+              <td data-label="Try it here">Archivo (62–125)</td>
+            </tr>
+            <tr>
+              <td data-label="Axis"><code>opsz</code></td>
+              <td data-label="What it changes">Optical size: sturdier forms for small text, finer contrast and tighter fit for display.</td>
+              <td data-label="Standard default">12</td>
+              <td data-label="Try it here">Fraunces (9–144; its own default is 14)</td>
+            </tr>
+            <tr>
+              <td data-label="Axis"><code>slnt</code></td>
+              <td data-label="What it changes">Slant: a continuous oblique angle. Negative values lean to the right.</td>
+              <td data-label="Standard default">0</td>
+              <td data-label="Try it here">Recursive (−15 to 0)</td>
+            </tr>
+            <tr>
+              <td data-label="Axis"><code>ital</code></td>
+              <td data-label="What it changes">Italic: usually a 0-or-1 switch that selects true italic forms rather than slanting the roman.</td>
+              <td data-label="Standard default">0</td>
+              <td data-label="Try it here">Fraunces (italic face)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source-note">Axis tags, ranges and standard defaults follow the OpenType specification’s registered-axis list. Available ranges and defaults depend on the individual font.</p>
+    </div>
+  </section>
+
+  <section class="section section--flush-top" aria-labelledby="custom-heading">
+    <div class="container">
+      <div class="axis-legend reveal">
+        <div>
+          <p class="eyebrow">Custom territory</p>
+          <h2 class="h2" id="custom-heading">Lowercase is registered. Uppercase is <em>yours.</em></h2>
+          <p>OpenType reserves lowercase tags for the five axes above. Anything else is a <b>custom axis</b>: four uppercase ASCII characters declared and documented by the type designer. They live in the same file and the same CSS declaration.</p>
+          <p>This guide uses five custom tags across two fonts: <code>CASL</code>, <code>CRSV</code> and <code>MONO</code> in Recursive; <code>SOFT</code> and <code>WONK</code> in Fraunces. In CSS they act only on fonts that actually define them.</p>
+        </div>
+        <div class="tag-grid" aria-label="Axes used in this guide">
+          <div class="tag-tile tag-tile--reg"><span class="tag-use">Registered</span><strong>wght</strong><small>Default 400 · Weight</small></div>
+          <div class="tag-tile tag-tile--reg"><span class="tag-use">Registered</span><strong>wdth</strong><small>Default 100 · Width</small></div>
+          <div class="tag-tile tag-tile--reg"><span class="tag-use">Registered</span><strong>opsz</strong><small>Default 12 · Optical size</small></div>
+          <div class="tag-tile tag-tile--reg"><span class="tag-use">Registered</span><strong>slnt</strong><small>Default 0 · Slant</small></div>
+          <div class="tag-tile tag-tile--reg"><span class="tag-use">Registered</span><strong>ital</strong><small>Default 0 · Italic</small></div>
+          <div class="tag-tile tag-tile--custom"><span class="tag-use">Custom · Recursive</span><strong>CASL</strong><small>0–1 · Linear to casual strokes</small></div>
+          <div class="tag-tile tag-tile--custom"><span class="tag-use">Custom · Recursive</span><strong>CRSV</strong><small>0–1 · Roman to cursive forms</small></div>
+          <div class="tag-tile tag-tile--custom"><span class="tag-use">Custom · Recursive</span><strong>MONO</strong><small>0–1 · Proportional to monospace</small></div>
+          <div class="tag-tile tag-tile--custom"><span class="tag-use">Custom · Fraunces</span><strong>SOFT</strong><small>0–100 · Crisp to rounded terminals</small></div>
+          <div class="tag-tile tag-tile--custom"><span class="tag-use">Custom · Fraunces</span><strong>WONK</strong><small>0–1 · Conventional to wonky forms</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--flush-top" aria-labelledby="css-heading">
+    <div class="container">
+      <div class="split-code reveal">
+        <div>
+          <p class="eyebrow">Using them in CSS</p>
+          <h2 class="h2" id="css-heading">High-level first. <em>Low-level when needed.</em></h2>
+          <ol class="steps">
+            <li><b>01</b><div><strong>Use standard properties where they exist.</strong><span><code>font-weight</code>, <code>font-stretch</code> and <code>font-optical-sizing</code> correspond cleanly to <code>wght</code>, <code>wdth</code> and <code>opsz</code> — and they inherit and transition the way CSS expects.</span></div></li>
+            <li><b>02</b><div><strong>Reach for font-variation-settings for everything else.</strong><span>Custom axes like CASL, CRSV, SOFT and WONK have no high-level property. Set them by tag, in quotes, separated by commas. The declaration replaces the whole low-level set, so list every axis you are setting there.</span></div></li>
+            <li><b>03</b><div><strong>Let optical size follow size.</strong><span>Keep <code>font-optical-sizing: auto</code> so the browser picks an instance from <code>font-size</code>. Override <code>opsz</code> by hand only when you want a specific cut.</span></div></li>
+          </ol>
+        </div>
+        <div class="code-card">
+          <div class="css-box">
+            <span class="css-label">CSS · both layers</span>
+<pre><code id="cssTips">/* Standard properties (preferred) */
+font-weight: 680;            /* wght */
+font-stretch: 85%;           /* wdth */
+font-optical-sizing: auto;   /* opsz */
+
+/* Custom axes (uppercase tags) */
+font-variation-settings:
+  "CASL" 0.4,
+  "MONO" 0.2;
+
+/* A full Recursive setting */
+font-variation-settings:
+  "slnt" -6,
+  "wght" 620,
+  "CASL" 0.35,
+  "CRSV" 0.5,
+  "MONO" 0;</code></pre>
+          </div>
+          <div class="code-foot">
+            <span>Copy the block, keep the comments if useful.</span>
+            <button class="btn btn--chip" type="button" data-copy="#cssTips">Copy snippet</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-cta">
+      <div>
+        <p class="eyebrow eyebrow--panel">Next step</p>
+        <h2 class="foot-title">Have a type problem?<br><em>Let's set it.</em></h2>
+      </div>
+      <div class="foot-cta-copy">
+        <p>Questions about variable fonts, a site that needs its own system, or a specimen you want to share? Send a note — it comes straight to me.</p>
+        <div class="btn-row">
+          <a class="btn btn--panel" href="contact.html">Open the contact page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--panel-ghost" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%27ve%20been%20through%20Counterform%20and%20have%20a%20note." target="_blank" rel="noopener" aria-label="Chat with txiaiw on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>WhatsApp</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html" aria-label="Counterform — home">
+      <span class="brand-glyph" aria-hidden="true">Aa</span>
+      <span class="brand-word">Counterform<small>Variable type field guide</small></span>
+    </a>
+        <p>Counterform is a hands-on field guide to variable type: one file, many axes, and the CSS to drive them. Built by txiaiw as part of the daily website studio.</p>
+      </div>
+      <div class="foot-col">
+        <h3>Guide</h3>
+        <a href="index.html">01 / Specimen lab</a>
+        <a href="axes.html">02 / Axes bench</a>
+        <a href="reading.html">03 / Reading bench</a>
+        <a href="history.html">04 / History</a>
+      </div>
+      <div class="foot-col">
+        <h3>Elsewhere</h3>
+        <a href="https://instagram.com/ngixiw" target="_blank" rel="noopener" aria-label="txiaiw on Instagram, @ngixiw (opens in a new tab)">Instagram @ngixiw <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a href="mailto:txiaiw@gmail.com">txiaiw@gmail.com</a>
+        <a href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%27ve%20been%20through%20Counterform%20and%20have%20a%20note." target="_blank" rel="noopener" aria-label="Chat with txiaiw on WhatsApp (opens in a new tab)">WhatsApp</a>
+        <a href="contact.html">Contact page</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 txiaiw</span>
+      <span>Counterform · Vol. 01 · Built at 06:00</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%27m%20reading%20Counterform%20and%20have%20a%20question." target="_blank" rel="noopener" aria-label="Chat with txiaiw on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg></a>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

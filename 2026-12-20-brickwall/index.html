@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brickwall — The Loudness War, Track by Track</title>
+<meta name="description" content="Music got louder, then flatter. Brickwall takes the loudness war apart: 1940s jukebox singles, DR 3 masters of 2008, the streaming reset at −14 LUFS, and an in-browser A/B lab that lets you hear an open master against a crushed one. A txiaiw studio build.">
+<meta name="theme-color" content="#F4F2EC" id="metaTheme">
+<script>
+(function(){var r=document.documentElement;r.classList.add('js');var t=null;try{t=localStorage.getItem('brickwall-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}r.dataset.theme=t;var m=document.getElementById('metaTheme');if(m)m.setAttribute('content',t==='dark'?'#131313':'#F4F2EC');})();
+</script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brickwall">
+<meta property="og:title" content="Brickwall — The Loudness War, Track by Track">
+<meta property="og:description" content="Music got louder, then flatter. Brickwall takes the loudness war apart: 1940s jukebox singles, DR 3 masters of 2008, the streaming reset at −14 LUFS, and an in-browser A/B lab that lets you hear an open master against a crushed one. A txiaiw studio build.">
+<meta property="og:image" content="assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Brickwall — a waveform pinned flat against the ceiling on a black card">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Brickwall — The Loudness War, Track by Track">
+<meta name="twitter:description" content="Music got louder, then flatter. Brickwall takes the loudness war apart: 1940s jukebox singles, DR 3 masters of 2008, the streaming reset at −14 LUFS, and an in-browser A/B lab that lets you hear an open master against a crushed one. A txiaiw studio build.">
+<meta name="twitter:image" content="assets/img/og.png">
+
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&amp;family=Space+Grotesk:wght@300..700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/home.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="masthead" id="top">
+  <div class="container masthead-in">
+    <a class="brand" href="index.html" aria-label="Brickwall — home">
+      <span class="brand-brick" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="brand-name">Brickwall</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="history.html">The War</a>
+      <a href="mechanics.html">Mechanics</a>
+      <a href="listening-room.html">Listening Room</a>
+      <a href="case-files.html">Case Files</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="head-actions">
+      <a class="btn btn--mint btn--wa-head" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99m%20reading%20Brickwall%20and%20have%20a%20question%20about%20the%20loudness%20war." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>Message me on WhatsApp</span></a>
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch theme">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3.8"/><path d="M12 2.5v2.2M12 19.3v2.2M4.3 4.3l1.6 1.6M18.1 18.1l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.3 19.7l1.6-1.6M18.1 5.9l1.6-1.6"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="container mobile-cta">
+    <a class="btn btn--mint btn--wa-mobile" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99m%20reading%20Brickwall%20and%20have%20a%20question%20about%20the%20loudness%20war." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>Message me on WhatsApp</span></a>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile" hidden>
+    <a href="index.html" aria-current="page"><span class="mn-num" aria-hidden="true">01</span><span class="mn-label">Home</span></a>
+    <a href="history.html"><span class="mn-num" aria-hidden="true">02</span><span class="mn-label">The War</span></a>
+    <a href="mechanics.html"><span class="mn-num" aria-hidden="true">03</span><span class="mn-label">Mechanics</span></a>
+    <a href="listening-room.html"><span class="mn-num" aria-hidden="true">04</span><span class="mn-label">Listening Room</span></a>
+    <a href="case-files.html"><span class="mn-num" aria-hidden="true">05</span><span class="mn-label">Case Files</span></a>
+    <a href="contact.html"><span class="mn-num" aria-hidden="true">06</span><span class="mn-label">Contact</span></a>
+    <div class="mobile-nav-meta">
+      <a href="https://instagram.com/ngixiw" target="_blank" rel="noopener" aria-label="txiaiw on Instagram, @ngixiw (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span>Instagram · @ngixiw</span></a>
+      <a href="mailto:txiaiw@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7.2 8 6 8-6"/></svg><span>txiaiw@gmail.com</span></a>
+    </div>
+  </nav>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="container">
+    <div class="hero-meta">
+      <span class="mono-tag"><b>ISSUE 01</b> · THE LOUDNESS WAR</span>
+      <span class="mono-tag mono-tag--mid">A txiaiw studio build · 20 DEC 2026</span>
+    </div>
+    <h1 class="masthead-title">Brickwall</h1>
+    <div class="hero-row">
+      <p class="whisper hero-whisper">Music got louder. <span class="whisper-strong">Then it got flat.</span></p>
+      <div class="hero-copy">
+        <p class="hero-deck">For thirty years pop and rock chased one number: <strong>loudness</strong>. Limiters turned peaks into walls, the walls got taller, and the punch that made a record hit went missing. Brickwall follows the chase from 1940s jukebox singles to the streaming reset — then hands you the A/B switch.</p>
+        <div class="btn-row">
+          <a class="btn btn--mint btn--lg" href="#evidence">Start with the evidence <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--outline btn--lg" href="listening-room.html#lab">Open the Listening Room</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="hazard-strip">
+  <div class="container hazard-in">
+    <span><b>DR 5</b> Morning Glory · 1995 CD</span>
+    <span><b>DR 4</b> Californication · 1999 CD</span>
+    <span><b>DR 3</b> Death Magnetic · 2008 CD</span>
+    <span><b>−14 LUFS</b> Spotify default</span>
+    <span><b>112 BPM</b> Listening Room loop</span>
+  </div>
+</div>
+
+<section class="lead-section" id="lead">
+  <div class="container">
+    <div class="lead-card">
+      <div class="lead-copy">
+        <p class="kicker">The lead · Death Magnetic, 2008</p>
+        <h2 class="lead-title">The album that arrived brick-walled.</h2>
+        <p class="lead-deck">Metallica’s ninth record was meant to be the comeback. Instead it became the loudness war’s most famous exhibit: a CD so compressed and clipped that its waveform reads as a slab, with a DR of <strong>3</strong>. The twist? Mastering engineer Ted Jensen says the mixes were already crushed before he touched them.</p>
+        <ul class="lead-facts">
+          <li><span class="fact-num">DR 3</span><span class="fact-lab">Death Magnetic · 2008 CD</span></li>
+          <li><span class="fact-num">DR 12</span><span class="fact-lab">Guitar Hero III version</span></li>
+          <li><span class="fact-num">2008</span><span class="fact-lab">Year the story broke</span></li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn--ink" href="case-files.html#death-magnetic">Read the case file <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--ghost-ink" href="listening-room.html#lab">Hear the difference</a>
+        </div>
+      </div>
+      <div class="lead-visual">
+        <figure class="scope-fig">
+          <svg viewBox="0 0 620 344" role="img" aria-label="Waveform comparison: Master A, the open master, has a quiet verse and tall peaks in the chorus; Master B, the crushed master, fills almost the whole lane at every moment.">
+    <rect width="620" height="344" fill="#131313"/>
+    <g font-family="'Space Mono', ui-monospace, monospace" font-weight="700" letter-spacing="1.4">
+      <text x="18" y="30" font-size="10" fill="#3cffd0">MASTER A · OPEN</text>
+      <text x="602" y="30" font-size="9" fill="#8f8f8f" text-anchor="end">HEADROOM KEPT</text>
+      <line x1="66" y1="92" x2="586" y2="92" stroke="rgba(255,255,255,.16)" stroke-dasharray="2 5"/>
+      <line x1="66" y1="36" x2="586" y2="36" stroke="rgba(255,255,255,.12)"/>
+      <text x="586" y="50" font-size="8" fill="#8f8f8f" text-anchor="end" letter-spacing="1">0 dBFS</text>
+      <rect x="66.0" y="66.8" width="4.0" height="50.4" rx="1.2" fill="#3cffd0"/><rect x="73.2" y="73.1" width="4.0" height="37.8" rx="1.2" fill="#3cffd0"/><rect x="80.4" y="76.7" width="4.0" height="30.6" rx="1.2" fill="#3cffd0"/><rect x="87.7" y="70.8" width="4.0" height="42.4" rx="1.2" fill="#3cffd0"/><rect x="94.9" y="67.3" width="4.0" height="49.4" rx="1.2" fill="#3cffd0"/><rect x="102.1" y="73.0" width="4.0" height="38.0" rx="1.2" fill="#3cffd0"/><rect x="109.3" y="77.8" width="4.0" height="28.4" rx="1.2" fill="#3cffd0"/><rect x="116.6" y="80.2" width="4.0" height="23.6" rx="1.2" fill="#3cffd0"/><rect x="123.8" y="63.9" width="4.0" height="56.2" rx="1.2" fill="#3cffd0"/><rect x="131.0" y="80.3" width="4.0" height="23.4" rx="1.2" fill="#3cffd0"/><rect x="138.2" y="76.9" width="4.0" height="30.2" rx="1.2" fill="#3cffd0"/><rect x="145.4" y="71.0" width="4.0" height="42.0" rx="1.2" fill="#3cffd0"/><rect x="152.7" y="67.7" width="4.0" height="48.6" rx="1.2" fill="#3cffd0"/><rect x="159.9" y="75.2" width="4.0" height="33.6" rx="1.2" fill="#3cffd0"/><rect x="167.1" y="74.0" width="4.0" height="36.0" rx="1.2" fill="#3cffd0"/><rect x="174.3" y="74.2" width="4.0" height="35.6" rx="1.2" fill="#3cffd0"/><rect x="181.6" y="66.6" width="4.0" height="50.8" rx="1.2" fill="#3cffd0"/><rect x="188.8" y="75.6" width="4.0" height="32.8" rx="1.2" fill="#3cffd0"/><rect x="196.0" y="78.5" width="4.0" height="27.0" rx="1.2" fill="#3cffd0"/><rect x="203.2" y="75.5" width="4.0" height="33.0" rx="1.2" fill="#3cffd0"/><rect x="210.4" y="67.4" width="4.0" height="49.2" rx="1.2" fill="#3cffd0"/><rect x="217.7" y="76.3" width="4.0" height="31.4" rx="1.2" fill="#3cffd0"/><rect x="224.9" y="78.5" width="4.0" height="27.0" rx="1.2" fill="#3cffd0"/><rect x="232.1" y="76.1" width="4.0" height="31.8" rx="1.2" fill="#3cffd0"/><rect x="239.3" y="65.2" width="4.0" height="53.6" rx="1.2" fill="#3cffd0"/><rect x="246.6" y="76.3" width="4.0" height="31.4" rx="1.2" fill="#3cffd0"/><rect x="253.8" y="80.1" width="4.0" height="23.8" rx="1.2" fill="#3cffd0"/><rect x="261.0" y="73.9" width="4.0" height="36.2" rx="1.2" fill="#3cffd0"/><rect x="268.2" y="65.9" width="4.0" height="52.2" rx="1.2" fill="#3cffd0"/><rect x="275.4" y="74.8" width="4.0" height="34.4" rx="1.2" fill="#3cffd0"/><rect x="282.7" y="79.9" width="4.0" height="24.2" rx="1.2" fill="#3cffd0"/><rect x="289.9" y="76.1" width="4.0" height="31.8" rx="1.2" fill="#3cffd0"/><rect x="297.1" y="67.1" width="4.0" height="49.8" rx="1.2" fill="#3cffd0"/><rect x="304.3" y="77.7" width="4.0" height="28.6" rx="1.2" fill="#3cffd0"/><rect x="311.6" y="75.5" width="4.0" height="33.0" rx="1.2" fill="#3cffd0"/><rect x="318.8" y="76.5" width="4.0" height="31.0" rx="1.2" fill="#3cffd0"/><rect x="326.0" y="39.5" width="4.0" height="105.0" rx="1.2" fill="#3cffd0"/><rect x="333.2" y="59.9" width="4.0" height="64.2" rx="1.2" fill="#3cffd0"/><rect x="340.4" y="64.4" width="4.0" height="55.2" rx="1.2" fill="#3cffd0"/><rect x="347.7" y="65.6" width="4.0" height="52.8" rx="1.2" fill="#3cffd0"/><rect x="354.9" y="39.5" width="4.0" height="105.0" rx="1.2" fill="#3cffd0"/><rect x="362.1" y="67.8" width="4.0" height="48.4" rx="1.2" fill="#3cffd0"/><rect x="369.3" y="60.8" width="4.0" height="62.4" rx="1.2" fill="#3cffd0"/><rect x="376.6" y="63.7" width="4.0" height="56.6" rx="1.2" fill="#3cffd0"/><rect x="383.8" y="39.7" width="4.0" height="104.6" rx="1.2" fill="#3cffd0"/><rect x="391.0" y="59.8" width="4.0" height="64.4" rx="1.2" fill="#3cffd0"/><rect x="398.2" y="68.5" width="4.0" height="47.0" rx="1.2" fill="#3cffd0"/><rect x="405.4" y="67.3" width="4.0" height="49.4" rx="1.2" fill="#3cffd0"/><rect x="412.7" y="38.5" width="4.0" height="107.0" rx="1.2" fill="#3cffd0"/><rect x="419.9" y="58.4" width="4.0" height="67.2" rx="1.2" fill="#3cffd0"/><rect x="427.1" y="57.6" width="4.0" height="68.8" rx="1.2" fill="#3cffd0"/><rect x="434.3" y="63.1" width="4.0" height="57.8" rx="1.2" fill="#3cffd0"/><rect x="441.6" y="37.8" width="4.0" height="108.4" rx="1.2" fill="#3cffd0"/><rect x="448.8" y="57.9" width="4.0" height="68.2" rx="1.2" fill="#3cffd0"/><rect x="456.0" y="62.8" width="4.0" height="58.4" rx="1.2" fill="#3cffd0"/><rect x="463.2" y="64.1" width="4.0" height="55.8" rx="1.2" fill="#3cffd0"/><rect x="470.4" y="38.9" width="4.0" height="106.2" rx="1.2" fill="#3cffd0"/><rect x="477.7" y="60.1" width="4.0" height="63.8" rx="1.2" fill="#3cffd0"/><rect x="484.9" y="58.7" width="4.0" height="66.6" rx="1.2" fill="#3cffd0"/><rect x="492.1" y="62.9" width="4.0" height="58.2" rx="1.2" fill="#3cffd0"/><rect x="499.3" y="40.0" width="4.0" height="104.0" rx="1.2" fill="#3cffd0"/><rect x="506.6" y="59.3" width="4.0" height="65.4" rx="1.2" fill="#3cffd0"/><rect x="513.8" y="62.3" width="4.0" height="59.4" rx="1.2" fill="#3cffd0"/><rect x="521.0" y="66.4" width="4.0" height="51.2" rx="1.2" fill="#3cffd0"/><rect x="528.2" y="37.4" width="4.0" height="109.2" rx="1.2" fill="#3cffd0"/><rect x="535.4" y="65.7" width="4.0" height="52.6" rx="1.2" fill="#3cffd0"/><rect x="542.7" y="67.1" width="4.0" height="49.8" rx="1.2" fill="#3cffd0"/><rect x="549.9" y="61.9" width="4.0" height="60.2" rx="1.2" fill="#3cffd0"/><rect x="557.1" y="40.1" width="4.0" height="103.8" rx="1.2" fill="#3cffd0"/><rect x="564.3" y="64.5" width="4.0" height="55.0" rx="1.2" fill="#3cffd0"/><rect x="571.6" y="61.6" width="4.0" height="60.8" rx="1.2" fill="#3cffd0"/><rect x="578.8" y="62.3" width="4.0" height="59.4" rx="1.2" fill="#3cffd0"/>
+      <text x="18" y="190" font-size="10" fill="#ffe600">MASTER B · CRUSHED</text>
+      <text x="602" y="190" font-size="9" fill="#8f8f8f" text-anchor="end">PINNED TO THE CEILING</text>
+      <line x1="66" y1="252" x2="586" y2="252" stroke="rgba(255,255,255,.16)" stroke-dasharray="2 5"/>
+      <line x1="66" y1="196" x2="586" y2="196" stroke="rgba(255,255,255,.12)"/>
+      <rect x="66.0" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="73.2" y="200.8" width="4.0" height="102.4" rx="1.2" fill="#ffe600"/><rect x="80.4" y="199.6" width="4.0" height="104.8" rx="1.2" fill="#ffe600"/><rect x="87.7" y="204.5" width="4.0" height="95.0" rx="1.2" fill="#ffe600"/><rect x="94.9" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="102.1" y="204.6" width="4.0" height="94.8" rx="1.2" fill="#ffe600"/><rect x="109.3" y="204.8" width="4.0" height="94.4" rx="1.2" fill="#ffe600"/><rect x="116.6" y="200.8" width="4.0" height="102.4" rx="1.2" fill="#ffe600"/><rect x="123.8" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="131.0" y="201.2" width="4.0" height="101.6" rx="1.2" fill="#ffe600"/><rect x="138.2" y="203.7" width="4.0" height="96.6" rx="1.2" fill="#ffe600"/><rect x="145.4" y="204.5" width="4.0" height="95.0" rx="1.2" fill="#ffe600"/><rect x="152.7" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="159.9" y="200.4" width="4.0" height="103.2" rx="1.2" fill="#ffe600"/><rect x="167.1" y="199.9" width="4.0" height="104.2" rx="1.2" fill="#ffe600"/><rect x="174.3" y="200.4" width="4.0" height="103.2" rx="1.2" fill="#ffe600"/><rect x="181.6" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="188.8" y="202.6" width="4.0" height="98.8" rx="1.2" fill="#ffe600"/><rect x="196.0" y="200.1" width="4.0" height="103.8" rx="1.2" fill="#ffe600"/><rect x="203.2" y="199.6" width="4.0" height="104.8" rx="1.2" fill="#ffe600"/><rect x="210.4" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="217.7" y="202.4" width="4.0" height="99.2" rx="1.2" fill="#ffe600"/><rect x="224.9" y="199.8" width="4.0" height="104.4" rx="1.2" fill="#ffe600"/><rect x="232.1" y="202.8" width="4.0" height="98.4" rx="1.2" fill="#ffe600"/><rect x="239.3" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="246.6" y="203.5" width="4.0" height="97.0" rx="1.2" fill="#ffe600"/><rect x="253.8" y="201.3" width="4.0" height="101.4" rx="1.2" fill="#ffe600"/><rect x="261.0" y="202.2" width="4.0" height="99.6" rx="1.2" fill="#ffe600"/><rect x="268.2" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="275.4" y="203.7" width="4.0" height="96.6" rx="1.2" fill="#ffe600"/><rect x="282.7" y="199.7" width="4.0" height="104.6" rx="1.2" fill="#ffe600"/><rect x="289.9" y="201.2" width="4.0" height="101.6" rx="1.2" fill="#ffe600"/><rect x="297.1" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="304.3" y="201.1" width="4.0" height="101.8" rx="1.2" fill="#ffe600"/><rect x="311.6" y="203.5" width="4.0" height="97.0" rx="1.2" fill="#ffe600"/><rect x="318.8" y="201.2" width="4.0" height="101.6" rx="1.2" fill="#ffe600"/><rect x="326.0" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="333.2" y="198.2" width="4.0" height="107.6" rx="1.2" fill="#ffe600"/><rect x="340.4" y="197.9" width="4.0" height="108.2" rx="1.2" fill="#ffe600"/><rect x="347.7" y="198.8" width="4.0" height="106.4" rx="1.2" fill="#ffe600"/><rect x="354.9" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="362.1" y="196.5" width="4.0" height="111.0" rx="1.2" fill="#ffe600"/><rect x="369.3" y="198.2" width="4.0" height="107.6" rx="1.2" fill="#ffe600"/><rect x="376.6" y="196.7" width="4.0" height="110.6" rx="1.2" fill="#ffe600"/><rect x="383.8" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="391.0" y="198.5" width="4.0" height="107.0" rx="1.2" fill="#ffe600"/><rect x="398.2" y="198.3" width="4.0" height="107.4" rx="1.2" fill="#ffe600"/><rect x="405.4" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="412.7" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="419.9" y="197.1" width="4.0" height="109.8" rx="1.2" fill="#ffe600"/><rect x="427.1" y="198.9" width="4.0" height="106.2" rx="1.2" fill="#ffe600"/><rect x="434.3" y="198.0" width="4.0" height="108.0" rx="1.2" fill="#ffe600"/><rect x="441.6" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="448.8" y="196.9" width="4.0" height="110.2" rx="1.2" fill="#ffe600"/><rect x="456.0" y="196.3" width="4.0" height="111.4" rx="1.2" fill="#ffe600"/><rect x="463.2" y="197.6" width="4.0" height="108.8" rx="1.2" fill="#ffe600"/><rect x="470.4" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="477.7" y="196.4" width="4.0" height="111.2" rx="1.2" fill="#ffe600"/><rect x="484.9" y="199.2" width="4.0" height="105.6" rx="1.2" fill="#ffe600"/><rect x="492.1" y="198.6" width="4.0" height="106.8" rx="1.2" fill="#ffe600"/><rect x="499.3" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="506.6" y="199.0" width="4.0" height="106.0" rx="1.2" fill="#ffe600"/><rect x="513.8" y="198.8" width="4.0" height="106.4" rx="1.2" fill="#ffe600"/><rect x="521.0" y="197.6" width="4.0" height="108.8" rx="1.2" fill="#ffe600"/><rect x="528.2" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="535.4" y="197.2" width="4.0" height="109.6" rx="1.2" fill="#ffe600"/><rect x="542.7" y="196.7" width="4.0" height="110.6" rx="1.2" fill="#ffe600"/><rect x="549.9" y="198.7" width="4.0" height="106.6" rx="1.2" fill="#ffe600"/><rect x="557.1" y="196.0" width="4.0" height="112.0" rx="1.2" fill="#ffe600"/><rect x="564.3" y="198.8" width="4.0" height="106.4" rx="1.2" fill="#ffe600"/><rect x="571.6" y="198.1" width="4.0" height="107.8" rx="1.2" fill="#ffe600"/><rect x="578.8" y="196.3" width="4.0" height="111.4" rx="1.2" fill="#ffe600"/>
+      <text x="18" y="330" font-size="8.5" fill="#8f8f8f" letter-spacing="1.2">VERSE</text>
+      <text x="326" y="330" font-size="8.5" fill="#8f8f8f" letter-spacing="1.2">CHORUS</text>
+      <text x="586" y="330" font-size="8.5" fill="#8f8f8f" text-anchor="end" letter-spacing="1.2">ILLUSTRATION · NOT A RECORDING</text>
+    </g>
+  </svg>
+        </figure>
+        <div class="scope-cap"><span>Fig. 01 — Open master vs. crushed master</span><span>Illustration, not a recording</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section wire" id="wire">
+  <div class="container wire-grid">
+    <div class="wire-intro">
+      <p class="kicker">The wire</p>
+      <h2 class="section-title">Everything got louder. Everything got flatter.</h2>
+      <p class="wire-lede">The loudness war is the long habit of mastering records louder and louder to stand out. <strong>It works for a few seconds.</strong> Then the ear adjusts, the transients stay flattened, and the only direction left is further into the ceiling.</p>
+      <nav class="toc" aria-label="On this page">
+        <a href="#lead"><span class="toc-num" aria-hidden="true">01</span> The lead: Death Magnetic <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a href="#evidence"><span class="toc-num" aria-hidden="true">02</span> The evidence: four DR scores <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a href="#reset"><span class="toc-num" aria-hidden="true">03</span> The streaming reset <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a href="history.html"><span class="toc-num" aria-hidden="true">04</span> 1940–2026: the whole war <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a href="mechanics.html"><span class="toc-num" aria-hidden="true">05</span> How a master gets crushed <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a href="case-files.html"><span class="toc-num" aria-hidden="true">06</span> Six records, six verdicts <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a href="listening-room.html#lab"><span class="toc-num" aria-hidden="true">07</span> The Listening Room <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </nav>
+    </div>
+
+    <div class="stream-list">
+      <div class="stream-item">
+        <div class="stream-time">1940s<br>–1950s</div>
+        <div class="stream-node" aria-hidden="true"><span class="dot"></span></div>
+        <div class="stream-body">
+          <article class="stream-card">
+            <p class="kicker">Chapter 01 · The jukebox era</p>
+            <h3 class="stream-title">The first loud records were singles.</h3>
+            <p class="stream-para">Pressing plants cut 7-inch singles hotter so they would jump out of jukeboxes, and 1950s producers wanted their 45s louder than the next label’s so radio programmers would notice. Motown turned out <strong>“hottest 45s”</strong> as a house style — and a microgroove groove could only take so much.</p>
+            <a class="tlink" href="history.html#forties">Read the 1940s chapter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          </article>
+        </div>
+      </div>
+
+      <div class="stream-item">
+        <div class="stream-time">1994<br>–1999</div>
+        <div class="stream-node" aria-hidden="true"><span class="dot"></span></div>
+        <div class="stream-body">
+          <article class="stream-card">
+            <p class="kicker">Chapter 04 · The brick wall in a box</p>
+            <h3 class="stream-title">One plug-in removed the ceiling.</h3>
+            <p class="stream-para">Waves shipped the <strong>L1 Ultramaximizer</strong> in 1994, the first mass-produced look-ahead digital brickwall limiter. Oasis’s <i>(What’s the Story) Morning Glory?</i> averaged around −8 dBFS RMS on many tracks the next year; by 1999, Californication’s loudest passages were audibly clipping.</p>
+            <a class="tlink" href="history.html#nineties">Read the 1994–99 chapter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          </article>
+        </div>
+      </div>
+
+      <div class="stream-item">
+        <div class="stream-time">2008<br>–2010</div>
+        <div class="stream-node" aria-hidden="true"><span class="dot"></span></div>
+        <div class="stream-body">
+          <article class="stream-card">
+            <p class="kicker">Chapter 05 · The scandal</p>
+            <h3 class="stream-title">The year the waveform became the story.</h3>
+            <p class="stream-para">Death Magnetic’s CD measured <strong>DR 3</strong> while the Guitar Hero III version of the same mixes measured DR 12. Months later, Bob Ludwig cut three masters of <i>Chinese Democracy</i>; the least compressed one — DR 10 — was the one released. A movement had its test cases.</p>
+            <a class="tlink" href="history.html#naughties">Read the 2008–10 chapter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          </article>
+        </div>
+      </div>
+
+      <div class="stream-item">
+        <div class="stream-time">2009<br>–2026</div>
+        <div class="stream-node" aria-hidden="true"><span class="dot"></span></div>
+        <div class="stream-body">
+          <article class="stream-card">
+            <p class="kicker">Chapter 06 · The reset</p>
+            <h3 class="stream-title">Streaming turned the volume down.</h3>
+            <p class="stream-para">YouTube moved to −14 LUFS in September 2019; Spotify’s default sits at −14 LUFS with Loud at −11 and Quiet at −19. Normalisation took away the volume prize. It did not un-squash a single clipped transient — which is why the war’s second act is about <strong>punch, not loudness</strong>.</p>
+            <a class="tlink" href="history.html#reset">Read the streaming reset <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          </article>
+        </div>
+      </div>
+
+      <div class="stream-break">
+        <p class="kicker">One tap A/B</p>
+        <h3 class="shout">Loud is not the same as better.</h3>
+        <p>Stop guessing. The Listening Room builds one 8-bar loop twice in your browser — an open master with headroom and a crushed master pinned to the ceiling — then lets you flip between them mid-loop.</p>
+        <div class="btn-row">
+          <a class="btn btn--mint" href="listening-room.html#lab">Open the Listening Room <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <p class="break-note">Synthesised in your browser · 112 BPM · 8 bars · nothing plays until you press Play</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section evidence" id="evidence">
+  <div class="container">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="kicker">The evidence</p>
+        <h2 class="section-title">Four records. Four DR scores.</h2>
+      </div>
+      <p class="section-deck">DR is the Dynamic Range database’s peak-to-loudness score: roughly how far a track’s loudest short passage rises above its average level, averaged across an album. <strong>Higher breathes; lower is a slab.</strong> These are the original CD editions, checked on 20 December 2026.</p>
+    </div>
+
+    <div class="ev-grid">
+      <a class="ev-tile ev--7 ev-tile--yellow" href="case-files.html#morning-glory">
+        <div class="ev-top"><span class="kicker">Oasis · 1995 CD</span><span class="ev-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></span></div>
+        <div>
+          <div class="ev-main">
+            <div class="ev-titles">
+              <p class="ev-artist">(What’s the Story) Morning Glory?</p>
+              <h3 class="ev-title">The hits that hit a ceiling</h3>
+            </div>
+            <span class="ev-num">5<small>DR</small></span>
+          </div>
+          <p class="ev-note">Many tracks average around −8 dBFS RMS, with peaks barely above the average.</p>
+        </div>
+      </a>
+
+      <a class="ev-tile ev--5 ev-tile--pink" href="case-files.html#californication">
+        <div class="ev-top"><span class="kicker">Red Hot Chili Peppers · 1999 CD</span><span class="ev-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></span></div>
+        <div>
+          <div class="ev-main">
+            <div class="ev-titles">
+              <p class="ev-artist">Californication</p>
+              <h3 class="ev-title">A byword for the brick wall</h3>
+            </div>
+            <span class="ev-num">4<small>DR</small></span>
+          </div>
+          <p class="ev-note">Loud passages clip audibly; the 2012 vinyl reissue measures DR 11.</p>
+        </div>
+      </a>
+
+      <a class="ev-tile ev--4 ev-tile--ultra" href="case-files.html#death-magnetic">
+        <div class="ev-top"><span class="kicker">Metallica · 2008 CD</span><span class="ev-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></span></div>
+        <div>
+          <div class="ev-main">
+            <div class="ev-titles">
+              <p class="ev-artist">Death Magnetic</p>
+              <h3 class="ev-title">The slab that started the argument</h3>
+            </div>
+            <span class="ev-num">3<small>DR</small></span>
+          </div>
+          <p class="ev-note">Mixes arrived brick-walled; the Guitar Hero III version measures DR 12.</p>
+        </div>
+      </a>
+
+      <a class="ev-tile ev--8 ev-tile--mint" href="case-files.html#chinese-democracy">
+        <div class="ev-top"><span class="kicker">Guns N’ Roses · 2008 CD</span><span class="ev-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></span></div>
+        <div>
+          <div class="ev-main">
+            <div class="ev-titles">
+              <p class="ev-artist">Chinese Democracy</p>
+              <h3 class="ev-title">Proof that 2008 allowed both</h3>
+            </div>
+            <span class="ev-num">10<small>DR</small></span>
+          </div>
+          <p class="ev-note">Same year, opposite strategy: Bob Ludwig cut three masters and the least compressed one was chosen.</p>
+        </div>
+      </a>
+
+      <div class="ev-info">
+        <h3>What is DR, exactly?</h3>
+        <p>The figures come from dr.loudness-war.info, which uses the TT Dynamic Range Meter. Each track’s loudest short-term passage is compared with its average level; the album figure is an average across its tracks. One number is not a verdict — editions differ wildly, as the case files show.</p>
+        <a class="tlink" href="case-files.html">All six case files <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section reset-section" id="reset">
+  <div class="container">
+    <div class="reset-panel dark-panel">
+      <div class="reset-copy">
+        <p class="kicker">The reset</p>
+        <h2 class="section-title">Streaming turned the volume down.</h2>
+        <p class="reset-deck">Since the late 2010s, the big platforms have normalised playback to a target loudness. <strong>Spotify’s default sits at −14 LUFS</strong>, with Quiet at −19 and Loud at −11. Push a master to −8 and the loudest-looking record in your library is simply played about 6 dB quieter.</p>
+        <p class="reset-deck">Normalisation does not undo the flattening. It removes the volume advantage and leaves the lost punch, the pumping and the clipped distortion on show.</p>
+        <div class="btn-row">
+          <a class="btn btn--outline-mint" href="history.html#reset">The streaming reset, in detail <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--outline-mint" href="mechanics.html#meters">LUFS &amp; meters explained</a>
+        </div>
+      </div>
+      <div class="reset-table-wrap">
+        <table class="reset-table">
+          <caption>Reported streaming normalisation targets · checked 20 Dec 2026</caption>
+          <thead>
+            <tr><th scope="col">Where</th><th scope="col">Plays near</th><th scope="col">How it behaves</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Spotify</th><td class="num">−14 LUFS</td><td>Default; Loud −11, Quiet −19; albums kept together unless shuffled or playlisted</td></tr>
+            <tr><th scope="row">YouTube</th><td class="num">−14 LUFS</td><td>Moved to −14 in September 2019; loud masters turned down, quiet ones left quiet</td></tr>
+            <tr><th scope="row">Amazon Music</th><td class="num">−13 LUFS</td><td>Reported target; quiet tracks reportedly not raised</td></tr>
+            <tr><th scope="row">Apple Music</th><td class="num">−16 LUFS</td><td>Sound Check; the figure is widely reported, Apple does not publish one</td></tr>
+            <tr><th scope="row">Tidal</th><td class="num">−14 LUFS</td><td>Reported; some AirPlay paths sit near −18</td></tr>
+            <tr><th scope="row">SoundCloud</th><td class="num">−14 LUFS</td><td>Reported figure, 2022–2025</td></tr>
+            <tr><th scope="row">Bandcamp</th><td class="num">None</td><td>Plays the artist’s file as uploaded — no normalisation</td></tr>
+          </tbody>
+        </table>
+        <p class="table-note">Targets compiled from platform notes and independent measurements; they change, and some are not published by the platform. EBU R 128 broadcasts at −23 LUFS with a −1 dBTP ceiling. AES TD1008 (2021) recommends −14 LUFS for album-normalised music, −16 for track-normalised, and −18 for speech and assorted audio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section teaser" id="listen">
+  <div class="container">
+    <div class="teaser-band">
+      <div class="teaser-grid">
+        <div class="teaser-copy">
+          <p class="kicker">The Listening Room · interactive</p>
+          <h2 class="section-title">Hear the difference in one tap.</h2>
+          <p class="teaser-deck">A tiny studio in your browser: the same synthesised eight-bar loop at 112 BPM, rendered twice — once with headroom, once crushed to the ceiling. <strong>Switch A/B mid-loop</strong>, then turn on Match loudness so the only thing left to hear is what the compression did.</p>
+          <div class="btn-row">
+            <a class="btn btn--mint btn--lg" href="listening-room.html#lab">Open the Listening Room <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--outline btn--lg" href="mechanics.html">How a master gets crushed</a>
+          </div>
+          <p class="teaser-note">No recordings · no audio files · nothing plays until you tap Play</p>
+        </div>
+        <div class="stat-stack">
+          <div class="stat-box stat-box--yellow"><b>8 bars</b><span>One loop at 112 BPM, built from oscillators and filtered noise in your browser.</span></div>
+          <div class="stat-box stat-box--mint"><b>A / B</b><span>Open master against crushed master, phase-locked and switchable while it plays.</span></div>
+          <div class="stat-box stat-box--ultra"><b>0 dB</b><span>Match loudness turns B down to A’s RMS so you compare punch, not level.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-foot">
+  <div class="footer-panel">
+    <div class="foot-cta">
+      <div>
+        <p class="kicker">A studio build in one morning</p>
+        <h2 class="foot-title">Loud is easy.<br><em>Dynamics are the story.</em></h2>
+      </div>
+      <div class="foot-cta-side">
+        <p>Brickwall is a txiaiw studio build: one topic, one design reference, one new technique, every morning. If you want a site with this kind of spine — or want to argue about a DR score — send a note.</p>
+        <div class="btn-row">
+          <a class="btn btn--mint btn--wa-foot" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99ve%20been%20through%20Brickwall%20and%20have%20a%20note." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>Message me on WhatsApp</span></a>
+          <a class="btn btn--outline" href="contact.html"><span>Open the contact page</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot-grid">
+      <div class="foot-col">
+        <h3>Brickwall</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#wire">The wire</a></li>
+          <li><a href="index.html#evidence">The evidence</a></li>
+          <li><a href="index.html#reset">The streaming reset</a></li>
+          <li><a href="listening-room.html">The Listening Room</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>The War</h3>
+        <ul>
+          <li><a href="history.html#forties">1940s–50s: the first hot singles</a></li>
+          <li><a href="history.html#seventies">1960s–70s: the cut that skipped</a></li>
+          <li><a href="history.html#eighties">1980s: the CD removes the ceiling</a></li>
+          <li><a href="history.html#nineties">1994–99: the brick wall in a box</a></li>
+          <li><a href="history.html#naughties">2008–10: the scandal</a></li>
+          <li><a href="history.html#reset">The streaming reset</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>Mechanics</h3>
+        <ul>
+          <li><a href="mechanics.html#three-numbers">Peak, RMS &amp; crest</a></li>
+          <li><a href="mechanics.html#compressor">Inside a compressor</a></li>
+          <li><a href="mechanics.html#brickwall">Limiters &amp; clipping</a></li>
+          <li><a href="mechanics.html#meters">What the meters measure</a></li>
+          <li><a href="mechanics.html#perception">Why louder sounds better</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>Case files</h3>
+        <ul>
+          <li><a href="case-files.html#death-magnetic">Death Magnetic · DR 3</a></li>
+          <li><a href="case-files.html#californication">Californication · DR 4</a></li>
+          <li><a href="case-files.html#morning-glory">Morning Glory? · DR 5</a></li>
+          <li><a href="case-files.html#adele-21">Adele’s 21 · DR 6</a></li>
+          <li><a href="case-files.html#random-access-memories">Random Access Memories · DR 8</a></li>
+          <li><a href="case-files.html#chinese-democracy">Chinese Democracy · DR 10</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>Studio &amp; contact</h3>
+        <ul>
+          <li><a href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99ve%20been%20through%20Brickwall%20and%20have%20a%20note." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)">Message me on WhatsApp</a></li>
+          <li><a href="mailto:txiaiw@gmail.com">txiaiw@gmail.com</a></li>
+          <li><a href="https://instagram.com/ngixiw" target="_blank" rel="noopener" aria-label="txiaiw on Instagram, @ngixiw (opens in a new tab)">Instagram @ngixiw</a></li>
+          <li><a href="contact.html">Start a project</a></li>
+          <li><a href="../portfolio/index.html">Portfolio home</a></li>
+          <li><a href="../index.html">All txiaiw websites</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-grid foot-grid--meta">
+      <div class="foot-col foot-col--about">
+        <h3>About this build</h3>
+        <ul>
+          <li><span>Design study: theverge.com</span></li>
+          <li><span>Technique: Web Audio A/B loudness comparator</span></li>
+          <li><span>Type: Anton · Space Grotesk · Space Mono · Newsreader</span></li>
+          <li><span>Built 20 December 2026</span></li>
+        </ul>
+      </div>
+      <div class="foot-col foot-col--about">
+        <h3>Editorial note</h3>
+        <ul>
+          <li><span>Facts and DR figures checked on 20 December 2026 against the Dynamic Range database and published reporting.</span></li>
+          <li><span>The Listening Room is synthesised in your browser: no recordings, no audio files.</span></li>
+          <li><span>Independent editorial; nothing here is an instruction to master anything at any level.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-legal">
+      <span>© 2026 txiaiw. All rights reserved.</span>
+      <span>Brickwall is an independent editorial project about the loudness war.</span>
+    </div>
+  </div>
+  <div class="foot-attr">
+    <span>A txiaiw studio site · Daily build, 20 December 2026</span>
+    <span>Design study after theverge.com · Free Google Fonts equivalents: Anton · Space Grotesk · Space Mono · Newsreader</span>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99m%20reading%20Brickwall%20on%20my%20phone%20and%20wanted%20to%20ask%20something." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>WhatsApp</span></a>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" role="img" aria-labelledby="lf1title lf1desc">
+  <title id="lf1title">Technoxian LF-1 top-view technical drawing</title>
+  <desc id="lf1desc">Top view of a 170 by 153 millimetre line-following robot with a crescent 16-sensor wing, two N20 motors, a 3S battery and an STM32 controller.</desc>
+  <rect width="1200" height="850" fill="#ECECE5"/>
+  <g fill="none" stroke="#111" stroke-width="1">
+
+    <!-- grid -->
+    <g stroke="#111" stroke-opacity="0.07">
+      <path d="M0 100H1200M0 200H1200M0 300H1200M0 400H1200M0 500H1200M0 600H1200M0 700H1200M0 800H1200"/>
+      <path d="M100 0V850M200 0V850M300 0V850M400 0V850M500 0V850M600 0V850M700 0V850M800 0V850M900 0V850M1000 0V850M1100 0V850"/>
+    </g>
+
+    <!-- crescent sensor wing -->
+    <path d="M300 270 Q600 40 900 270 L836 270 Q600 128 364 270 Z" fill="#F5F5F0" stroke="#111" stroke-width="2.4"/>
+    <path d="M322 258 Q600 72 878 258" fill="none" stroke="#111" stroke-width="0.8" stroke-dasharray="4 6"/>
+
+    <!-- sensor dots -->
+    <g fill="#D1FF00" stroke="#111" stroke-width="1.6">
+      <circle cx="320" cy="270" r="7"/><circle cx="357" cy="244" r="7"/>
+      <circle cx="394" cy="218" r="7"/><circle cx="431" cy="194" r="7"/>
+      <circle cx="468" cy="172" r="7"/><circle cx="505" cy="156" r="7"/>
+      <circle cx="543" cy="146" r="7"/><circle cx="580" cy="142" r="7"/>
+      <circle cx="618" cy="145" r="7"/><circle cx="655" cy="153" r="7"/>
+      <circle cx="693" cy="168" r="7"/><circle cx="730" cy="188" r="7"/>
+      <circle cx="768" cy="211" r="7"/><circle cx="805" cy="235" r="7"/>
+      <circle cx="842" cy="256" r="7"/><circle cx="880" cy="270" r="7"/>
+    </g>
+    <path d="M300 270 L880 270" stroke="#111" stroke-width="2.4"/>
+
+    <!-- main chassis -->
+    <path d="M348 300 Q348 272 390 272 L810 272 Q852 272 852 300 L852 678 Q852 712 810 712 L390 712 Q348 712 348 678 Z" fill="#F5F5F0" stroke="#111" stroke-width="2.6"/>
+    <rect x="366" y="290" width="468" height="404" fill="none" stroke="#111" stroke-width="0.8" stroke-dasharray="3 7" opacity="0.55"/>
+
+    <!-- wheels -->
+    <g>
+      <rect x="282" y="402" width="54" height="150" rx="26" fill="#111"/>
+      <rect x="864" y="402" width="54" height="150" rx="26" fill="#111"/>
+      <circle cx="309" cy="477" r="20" fill="#D1FF00" stroke="#111" stroke-width="1.5"/>
+      <circle cx="891" cy="477" r="20" fill="#D1FF00" stroke="#111" stroke-width="1.5"/>
+      <circle cx="309" cy="477" r="4" fill="#111"/>
+      <circle cx="891" cy="477" r="4" fill="#111"/>
+    </g>
+
+    <!-- motor clamps -->
+    <g stroke="#111" stroke-width="1.6">
+      <rect x="348" y="430" width="82" height="96" rx="12" fill="none"/>
+      <rect x="770" y="430" width="82" height="96" rx="12" fill="none"/>
+      <path d="M365 448h48M365 462h48M365 476h48M365 490h48M365 504h48" stroke-width="0.8" opacity="0.35"/>
+      <path d="M787 448h48M787 462h48M787 476h48M787 490h48M787 504h48" stroke-width="0.8" opacity="0.35"/>
+    </g>
+
+    <!-- battery -->
+    <rect x="500" y="468" width="214" height="150" rx="8" fill="#D1FF00" stroke="#111" stroke-width="1.8"/>
+    <text x="607" y="535" text-anchor="middle" font-family="Consolas, monospace" font-size="13" letter-spacing="1.4" fill="#111">3S · 300 mAh</text>
+    <text x="607" y="555" text-anchor="middle" font-family="Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#111" opacity="0.65">65C · LiPo</text>
+    <path d="M522 585h170" stroke="#111" stroke-width="0.8" opacity="0.35"/>
+
+    <!-- mcu -->
+    <rect x="408" y="360" width="92" height="66" rx="4" fill="#111"/>
+    <text x="454" y="398" text-anchor="middle" font-family="Consolas, monospace" font-size="9" letter-spacing="1" fill="#D1FF00">STM32</text>
+    <text x="454" y="412" text-anchor="middle" font-family="Consolas, monospace" font-size="8" letter-spacing="0.8" fill="#F5F5F0">F411CEU6</text>
+
+    <!-- connectors -->
+    <g fill="none" stroke="#111" stroke-width="1.2">
+      <rect x="404" y="300" width="34" height="26"/>
+      <rect x="452" y="300" width="20" height="26"/>
+      <rect x="750" y="336" width="44" height="20"/>
+      <rect x="606" y="650" width="62" height="24"/>
+      <rect x="700" y="650" width="30" height="24"/>
+      <circle cx="783" cy="400" r="11"/>
+      <rect x="770" y="630" width="26" height="26"/>
+    </g>
+    <text x="611" y="666" font-family="Consolas, monospace" font-size="7" fill="#111">OLED J6</text>
+
+    <!-- misc -->
+    <circle cx="430" cy="640" r="17" fill="none" stroke="#111" stroke-width="1.4"/>
+    <circle cx="430" cy="640" r="5" fill="#111"/>
+    <rect x="758" y="558" width="54" height="34" fill="none" stroke="#111" stroke-width="1.2"/>
+    <path d="M770 566h30M770 574h30M770 582h30" stroke="#111" stroke-width="0.6" opacity="0.4"/>
+
+    <!-- dimensions -->
+    <g stroke="#111" stroke-width="1">
+      <path d="M300 28H900" stroke="#111"/>
+      <path d="M300 20V36M900 20V36"/>
+      <path d="M330 28l10-5v10zM870 28l-10-5v10z" fill="#111"/>
+      <text x="600" y="18" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#111">170 mm</text>
+
+      <path d="M972 272V712"/>
+      <path d="M964 272h16M964 712h16"/>
+      <text x="988" y="497" font-family="Consolas, monospace" font-size="12" fill="#111">153 mm</text>
+
+      <path d="M309 790H891"/>
+      <path d="M309 782v16M891 782v16"/>
+      <text x="600" y="814" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#111">track 116 mm · wheelbase 127 mm</text>
+
+      <path d="M250 402v150M242 402h16M242 552h16" stroke="#111" opacity="0.5"/>
+      <text x="224" y="481" transform="rotate(-90 224 481)" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#111" opacity="0.7">30 mm wheel</text>
+    </g>
+
+    <!-- callouts -->
+    <g font-family="Consolas, monospace" font-size="10.5" fill="#111">
+      <path d="M364 218L242 146H72" stroke="#111" stroke-width="1"/><circle cx="364" cy="218" r="3" fill="#111"/>
+      <text x="72" y="132">16 × QRE1113</text>
+      <text x="72" y="147">R250 mm arc · 9.6 mm pitch</text>
+
+      <path d="M454 360L454 186H226" stroke="#111" stroke-width="1"/><circle cx="454" cy="360" r="3" fill="#111"/>
+      <text x="226" y="172">STM32F411 · 2 kHz PID</text>
+
+      <path d="M714 468L714 380H938" stroke="#111" stroke-width="1"/><circle cx="714" cy="468" r="3" fill="#111"/>
+      <text x="938" y="366" text-anchor="end">3S 300 mAh · XT30</text>
+
+      <path d="M852 477L986 477" stroke="#111" stroke-width="1"/><circle cx="852" cy="477" r="3" fill="#111"/>
+      <text x="994" y="473">N20 12 V</text>
+      <text x="994" y="488">3000 RPM</text>
+
+      <text x="72" y="662" font-size="9" letter-spacing="1.4" opacity="0.6">TECHNOXIAN LF-1</text>
+      <text x="72" y="680" font-size="9" letter-spacing="1.4" opacity="0.6">TOP VIEW · 1:1</text>
+      <text x="72" y="698" font-size="9" letter-spacing="1.4" opacity="0.6">102.9 g READY</text>
+    </g>
+
+    <!-- title block -->
+    <g>
+      <rect x="930" y="742" width="198" height="70" fill="#F5F5F0" stroke="#111" stroke-width="1.2"/>
+      <path d="M930 768h198M1062 768v44" stroke="#111" stroke-width="0.8"/>
+      <text x="942" y="759" font-family="Consolas, monospace" font-size="10" fill="#111">LF-1 / REV C</text>
+      <text x="942" y="786" font-family="Consolas, monospace" font-size="8" fill="#111" opacity="0.6">PCB-AS-CHASSIS</text>
+      <text x="942" y="800" font-family="Consolas, monospace" font-size="8" fill="#111" opacity="0.6">FR4 · 1.6 mm</text>
+      <text x="1074" y="786" font-family="Consolas, monospace" font-size="8" fill="#111" opacity="0.6">2026</text>
+      <text x="1074" y="800" font-family="Consolas, monospace" font-size="8" fill="#111" opacity="0.6">1 / 1</text>
+    </g>
+
+    <!-- lime corner marks -->
+    <g fill="#D1FF00" stroke="#111" stroke-width="1">
+      <rect x="48" y="48" width="18" height="18"/>
+      <rect x="1134" y="48" width="18" height="18"/>
+      <rect x="48" y="784" width="18" height="18"/>
+    </g>
+  </g>
+</svg>

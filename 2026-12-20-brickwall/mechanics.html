@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Mechanics — How a Master Gets Crushed · Brickwall</title>
+<meta name="description" content="Peak, RMS and crest factor explained; threshold, ratio, attack and release; how a look-ahead brickwall limiter ducks peaks and how clipping slices them; LUFS, LRA, true peak and why louder sounds better for about ten seconds.">
+<meta name="theme-color" content="#F4F2EC" id="metaTheme">
+<script>
+(function(){var r=document.documentElement;r.classList.add('js');var t=null;try{t=localStorage.getItem('brickwall-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}r.dataset.theme=t;var m=document.getElementById('metaTheme');if(m)m.setAttribute('content',t==='dark'?'#131313':'#F4F2EC');})();
+</script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brickwall">
+<meta property="og:title" content="The Mechanics — How a Master Gets Crushed · Brickwall">
+<meta property="og:description" content="Peak, RMS and crest factor explained; threshold, ratio, attack and release; how a look-ahead brickwall limiter ducks peaks and how clipping slices them; LUFS, LRA, true peak and why louder sounds better for about ten seconds.">
+<meta property="og:image" content="assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Brickwall — a waveform pinned flat against the ceiling on a black card">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Mechanics — How a Master Gets Crushed · Brickwall">
+<meta name="twitter:description" content="Peak, RMS and crest factor explained; threshold, ratio, attack and release; how a look-ahead brickwall limiter ducks peaks and how clipping slices them; LUFS, LRA, true peak and why louder sounds better for about ten seconds.">
+<meta name="twitter:image" content="assets/img/og.png">
+
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&amp;family=Space+Grotesk:wght@300..700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/home.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="masthead" id="top">
+  <div class="container masthead-in">
+    <a class="brand" href="index.html" aria-label="Brickwall — home">
+      <span class="brand-brick" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="brand-name">Brickwall</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="history.html">The War</a>
+      <a href="mechanics.html" aria-current="page">Mechanics</a>
+      <a href="listening-room.html">Listening Room</a>
+      <a href="case-files.html">Case Files</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="head-actions">
+      <a class="btn btn--mint btn--wa-head" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99m%20reading%20Brickwall%20and%20have%20a%20question%20about%20the%20loudness%20war." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>Message me on WhatsApp</span></a>
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch theme">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3.8"/><path d="M12 2.5v2.2M12 19.3v2.2M4.3 4.3l1.6 1.6M18.1 18.1l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.3 19.7l1.6-1.6M18.1 5.9l1.6-1.6"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="container mobile-cta">
+    <a class="btn btn--mint btn--wa-mobile" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99m%20reading%20Brickwall%20and%20have%20a%20question%20about%20the%20loudness%20war." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>Message me on WhatsApp</span></a>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile" hidden>
+    <a href="index.html"><span class="mn-num" aria-hidden="true">01</span><span class="mn-label">Home</span></a>
+    <a href="history.html"><span class="mn-num" aria-hidden="true">02</span><span class="mn-label">The War</span></a>
+    <a href="mechanics.html" aria-current="page"><span class="mn-num" aria-hidden="true">03</span><span class="mn-label">Mechanics</span></a>
+    <a href="listening-room.html"><span class="mn-num" aria-hidden="true">04</span><span class="mn-label">Listening Room</span></a>
+    <a href="case-files.html"><span class="mn-num" aria-hidden="true">05</span><span class="mn-label">Case Files</span></a>
+    <a href="contact.html"><span class="mn-num" aria-hidden="true">06</span><span class="mn-label">Contact</span></a>
+    <div class="mobile-nav-meta">
+      <a href="https://instagram.com/ngixiw" target="_blank" rel="noopener" aria-label="txiaiw on Instagram, @ngixiw (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span>Instagram · @ngixiw</span></a>
+      <a href="mailto:txiaiw@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7.2 8 6 8-6"/></svg><span>txiaiw@gmail.com</span></a>
+    </div>
+  </nav>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <span aria-current="page">Mechanics</span>
+    </nav>
+    <div class="page-head-row">
+      <div>
+        <p class="kicker">The Mechanics · From waveform to LUFS</p>
+        <h1 class="page-title">How a hit becomes a slab.</h1>
+      </div>
+      <div>
+        <p class="whisper">Three numbers. <strong>One ceiling.</strong></p>
+        <p class="page-standfirst">A loud master is not a mystery and it is not magic. It is a handful of gain stages doing exactly what they were told: <strong>turn down the peaks, turn up the body, repeat</strong>. Here is every dial in the chain, and what each one takes away.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mech-section" id="three-numbers">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="kicker">01 · Reading a waveform</p>
+        <h2 class="section-title">Peak, RMS and crest factor.</h2>
+      </div>
+      <p class="section-deck">Every argument about the loudness war comes down to the distance between a record’s tallest spike and its average body. Three numbers describe that distance.</p>
+    </div>
+
+    <div class="num-grid">
+      <div class="num-card num-card--yellow">
+        <p class="kicker">The spike</p>
+        <div class="num-big">Peak</div>
+        <p>The tallest single sample in a passage, read in <strong>dBFS</strong> — decibels relative to digital full scale. 0 dBFS is the hard ceiling of a 16-bit or floating-point file when it is written out. A snare crack or a kick can sit 10 dB above everything around it.</p>
+      </div>
+      <div class="num-card num-card--mint">
+        <p class="kicker">The body</p>
+        <div class="num-big">RMS</div>
+        <p>The <strong>root mean square</strong> of the waveform over a window: a mathematical average of how much energy the signal carries. Turn a record up and its RMS rises. Compress it flat and RMS rises toward the peak without making the music any more dynamic.</p>
+      </div>
+      <div class="num-card num-card--ultra">
+        <p class="kicker">The gap</p>
+        <div class="num-big">Crest</div>
+        <p><strong>Peak minus RMS.</strong> A big crest factor means the track has room to breathe — quiet verses and sudden hits. A small crest factor means the body has been pushed up close to the ceiling, so every hit has nowhere left to go.</p>
+      </div>
+    </div>
+
+    <div class="diagram-card">
+      <svg viewBox="0 0 900 316" role="img" aria-label="Diagram: the waveform's tallest spike marks peak level, the thickness of its average body marks RMS, and the gap between them is the crest factor. The formula reads crest factor equals peak minus RMS.">
+    <rect width="900" height="316" fill="#131313"/>
+    <g font-family="'Space Mono', ui-monospace, monospace" font-weight="700">
+      <line x1="44" y1="66" x2="536" y2="66" stroke="#ffe600" stroke-width="1.5" stroke-dasharray="5 5"/>
+      <line x1="44" y1="258" x2="536" y2="258" stroke="#ffe600" stroke-width="1.5" stroke-dasharray="5 5"/>
+      <text x="542" y="70" font-size="11" fill="#ffe600">PEAK</text>
+      <text x="542" y="85" font-size="9" fill="#8f8f8f" font-weight="400">0 dBFS ceiling</text>
+      <path d="M44.0 162.0 L45.8 156.5 L47.7 150.6 L49.5 145.4 L51.3 142.3 L53.2 141.9 L55.0 144.6 L56.8 150.0 L58.6 157.0 L60.5 165.6 L62.3 170.7 L64.1 175.0 L66.0 176.7 L67.8 176.2 L69.6 173.9 L71.5 170.6 L73.3 167.0 L75.1 163.3 L77.0 153.6 L78.8 155.6 L80.6 151.6 L82.4 148.0 L84.3 145.5 L86.1 145.1 L87.9 147.6 L89.8 153.4 L91.6 162.0 L93.4 176.5 L95.3 182.1 L97.1 189.7 L98.9 193.4 L100.8 192.4 L102.6 186.9 L104.4 178.3 L106.2 168.4 L108.1 159.1 L109.9 139.9 L111.7 147.3 L113.6 145.4 L115.4 145.8 L117.2 147.6 L119.1 150.5 L120.9 154.5 L122.7 159.9 L124.6 166.8 L126.4 192.9 L128.2 183.8 L130.0 191.3 L131.9 195.6 L133.7 195.0 L135.5 188.7 L137.4 177.1 L139.2 162.0 L141.0 146.2 L142.9 121.4 L144.7 124.0 L146.5 121.5 L148.4 125.1 L150.2 133.4 L152.0 144.2 L153.8 155.3 L155.7 165.0 L157.5 172.5 L159.3 212.9 L161.2 181.3 L163.0 183.2 L164.8 183.4 L166.7 181.1 L168.5 175.5 L170.3 166.0 L172.2 152.9 L174.0 137.8 L175.8 100.8 L177.6 112.6 L179.5 108.4 L181.3 112.4 L183.1 124.2 L185.0 141.9 L186.8 162.0 L188.6 180.6 L190.5 194.5 L192.3 232.9 L194.1 202.2 L196.0 197.0 L197.8 188.4 L199.6 178.3 L201.4 168.3 L203.3 159.0 L205.1 150.2 L206.9 141.9 L208.8 82.4 L210.6 128.6 L212.4 126.4 L214.3 129.6 L216.1 139.4 L217.9 155.5 L219.8 176.0 L221.6 197.4 L223.4 215.4 L225.2 248.8 L227.1 227.5 L228.9 219.0 L230.7 202.8 L232.6 182.4 L234.4 162.0 L236.2 145.1 L238.1 133.8 L239.9 128.6 L241.7 70.1 L243.6 132.5 L245.4 138.5 L247.2 146.1 L249.0 155.0 L250.9 165.8 L252.7 178.4 L254.5 191.9 L256.4 204.4 L258.2 256.8 L260.0 214.9 L261.9 208.2 L263.7 192.6 L265.5 170.3 L267.4 145.1 L269.2 121.9 L271.0 105.0 L272.8 97.5 L274.7 66.8 L276.5 111.2 L278.3 127.6 L280.2 145.6 L282.0 162.0 L283.8 174.8 L285.7 183.5 L287.5 188.4 L289.3 190.6 L291.2 255.0 L293.0 187.7 L294.8 181.6 L296.6 171.3 L298.5 156.7 L300.3 139.0 L302.1 120.9 L304.0 105.9 L305.8 97.7 L307.6 73.5 L309.5 110.1 L311.3 129.6 L313.1 153.7 L315.0 177.8 L316.8 197.4 L318.6 209.3 L320.4 212.6 L322.3 208.1 L324.1 243.7 L325.9 185.9 L327.8 173.3 L329.6 162.0 L331.4 152.3 L333.3 143.9 L335.1 136.7 L336.9 131.1 L338.8 128.2 L340.6 88.8 L342.4 136.9 L344.2 150.2 L346.1 168.5 L347.9 188.9 L349.7 207.6 L351.6 220.7 L353.4 225.4 L355.2 220.5 L357.1 225.4 L358.9 188.6 L360.7 168.4 L362.6 150.5 L364.4 137.6 L366.2 130.8 L368.0 129.7 L369.9 133.0 L371.7 138.8 L373.5 109.3 L375.4 153.6 L377.2 162.0 L379.0 171.2 L380.9 181.1 L382.7 190.6 L384.5 198.0 L386.4 201.2 L388.2 198.4 L390.0 203.8 L391.8 174.1 L393.7 155.7 L395.5 137.5 L397.3 122.8 L399.2 114.6 L401.0 113.9 L402.8 120.2 L404.7 131.5 L406.5 130.7 L408.3 158.1 L410.2 168.7 L412.0 175.9 L413.8 179.9 L415.6 181.2 L417.5 180.7 L419.3 178.7 L421.1 175.2 L423.0 183.5 L424.8 162.0 L426.6 152.4 L428.5 142.0 L430.3 132.7 L432.1 126.5 L434.0 125.2 L435.8 129.7 L437.6 139.3 L439.4 149.2 L441.3 166.6 L443.1 179.1 L444.9 187.6 L446.8 191.2 L448.6 189.9 L450.4 185.0 L452.3 178.1 L454.1 170.7 L455.9 167.6 L457.8 158.5 L459.6 154.2 L461.4 150.9 L463.2 148.5 L465.1 147.2 L466.9 147.4 L468.7 149.8 L470.6 154.8 L472.4 162.0 L474.2 170.6 L476.1 179.1 L477.9 185.7 L479.7 189.1 L481.6 188.5 L483.4 183.9 L485.2 176.5 L487.0 167.7 L488.9 157.9 L490.7 152.9 L492.5 149.0 L494.4 147.9 L496.2 148.9 L498.0 151.3 L499.9 154.4 L501.7 157.7 L503.5 160.9 L505.4 169.1 L507.2 167.5 L509.0 170.8 L510.8 173.6 L512.7 175.2 L514.5 175.1 L516.3 172.7 L518.2 168.2 L520.0 162.0 " fill="none" stroke="#3cffd0" stroke-width="2.4" stroke-linejoin="round"/>
+      <line x1="44" y1="162" x2="520" y2="162" stroke="rgba(255,255,255,.2)" stroke-width="1"/>
+      <line x1="44" y1="126" x2="520" y2="126" stroke="#ff5ca8" stroke-width="1.2" stroke-dasharray="2 4"/>
+      <line x1="44" y1="198" x2="520" y2="198" stroke="#ff5ca8" stroke-width="1.2" stroke-dasharray="2 4"/>
+      <text x="46" y="214" font-size="10" fill="#ff5ca8">RMS · AVERAGE BODY</text>
+      <text x="46" y="229" font-size="9" fill="#8f8f8f" font-weight="400">how loud the passage feels on average</text>
+      <text x="46" y="56" font-size="10" fill="#ffe600">PEAK · LOUDEST SAMPLE</text>
+      <g>
+        <line x1="704" y1="66" x2="704" y2="126" stroke="rgba(255,255,255,.5)" stroke-width="1.4"/>
+        <line x1="694" y1="66" x2="714" y2="66" stroke="rgba(255,255,255,.5)" stroke-width="1.4"/>
+        <line x1="694" y1="126" x2="714" y2="126" stroke="rgba(255,255,255,.5)" stroke-width="1.4"/>
+        <text x="728" y="96" font-size="30" fill="#ffffff" font-family="'Anton', Impact, sans-serif" font-weight="400" letter-spacing="1">CREST</text>
+        <text x="728" y="116" font-size="30" fill="#ffe600" font-family="'Anton', Impact, sans-serif" font-weight="400" letter-spacing="1">FACTOR</text>
+        <text x="728" y="140" font-size="10" fill="#cfcfcf">= PEAK − RMS</text>
+      </g>
+      <line x1="728" y1="172" x2="870" y2="172" stroke="rgba(255,255,255,.18)"/>
+      <text x="728" y="192" font-size="9.5" fill="#8f8f8f" font-weight="400">Big crest: punch,</text>
+      <text x="728" y="207" font-size="9.5" fill="#8f8f8f" font-weight="400">transients, dynamics.</text>
+      <text x="728" y="228" font-size="9.5" fill="#8f8f8f" font-weight="400">Small crest: a slab.</text>
+      <text x="44" y="296" font-size="8.5" fill="#8f8f8f" letter-spacing="1.2">ONE ILLUSTRATIVE PASSAGE · PEAK, RMS AND CREST ARE MEASURED OVER THE SAME WINDOW</text>
+    </g>
+  </svg>
+    </div>
+    <p class="diagram-cap">Fig. 01 — One illustrative passage, not a recording. The Dynamic Range database’s DR score is a related crest-like measure, averaged across an album’s tracks.</p>
+  </div>
+</section>
+
+<section class="mech-section" id="compressor">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="kicker">02 · Inside the compressor</p>
+        <h2 class="section-title">Seven controls, one job: shrink the peaks.</h2>
+      </div>
+      <p class="section-deck">A compressor is an automatic volume rider. When the signal crosses a threshold, it turns the signal down by an amount set by the ratio — quickly on the way in, slowly on the way out. Makeup gain then restores the level.</p>
+    </div>
+
+    <div class="dials-grid">
+      <div class="dial-card dial-card--half">
+        <div class="dial-top"><span class="dial-name">Threshold</span><span class="dial-tag">−18 dB</span></div>
+        <p>Where the compressor starts working. Everything <strong>below</strong> the threshold passes untouched; everything above it is turned down according to the ratio. Lower the threshold and more of the song gets squeezed.</p>
+      </div>
+      <div class="dial-card dial-card--half">
+        <div class="dial-top"><span class="dial-name">Knee</span><span class="dial-tag">18 dB</span></div>
+        <p>How sharply compression engages. A <strong>soft knee</strong> eases in gradually around the threshold, which can sound natural. A <strong>hard knee</strong> snaps on at the line — obvious, and easy to hear as pumping when the whole mix crosses it.</p>
+      </div>
+      <div class="dial-card dial-card--third">
+        <div class="dial-top"><span class="dial-name">Ratio</span><span class="dial-tag">2.2 : 1</span></div>
+        <p>How much of each decibel above the threshold is let through. At <strong>2:1</strong>, two decibels over becomes one decibel out. At 20:1 the compressor is close to a limiter; above that it is effectively brick-walling.</p>
+      </div>
+      <div class="dial-card dial-card--third">
+        <div class="dial-top"><span class="dial-name">Attack</span><span class="dial-tag">25 ms</span></div>
+        <p>How fast the gain clamps down. A slow attack lets the initial transient through — that is the <strong>punch</strong>. A very fast attack catches the transient too, flattening the hit into the body of the sound.</p>
+      </div>
+      <div class="dial-card dial-card--third">
+        <div class="dial-top"><span class="dial-name">Release</span><span class="dial-tag">300 ms</span></div>
+        <p>How fast the gain lets go. A long, slow release lifts the quiet tail after each hit — a breathing effect called <strong>pumping</strong>. Push the release too fast and the gain flutters on bass notes and cymbals.</p>
+      </div>
+      <div class="dial-card dial-card--half">
+        <div class="dial-top"><span class="dial-name">Makeup gain</span><span class="dial-tag">+12 dB</span></div>
+        <p>Compression makes a signal quieter, so the output is turned back up. This is the step that turns “more controlled” into <strong>“louder”</strong>: every peak that got pushed down is now lifted together with the body, until the loudest moment touches the ceiling.</p>
+      </div>
+      <div class="dial-card dial-card--half">
+        <div class="dial-top"><span class="dial-name">Look-ahead</span><span class="dial-tag">5 ms</span></div>
+        <p>A brickwall limiter delays the audio by a few milliseconds and reads ahead, so it can start ducking gain <strong>before</strong> a peak arrives. That is what lets it hold a ceiling with less distortion than a clipper — and what made the 1994 Waves L1 a mastering revolution.</p>
+      </div>
+    </div>
+
+    <p class="mech-note"><strong>Not a villain by itself.</strong> Gentle bus compression glues a drum kit and a vocal together, and a slow 2:1 squeeze is on countless great records. The loudness war is what happens when makeup gain, a fast attack and a hard ceiling are pushed until the song stops moving.</p>
+  </div>
+</section>
+
+<section class="mech-section" id="brickwall">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="kicker">03 · Brickwalls &amp; clipping</p>
+        <h2 class="section-title">The limiter ducks. The clipper slices.</h2>
+      </div>
+      <p class="section-deck">A look-ahead limiter turns the gain down around a peak so the waveform stays rounded under the ceiling. A clipper does not ask: it cuts the top off the wave and leaves a flat shoulder. Both raise average loudness. They fail in different ways.</p>
+    </div>
+
+    <div class="diagram-card">
+      <svg viewBox="0 0 900 320" role="img" aria-label="Two diagrams. A look-ahead limiter turns the gain down just before a peak so the waveform stays rounded under the ceiling; a hard clipper slices the peaks off flat.">
+    <rect width="900" height="320" fill="#131313"/>
+    <rect x="20" y="20" width="428" height="280" rx="16" fill="#1b1b1b" stroke="rgba(255,255,255,.14)"/>
+    <rect x="452" y="20" width="428" height="280" rx="16" fill="#1b1b1b" stroke="rgba(255,255,255,.14)"/>
+    <g font-family="'Space Mono', ui-monospace, monospace" font-weight="700">
+      <text x="42" y="52" font-size="11" fill="#3cffd0">LOOK-AHEAD LIMITER</text>
+      <text x="42" y="68" font-size="8.5" fill="#8f8f8f" font-weight="400" letter-spacing="0.6">gain ducks before the peak arrives, then recovers</text>
+      <text x="474" y="52" font-size="11" fill="#ffe600">HARD CLIPPER</text>
+      <text x="474" y="68" font-size="8.5" fill="#8f8f8f" font-weight="400" letter-spacing="0.6">peaks are sliced flat — bright harmonics ring</text>
+
+      <line x1="42" y1="139.24" x2="426" y2="139.24" stroke="#ffe600" stroke-width="1.2" stroke-dasharray="4 5"/>
+      <line x1="42" y1="252.76" x2="426" y2="252.76" stroke="#ffe600" stroke-width="1.2" stroke-dasharray="4 5"/>
+      <line x1="42" y1="196" x2="426" y2="196" stroke="rgba(255,255,255,.16)"/>
+      <path d="M46.0 196.0 L47.7 191.4 L49.3 186.6 L51.0 181.6 L52.7 176.5 L54.3 171.4 L56.0 166.3 L57.6 161.2 L59.3 156.3 L61.0 151.6 L62.6 147.2 L64.3 143.0 L66.0 139.2 L67.6 135.9 L69.3 132.9 L71.0 130.5 L72.6 128.6 L74.3 127.2 L75.9 126.4 L77.6 126.3 L79.3 126.7 L80.9 127.8 L82.6 129.5 L84.3 131.9 L85.9 134.9 L87.6 138.5 L89.3 142.7 L90.9 147.4 L92.6 152.7 L94.2 158.5 L95.9 164.8 L97.6 171.4 L99.2 178.4 L100.9 185.6 L102.6 193.1 L104.2 200.8 L105.9 208.6 L107.6 216.4 L109.2 224.1 L110.9 231.8 L112.5 239.2 L114.2 246.4 L115.9 253.3 L117.5 259.8 L119.2 265.8 L120.9 271.4 L122.5 276.3 L124.2 280.7 L125.9 284.3 L127.5 287.3 L129.2 289.5 L130.8 291.0 L132.5 291.6 L134.2 291.5 L135.8 290.5 L137.5 288.7 L139.2 286.0 L140.8 282.6 L142.5 278.4 L144.2 273.5 L145.8 267.8 L147.5 261.5 L149.1 254.5 L150.8 247.0 L152.5 239.0 L154.1 230.5 L155.8 221.6 L157.5 212.5 L159.1 203.1 L160.8 193.6 L162.5 184.1 L164.1 174.5 L165.8 165.1 L167.4 155.8 L169.1 146.9 L170.8 138.3 L172.4 130.1 L174.1 122.4 L175.8 115.3 L177.4 108.9 L179.1 103.1 L180.8 98.1 L182.4 93.9 L184.1 90.5 L185.7 88.0 L187.4 86.5 L189.1 85.8 L190.7 86.1 L192.4 87.3 L194.1 89.4 L195.7 92.4 L197.4 96.4 L199.1 101.2 L200.7 106.8 L202.4 113.1 L204.0 120.2 L205.7 128.0 L207.4 136.3 L209.0 145.2 L210.7 154.5 L212.4 164.2 L214.0 174.2 L215.7 184.4 L217.4 194.7 L219.0 205.0 L220.7 215.3 L222.3 225.4 L224.0 235.3 L225.7 244.8 L227.3 253.9 L229.0 262.6 L230.7 270.7 L232.3 278.1 L234.0 284.9 L235.7 290.9 L237.3 296.0 L239.0 300.4 L240.6 303.9 L242.3 306.4 L244.0 308.0 L245.6 308.7 L247.3 308.4 L249.0 307.2 L250.6 305.0 L252.3 301.9 L254.0 297.9 L255.6 293.1 L257.3 287.5 L258.9 281.1 L260.6 274.0 L262.3 266.3 L263.9 258.1 L265.6 249.3 L267.3 240.2 L268.9 230.7 L270.6 220.9 L272.3 211.0 L273.9 201.0 L275.6 191.0 L277.2 181.1 L278.9 171.4 L280.6 162.0 L282.2 152.9 L283.9 144.2 L285.6 136.0 L287.2 128.4 L288.9 121.4 L290.6 115.1 L292.2 109.5 L293.9 104.7 L295.5 100.7 L297.2 97.5 L298.9 95.2 L300.5 93.7 L302.2 93.1 L303.9 93.4 L305.5 94.6 L307.2 96.6 L308.9 99.4 L310.5 103.1 L312.2 107.4 L313.8 112.5 L315.5 118.2 L317.2 124.5 L318.8 131.4 L320.5 138.7 L322.2 146.5 L323.8 154.5 L325.5 162.8 L327.2 171.3 L328.8 179.9 L330.5 188.5 L332.1 197.1 L333.8 205.5 L335.5 213.7 L337.1 221.7 L338.8 229.4 L340.5 236.6 L342.1 243.4 L343.8 249.7 L345.5 255.4 L347.1 260.5 L348.8 265.0 L350.4 268.9 L352.1 272.0 L353.8 274.5 L355.4 276.2 L357.1 277.2 L358.8 277.5 L360.4 277.1 L362.1 276.0 L363.8 274.2 L365.4 271.8 L367.1 268.8 L368.7 265.2 L370.4 261.2 L372.1 256.6 L373.7 251.6 L375.4 246.3 L377.1 240.6 L378.7 234.7 L380.4 228.6 L382.1 222.4 L383.7 216.1 L385.4 209.9 L387.0 203.6 L388.7 197.5 L390.4 191.6 L392.0 185.8 L393.7 180.4 L395.4 175.3 L397.0 170.5 L398.7 166.2 L400.4 162.3 L402.0 158.9 L403.7 156.0 L405.3 153.6 L407.0 151.8 L408.7 150.5 L410.3 150.0 L412.0 150.4 " fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.4" stroke-dasharray="3 4"/>
+      <path d="M46.0 196.0 L47.7 191.4 L49.3 186.6 L51.0 181.6 L52.7 176.5 L54.3 171.4 L56.0 166.3 L57.6 161.2 L59.3 156.3 L61.0 151.6 L62.6 147.2 L64.3 143.0 L66.0 139.2 L67.6 139.2 L69.3 139.2 L71.0 139.2 L72.6 139.2 L74.3 139.2 L75.9 139.2 L77.6 139.2 L79.3 139.2 L80.9 139.2 L82.6 139.2 L84.3 139.2 L85.9 139.2 L87.6 139.2 L89.3 142.7 L90.9 147.4 L92.6 152.7 L94.2 158.5 L95.9 164.8 L97.6 171.4 L99.2 178.4 L100.9 185.6 L102.6 193.1 L104.2 200.8 L105.9 208.6 L107.6 216.4 L109.2 224.1 L110.9 231.8 L112.5 239.2 L114.2 246.4 L115.9 252.8 L117.5 252.8 L119.2 252.8 L120.9 252.8 L122.5 252.8 L124.2 252.8 L125.9 252.8 L127.5 252.8 L129.2 252.8 L130.8 252.8 L132.5 252.8 L134.2 252.8 L135.8 252.8 L137.5 252.8 L139.2 252.8 L140.8 252.8 L142.5 252.8 L144.2 252.8 L145.8 252.8 L147.5 252.8 L149.1 252.8 L150.8 247.0 L152.5 239.0 L154.1 230.5 L155.8 221.6 L157.5 212.5 L159.1 203.1 L160.8 193.6 L162.5 184.1 L164.1 174.5 L165.8 165.1 L167.4 155.8 L169.1 146.9 L170.8 139.2 L172.4 139.2 L174.1 139.2 L175.8 139.2 L177.4 139.2 L179.1 139.2 L180.8 139.2 L182.4 139.2 L184.1 139.2 L185.7 139.2 L187.4 139.2 L189.1 139.2 L190.7 139.2 L192.4 139.2 L194.1 139.2 L195.7 139.2 L197.4 139.2 L199.1 139.2 L200.7 139.2 L202.4 139.2 L204.0 139.2 L205.7 139.2 L207.4 139.2 L209.0 145.2 L210.7 154.5 L212.4 164.2 L214.0 174.2 L215.7 184.4 L217.4 194.7 L219.0 205.0 L220.7 215.3 L222.3 225.4 L224.0 235.3 L225.7 244.8 L227.3 252.8 L229.0 252.8 L230.7 252.8 L232.3 252.8 L234.0 252.8 L235.7 252.8 L237.3 252.8 L239.0 252.8 L240.6 252.8 L242.3 252.8 L244.0 252.8 L245.6 252.8 L247.3 252.8 L249.0 252.8 L250.6 252.8 L252.3 252.8 L254.0 252.8 L255.6 252.8 L257.3 252.8 L258.9 252.8 L260.6 252.8 L262.3 252.8 L263.9 252.8 L265.6 249.3 L267.3 240.2 L268.9 230.7 L270.6 220.9 L272.3 211.0 L273.9 201.0 L275.6 191.0 L277.2 181.1 L278.9 171.4 L280.6 162.0 L282.2 152.9 L283.9 144.2 L285.6 139.2 L287.2 139.2 L288.9 139.2 L290.6 139.2 L292.2 139.2 L293.9 139.2 L295.5 139.2 L297.2 139.2 L298.9 139.2 L300.5 139.2 L302.2 139.2 L303.9 139.2 L305.5 139.2 L307.2 139.2 L308.9 139.2 L310.5 139.2 L312.2 139.2 L313.8 139.2 L315.5 139.2 L317.2 139.2 L318.8 139.2 L320.5 139.2 L322.2 146.5 L323.8 154.5 L325.5 162.8 L327.2 171.3 L328.8 179.9 L330.5 188.5 L332.1 197.1 L333.8 205.5 L335.5 213.7 L337.1 221.7 L338.8 229.4 L340.5 236.6 L342.1 243.4 L343.8 249.7 L345.5 252.8 L347.1 252.8 L348.8 252.8 L350.4 252.8 L352.1 252.8 L353.8 252.8 L355.4 252.8 L357.1 252.8 L358.8 252.8 L360.4 252.8 L362.1 252.8 L363.8 252.8 L365.4 252.8 L367.1 252.8 L368.7 252.8 L370.4 252.8 L372.1 252.8 L373.7 251.6 L375.4 246.3 L377.1 240.6 L378.7 234.7 L380.4 228.6 L382.1 222.4 L383.7 216.1 L385.4 209.9 L387.0 203.6 L388.7 197.5 L390.4 191.6 L392.0 185.8 L393.7 180.4 L395.4 175.3 L397.0 170.5 L398.7 166.2 L400.4 162.3 L402.0 158.9 L403.7 156.0 L405.3 153.6 L407.0 151.8 L408.7 150.5 L410.3 150.0 L412.0 150.4 " fill="none" stroke="#3cffd0" stroke-width="2.6" stroke-linejoin="round"/>
+      <text x="428" y="132.24" font-size="8" fill="#ffe600" text-anchor="end">CEILING</text>
+      <text x="42" y="282" font-size="8.5" fill="#8f8f8f" font-weight="400">— — input · —— output (gain ridden down)</text>
+
+      <line x1="474" y1="139.24" x2="858" y2="139.24" stroke="#ffe600" stroke-width="1.2" stroke-dasharray="4 5"/>
+      <line x1="474" y1="252.76" x2="858" y2="252.76" stroke="#ffe600" stroke-width="1.2" stroke-dasharray="4 5"/>
+      <line x1="474" y1="196" x2="858" y2="196" stroke="rgba(255,255,255,.16)"/>
+      <path d="M488.0 196.0 L489.7 191.4 L491.3 186.6 L493.0 181.6 L494.7 176.5 L496.3 171.4 L498.0 166.3 L499.6 161.2 L501.3 156.3 L503.0 151.6 L504.6 147.2 L506.3 143.0 L508.0 139.2 L509.6 139.2 L511.3 139.2 L513.0 139.2 L514.6 139.2 L516.3 139.2 L517.9 139.2 L519.6 139.2 L521.3 139.2 L522.9 139.2 L524.6 139.2 L526.3 139.2 L527.9 139.2 L529.6 139.2 L531.3 142.7 L532.9 147.4 L534.6 152.7 L536.2 158.5 L537.9 164.8 L539.6 171.4 L541.2 178.4 L542.9 185.6 L544.6 193.1 L546.2 200.8 L547.9 208.6 L549.6 216.4 L551.2 224.1 L552.9 231.8 L554.5 239.2 L556.2 246.4 L557.9 252.8 L559.5 252.8 L561.2 252.8 L562.9 252.8 L564.5 252.8 L566.2 252.8 L567.9 252.8 L569.5 252.8 L571.2 252.8 L572.8 252.8 L574.5 252.8 L576.2 252.8 L577.8 252.8 L579.5 252.8 L581.2 252.8 L582.8 252.8 L584.5 252.8 L586.2 252.8 L587.8 252.8 L589.5 252.8 L591.1 252.8 L592.8 247.0 L594.5 239.0 L596.1 230.5 L597.8 221.6 L599.5 212.5 L601.1 203.1 L602.8 193.6 L604.5 184.1 L606.1 174.5 L607.8 165.1 L609.4 155.8 L611.1 146.9 L612.8 139.2 L614.4 139.2 L616.1 139.2 L617.8 139.2 L619.4 139.2 L621.1 139.2 L622.8 139.2 L624.4 139.2 L626.1 139.2 L627.7 139.2 L629.4 139.2 L631.1 139.2 L632.7 139.2 L634.4 139.2 L636.1 139.2 L637.7 139.2 L639.4 139.2 L641.1 139.2 L642.7 139.2 L644.4 139.2 L646.0 139.2 L647.7 139.2 L649.4 139.2 L651.0 145.2 L652.7 154.5 L654.4 164.2 L656.0 174.2 L657.7 184.4 L659.4 194.7 L661.0 205.0 L662.7 215.3 L664.3 225.4 L666.0 235.3 L667.7 244.8 L669.3 252.8 L671.0 252.8 L672.7 252.8 L674.3 252.8 L676.0 252.8 L677.7 252.8 L679.3 252.8 L681.0 252.8 L682.6 252.8 L684.3 252.8 L686.0 252.8 L687.6 252.8 L689.3 252.8 L691.0 252.8 L692.6 252.8 L694.3 252.8 L696.0 252.8 L697.6 252.8 L699.3 252.8 L700.9 252.8 L702.6 252.8 L704.3 252.8 L705.9 252.8 L707.6 249.3 L709.3 240.2 L710.9 230.7 L712.6 220.9 L714.3 211.0 L715.9 201.0 L717.6 191.0 L719.2 181.1 L720.9 171.4 L722.6 162.0 L724.2 152.9 L725.9 144.2 L727.6 139.2 L729.2 139.2 L730.9 139.2 L732.6 139.2 L734.2 139.2 L735.9 139.2 L737.5 139.2 L739.2 139.2 L740.9 139.2 L742.5 139.2 L744.2 139.2 L745.9 139.2 L747.5 139.2 L749.2 139.2 L750.9 139.2 L752.5 139.2 L754.2 139.2 L755.8 139.2 L757.5 139.2 L759.2 139.2 L760.8 139.2 L762.5 139.2 L764.2 146.5 L765.8 154.5 L767.5 162.8 L769.2 171.3 L770.8 179.9 L772.5 188.5 L774.1 197.1 L775.8 205.5 L777.5 213.7 L779.1 221.7 L780.8 229.4 L782.5 236.6 L784.1 243.4 L785.8 249.7 L787.5 252.8 L789.1 252.8 L790.8 252.8 L792.4 252.8 L794.1 252.8 L795.8 252.8 L797.4 252.8 L799.1 252.8 L800.8 252.8 L802.4 252.8 L804.1 252.8 L805.8 252.8 L807.4 252.8 L809.1 252.8 L810.7 252.8 L812.4 252.8 L814.1 252.8 L815.7 251.6 L817.4 246.3 L819.1 240.6 L820.7 234.7 L822.4 228.6 L824.1 222.4 L825.7 216.1 L827.4 209.9 L829.0 203.6 L830.7 197.5 L832.4 191.6 L834.0 185.8 L835.7 180.4 L837.4 175.3 L839.0 170.5 L840.7 166.2 L842.4 162.3 L844.0 158.9 L845.7 156.0 L847.3 153.6 L849.0 151.8 L850.7 150.5 L852.3 150.0 L854.0 150.4 " fill="none" stroke="#ffe600" stroke-width="2.6" stroke-linejoin="round"/>
+      <text x="860" y="132.24" font-size="8" fill="#ffe600" text-anchor="end">CEILING</text>
+      <text x="474" y="282" font-size="8.5" fill="#8f8f8f" font-weight="400">—— clipped output: flat tops, squared shoulders</text>
+    </g>
+  </svg>
+    </div>
+    <p class="diagram-cap">Fig. 02 — Schematic, not a measured recording. Dashed lines are the ceiling; the faint trace is the input before gain reduction.</p>
+
+    <div class="mech-copy">
+      <p>When Waves shipped the <strong>L1 Ultramaximizer</strong> in 1994, it put a look-ahead brickwall limiter inside every bedroom and every major studio. A chain of two or three limiters could hold a mix at −6, −5, −4 dBFS RMS without obvious overload. In 1995, Oasis’s <i>(What’s the Story) Morning Glory?</i> averaged around <strong>−8 dBFS RMS</strong> on many tracks. By 1999, <i>Californication</i> was clipping on its loudest passages — the waveform itself had stopped fitting under the glass.</p>
+      <p>A limiter still leaves some shape; enough fast compression and gain riding, however, leaves transients nowhere to live. A hard clipper goes further, shearing off the top of every peak. The ear hears that as <strong>distortion</strong> — odd harmonics, a gritty edge on vocals, a smeared cymbal wash, a bass that seems to be everywhere and nowhere.</p>
+      <p>The unit conversion is the pincer that squeezed the war: an increase of <strong>+3 dB needs twice the amplifier power</strong>, while roughly <strong>+10 dB is heard as about twice as loud</strong>. To make a record noticeably louder than the competition, a mastering engineer needed not ten percent more level but several decibels — which meant crushing peaks that were already close to the ceiling.</p>
+    </div>
+
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Table of audio meters">
+      <table class="meter-table">
+        <caption class="sr-only">Meters used to measure loudness and dynamics</caption>
+        <thead>
+          <tr><th scope="col">Metric</th><th scope="col">What it measures</th><th scope="col">What to watch for</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Peak (dBFS)</th><td>The single highest sample in a file.</td><td>Hits 0 dBFS when a master is pushed. A file full of 0 dBFS peaks is already out of room.</td></tr>
+          <tr><th scope="row">RMS (dBFS)</th><td>Average signal energy over a chosen window.</td><td>Rises with compression and makeup gain. On its own it says nothing about punch — only level.</td></tr>
+          <tr><th scope="row">Crest factor (dB)</th><td>Peak level minus RMS over the same window.</td><td>Falls when peaks are flattened. The rougher cousin of DR; a small number means a slab.</td></tr>
+          <tr><th scope="row">LUFS / LKFS</th><td>K-weighted, gated perceived loudness on a full-scale reference, standardised in ITU-R BS.1770.</td><td>The number streaming services normalise to: Spotify −14 LUFS, EBU R 128 −23 LUFS, AES TD1008 −14 / −16 / −18.</td></tr>
+          <tr><th scope="row">True Peak (dBTP)</th><td>Inter-sample peaks that can appear when a digital signal is reconstructed to analogue.</td><td>Can exceed 0 dBFS even when sample peaks read lower. EBU R 128 asks for a ceiling of −1 dBTP; lossy codecs can overshoot further.</td></tr>
+          <tr><th scope="row">LRA (LU)</th><td>Loudness range: the spread from quiet passages to loud ones across a programme.</td><td>A wider LRA generally means verses and choruses still differ in level. A tiny LRA is a flat line.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="diagram-cap">Meters are diagnostic tools, not verdicts: a quiet acoustic recording can be dynamic while a dense metal mix is legitimately compressed.</p>
+  </div>
+</section>
+
+<section class="mech-section" id="meters">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="kicker">04 · How loudness is measured</p>
+        <h2 class="section-title">The ear has a curve. LUFS has a formula.</h2>
+      </div>
+      <p class="section-deck">Peak and RMS are physics. Loudness is perception — and perception is uneven: mid frequencies and a little treble sound louder than deep bass at the same voltage. LUFS fixes that with a filter and a gate.</p>
+    </div>
+
+    <div class="percept-grid">
+      <div class="percept-copy">
+        <p><strong>ITU-R BS.1770</strong> defines how to measure loudness. The signal is passed through <strong>K-weighting</strong> — a high-shelf boost above roughly 2 kHz plus a high-pass rumble filter — then averaged over blocks of audio. Blocks more than 70 LU below the ungated average (silence, gaps, fade-outs) are dropped so they do not drag the score down.</p>
+        <p>The result is expressed in <strong>LUFS</strong>, or LKFS in some documents: loudness units relative to full scale. One LU is one decibel of loudness change. <strong>LRA</strong> (loudness range) compares the quiet and loud blocks of the same programme and reports the spread in LU, which is why a master can be loud and still have a wide LRA if its verses are left quiet.</p>
+        <p>Broadcasters set a shared target first. <strong>EBU R 128</strong> — first published in 2010, revised in 2023 — puts television at <strong>−23 LUFS</strong> with a true-peak ceiling of <strong>−1 dBTP</strong>. The AES moved from TD1004 (2015, −16 to −20 LUFS) to <strong>TD1008</strong> (2021): −14 LUFS for album-normalised music, −16 LUFS for track-normalised music, −18 LUFS for speech and assorted audio. Streaming platforms then wrote their own numbers; Spotify’s default is −14 LUFS, with Quiet at −19 and Loud at −11.</p>
+      </div>
+      <div class="stat-stack">
+        <div class="stat-box stat-box--yellow"><b>−14</b><span>LUFS · Spotify default target (Loud −11, Quiet −19). Reported targets for YouTube and Tidal sit nearby.</span></div>
+        <div class="stat-box stat-box--mint"><b>−23</b><span>LUFS · EBU R 128 broadcast target, with a −1 dBTP true-peak ceiling.</span></div>
+        <div class="stat-box stat-box--ultra"><b>−1</b><span>dBTP · true-peak ceiling for broadcast under EBU R 128; lossy encoders can push peaks higher.</span></div>
+        <div class="stat-box stat-box--yellow"><b>96</b><span>dB · theoretical dynamic range of 16-bit audio (44.1 kHz CD), far beyond vinyl’s practical 55–65 dB.</span></div>
+      </div>
+    </div>
+
+    <div class="chain-box" tabindex="0" role="region" aria-label="Mastering and playback chain">
+      <div class="chain-row"><span class="chain-key">Source</span><span class="chain-val">Raw mix · peaks well below 0 dBFS, full dynamics intact</span></div>
+      <div class="chain-row"><span class="chain-key">Mix bus</span><span class="chain-val">Gentle bus compression · 2:1 ratio, slow attack, soft knee <span>· glue, not squash</span></span></div>
+      <div class="chain-row"><span class="chain-key">Master EQ</span><span class="chain-val">Tilt and air · bass trimmed, presence lifted <span>· changes tone, not level</span></span></div>
+      <div class="chain-row"><span class="chain-key">Compressor</span><span class="chain-val">Fast heavy gain reduction · 10:1 to 20:1, millisecond attack <span>· peaks pinned, body pushed up</span></span></div>
+      <div class="chain-row"><span class="chain-key">Limiter</span><span class="chain-val">Look-ahead brickwall · ceiling 0 dBFS, gain driven +6 to +12 dB <span>· the slab</span></span></div>
+      <div class="chain-row"><span class="chain-key">Clip stage</span><span class="chain-val">Optional hard clipper or push into the converter <span>· flat-topped waves, odd harmonics</span></span></div>
+      <div class="chain-row"><span class="chain-key">Codec</span><span class="chain-val">AAC / Opus / MP3 lossy encoding <span>· inter-sample overshoot and ringing</span></span></div>
+      <div class="chain-row"><span class="chain-key">Streaming</span><span class="chain-val">Loudness normalisation to −14 LUFS <span>· loud masters turned down; quiet ones usually not turned up</span></span></div>
+      <div class="chain-row"><span class="chain-key">Listener</span><span class="chain-val">Volume-matched playback <span>· the only remaining difference is punch, tone and distortion</span></span></div>
+    </div>
+    <p class="diagram-cap">Fig. 03 — A typical loud master’s journey. Not every record passes every stage; the order and settings vary by engineer.</p>
+  </div>
+</section>
+
+<section class="mech-section" id="perception">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="kicker">05 · The listening bias</p>
+        <h2 class="section-title">Why louder sounds better — for about ten seconds.</h2>
+      </div>
+      <p class="section-deck">In blind tests where one copy is simply turned up, listeners reliably prefer the louder one. That is not a flaw in taste; it is how hearing works. It is also why the loudness war was so hard to argue against inside a mastering suite.</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card why-card--a">
+        <p class="kicker">First impression</p>
+        <h3>Louder reads as clearer.</h3>
+        <p>At matched settings, a few dB more level makes bass feel fuller, vocals more forward and detail more obvious. In a quick A/B in a studio or a label meeting, <strong>the louder master wins</strong> almost every time. The listener credits the mix, not the gain knob.</p>
+      </div>
+      <div class="why-card why-card--b">
+        <p class="kicker">The catch</p>
+        <h3>The ear re-centres in seconds.</h3>
+        <p>Hearing adapts. The extra loudness stops registering, and all that remains is what the limiter took out: <strong>no quiet verse to set up the chorus</strong>, no snare crack standing above the guitars, no space between notes. Turn it down and the record does not get quieter and grander — it gets thinner.</p>
+      </div>
+      <div class="why-card why-card--c">
+        <p class="kicker">The test</p>
+        <h3>Match the level to hear the truth.</h3>
+        <p>Level-match the two masters and the preference often flips. That is the whole idea behind <strong>Dynamic Range Day</strong> (2010), the DR database and the Listening Room on this site: remove volume from the comparison and judge punch, tone and distortion on their own.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container page-end">
+  <div class="next-band">
+    <div class="next-inner">
+      <div>
+        <p class="kicker">Next · The Listening Room</p>
+        <h2 class="next-title">Now hear it for yourself.</h2>
+        <p class="next-copy">One synthesised eight-bar loop, rendered twice in your browser — open and crushed. Switch between them mid-loop, then turn on Match loudness and hear what the ceiling really costs.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn--ink" href="listening-room.html#lab">Open the Listening Room <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="sources">
+    <h2>Sources for this guide</h2>
+    <ul class="source-list">
+      <li><a href="https://en.wikipedia.org/wiki/Loudness_war" target="_blank" rel="noopener" aria-label="Wikipedia: Loudness war (opens in a new tab)">Wikipedia · Loudness war</a> — <span class="src-note">history, DR scores, measurement and platform normalisation figures</span></li>
+      <li><a href="https://www.itu.int/rec/R-REC-BS.1770/en" target="_blank" rel="noopener" aria-label="ITU-R BS.1770 recommendation (opens in a new tab)">ITU-R · BS.1770</a> — <span class="src-note">the loudness measurement algorithm, K-weighting and gating</span></li>
+      <li><a href="https://en.wikipedia.org/wiki/EBU_R_128" target="_blank" rel="noopener" aria-label="Wikipedia: EBU R 128 (opens in a new tab)">Wikipedia · EBU R 128</a> — <span class="src-note">−23 LUFS, −1 dBTP and revision history</span></li>
+      <li><a href="https://dr.loudness-war.info/" target="_blank" rel="noopener" aria-label="The Dynamic Range database (opens in a new tab)">dr.loudness-war.info</a> — <span class="src-note">the DR database referenced throughout Brickwall</span></li>
+    </ul>
+  </div>
+</div>
+
+</main>
+<footer class="site-foot">
+  <div class="footer-panel">
+    <div class="foot-cta">
+      <div>
+        <p class="kicker">A studio build in one morning</p>
+        <h2 class="foot-title">Loud is easy.<br><em>Dynamics are the story.</em></h2>
+      </div>
+      <div class="foot-cta-side">
+        <p>Brickwall is a txiaiw studio build: one topic, one design reference, one new technique, every morning. If you want a site with this kind of spine — or want to argue about a DR score — send a note.</p>
+        <div class="btn-row">
+          <a class="btn btn--mint btn--wa-foot" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99ve%20been%20through%20Brickwall%20and%20have%20a%20note." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>Message me on WhatsApp</span></a>
+          <a class="btn btn--outline" href="contact.html"><span>Open the contact page</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot-grid">
+      <div class="foot-col">
+        <h3>Brickwall</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#wire">The wire</a></li>
+          <li><a href="index.html#evidence">The evidence</a></li>
+          <li><a href="index.html#reset">The streaming reset</a></li>
+          <li><a href="listening-room.html">The Listening Room</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>The War</h3>
+        <ul>
+          <li><a href="history.html#forties">1940s–50s: the first hot singles</a></li>
+          <li><a href="history.html#seventies">1960s–70s: the cut that skipped</a></li>
+          <li><a href="history.html#eighties">1980s: the CD removes the ceiling</a></li>
+          <li><a href="history.html#nineties">1994–99: the brick wall in a box</a></li>
+          <li><a href="history.html#naughties">2008–10: the scandal</a></li>
+          <li><a href="history.html#reset">The streaming reset</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>Mechanics</h3>
+        <ul>
+          <li><a href="mechanics.html#three-numbers">Peak, RMS &amp; crest</a></li>
+          <li><a href="mechanics.html#compressor">Inside a compressor</a></li>
+          <li><a href="mechanics.html#brickwall">Limiters &amp; clipping</a></li>
+          <li><a href="mechanics.html#meters">What the meters measure</a></li>
+          <li><a href="mechanics.html#perception">Why louder sounds better</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>Case files</h3>
+        <ul>
+          <li><a href="case-files.html#death-magnetic">Death Magnetic · DR 3</a></li>
+          <li><a href="case-files.html#californication">Californication · DR 4</a></li>
+          <li><a href="case-files.html#morning-glory">Morning Glory? · DR 5</a></li>
+          <li><a href="case-files.html#adele-21">Adele’s 21 · DR 6</a></li>
+          <li><a href="case-files.html#random-access-memories">Random Access Memories · DR 8</a></li>
+          <li><a href="case-files.html#chinese-democracy">Chinese Democracy · DR 10</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>Studio &amp; contact</h3>
+        <ul>
+          <li><a href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99ve%20been%20through%20Brickwall%20and%20have%20a%20note." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)">Message me on WhatsApp</a></li>
+          <li><a href="mailto:txiaiw@gmail.com">txiaiw@gmail.com</a></li>
+          <li><a href="https://instagram.com/ngixiw" target="_blank" rel="noopener" aria-label="txiaiw on Instagram, @ngixiw (opens in a new tab)">Instagram @ngixiw</a></li>
+          <li><a href="contact.html">Start a project</a></li>
+          <li><a href="../portfolio/index.html">Portfolio home</a></li>
+          <li><a href="../index.html">All txiaiw websites</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-grid foot-grid--meta">
+      <div class="foot-col foot-col--about">
+        <h3>About this build</h3>
+        <ul>
+          <li><span>Design study: theverge.com</span></li>
+          <li><span>Technique: Web Audio A/B loudness comparator</span></li>
+          <li><span>Type: Anton · Space Grotesk · Space Mono · Newsreader</span></li>
+          <li><span>Built 20 December 2026</span></li>
+        </ul>
+      </div>
+      <div class="foot-col foot-col--about">
+        <h3>Editorial note</h3>
+        <ul>
+          <li><span>Facts and DR figures checked on 20 December 2026 against the Dynamic Range database and published reporting.</span></li>
+          <li><span>The Listening Room is synthesised in your browser: no recordings, no audio files.</span></li>
+          <li><span>Independent editorial; nothing here is an instruction to master anything at any level.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-legal">
+      <span>© 2026 txiaiw. All rights reserved.</span>
+      <span>Brickwall is an independent editorial project about the loudness war.</span>
+    </div>
+  </div>
+  <div class="foot-attr">
+    <span>A txiaiw studio site · Daily build, 20 December 2026</span>
+    <span>Design study after theverge.com · Free Google Fonts equivalents: Anton · Space Grotesk · Space Mono · Newsreader</span>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99m%20reading%20Brickwall%20on%20my%20phone%20and%20wanted%20to%20ask%20something." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>WhatsApp</span></a>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

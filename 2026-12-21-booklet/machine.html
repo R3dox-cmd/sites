@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Machine: build a TD3 MRZ — Booklet</title>
+<meta name="description" content="An interactive ICAO 9303 TD3 machine-readable zone builder: type fictitious holder details and watch two 44-character lines, five check digits, the weighted sums and the composite check recompute live — then switch on the tamper test.">
+<meta name="theme-color" content="#ffffff" id="metaTheme">
+<script>
+(function(){var r=document.documentElement;r.classList.add('js');var t=null;try{t=localStorage.getItem('booklet-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}r.dataset.theme=t;var m=document.getElementById('metaTheme');if(m)m.setAttribute('content',t==='dark'?'#111111':'#ffffff');})();
+</script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Booklet">
+<meta property="og:title" content="The Machine: build a TD3 MRZ — Booklet">
+<meta property="og:description" content="An interactive ICAO 9303 TD3 machine-readable zone builder: type fictitious holder details and watch two 44-character lines, five check digits, the weighted sums and the composite check recompute live — then switch on the tamper test.">
+<meta property="og:image" content="assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Booklet — a dossier on the passport, with a flat specimen passport cover and two lines of machine-readable characters">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Machine: build a TD3 MRZ — Booklet">
+<meta name="twitter:description" content="An interactive ICAO 9303 TD3 machine-readable zone builder: type fictitious holder details and watch two 44-character lines, five check digits, the weighted sums and the composite check recompute live — then switch on the tamper test.">
+<meta name="twitter:image" content="assets/img/og.png">
+
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;family=Share+Tech+Mono&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar" id="top">
+  <div class="topbar-in">
+    <a class="brand" href="index.html" aria-label="Booklet — home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" aria-hidden="true"><rect x="6" y="2.5" width="20" height="27" rx="2.2" stroke-width="2"/><circle cx="16" cy="12.4" r="4.3" stroke-width="1.6"/><path d="M11.7 12.4h8.6M16 8.1c2 2.5 2 6.1 0 8.6M16 8.1c-2 2.5-2 6.1 0 8.6" stroke-width="1.4"/><path d="M11.5 22.6h9" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+      <span class="brand-text">Booklet<span class="brand-dot">.</span></span>
+      <span class="brand-sub">A dossier on the passport</span>
+    </a>
+    <div class="top-utils">
+      <nav class="top-nav" aria-label="Primary">
+        <a href="origins.html">Origins</a>
+        <a href="anatomy.html">Anatomy</a>
+        <a href="power.html">Power</a>
+        <a href="machine.html" aria-current="page">MRZ Lab</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="icon-btn catalogue-btn" id="catalogueBtn" type="button" aria-label="Open catalogue" aria-expanded="false" aria-controls="catalogueRail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M9 7h11M9 12h11M9 17h11M4.5 7h.01M4.5 12h.01M4.5 17h.01"/></svg><span>Catalogue</span></button>
+      <a class="btn btn--action btn--wa-head" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99m%20reading%20Booklet%20and%20have%20a%20question%20about%20passports." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>Message me on WhatsApp</span></a>
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch theme">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3.8"/><path d="M12 2.5v2.2M12 19.3v2.2M4.3 4.3l1.6 1.6M18.1 18.1l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.3 19.7l1.6-1.6M18.1 5.9l1.6-1.6"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-cta">
+    <a class="btn btn--action btn--wa-mobile" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99m%20reading%20Booklet%20and%20have%20a%20question%20about%20passports." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>Message me on WhatsApp</span></a>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile" hidden>
+    <a class="mn-link" href="index.html"><span class="mn-num" aria-hidden="true">01</span><span class="mn-label">The Object</span></a>
+    <a class="mn-link" href="origins.html"><span class="mn-num" aria-hidden="true">02</span><span class="mn-label">Origins</span></a>
+    <a class="mn-link" href="anatomy.html"><span class="mn-num" aria-hidden="true">03</span><span class="mn-label">Anatomy</span></a>
+    <a class="mn-link" href="power.html"><span class="mn-num" aria-hidden="true">04</span><span class="mn-label">Power</span></a>
+    <a class="mn-link" href="machine.html" aria-current="page"><span class="mn-num" aria-hidden="true">05</span><span class="mn-label">The Machine</span></a>
+    <a class="mn-link" href="contact.html"><span class="mn-num" aria-hidden="true">06</span><span class="mn-label">Contact</span></a>
+    <div class="mobile-nav-meta">
+      <a href="https://instagram.com/ngixiw" target="_blank" rel="noopener" aria-label="txiaiw on Instagram, @ngixiw (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span>Instagram · @ngixiw</span></a>
+      <a href="mailto:txiaiw@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7.2 8 6 8-6"/></svg><span>txiaiw@gmail.com</span></a>
+    </div>
+  </nav>
+  <div class="progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+</header>
+<div class="shell">
+<aside class="rail" id="catalogueRail" aria-label="Catalogue">
+  <div class="rail-head">
+    <span class="rail-kicker">Catalogue</span>
+    <button class="icon-btn rail-close" id="railClose" type="button" aria-label="Close catalogue"><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </div>
+  <label class="rail-label" for="railFind">Quick find</label>
+  <div class="rail-find">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+    <input type="search" id="railFind" placeholder="Filter folios…" autocomplete="off" spellcheck="false">
+  </div>
+  <p class="rail-empty" id="railEmpty" role="status" hidden></p>
+  <span class="rail-label" id="railListLabel">Folios</span>
+  <ul class="rail-list" id="railList" aria-labelledby="railListLabel">
+      <li data-find="the object home overview passport introduction dossier"><a href="index.html"><span class="rail-num" aria-hidden="true">01</span><span class="rail-txt"><strong>The Object</strong><small>A 32-page book that decides who can move</small></span></a></li>
+      <li data-find="origins history 1920 paris league of nations nansen stateless refugee 1922 1980 icao 9303 1998 chip"><a href="origins.html"><span class="rail-num" aria-hidden="true">02</span><span class="rail-txt"><strong>Origins</strong><small>Paris 1920, the Nansen passport, Doc 9303</small></span></a></li>
+      <li data-find="anatomy booklet pages data page chip biometric mrz ocr-b 125 88 td3 id-3 specimen"><a href="anatomy.html"><span class="rail-num" aria-hidden="true">03</span><span class="rail-txt"><strong>Anatomy</strong><small>32 pages, the data page, the chip and the MRZ</small></span></a></li>
+      <li data-find="power ranking henley index visa free 2026 singapore afghanistan fees cost stateless unhcr etias"><a href="power.html"><span class="rail-num" aria-hidden="true">04</span><span class="rail-txt"><strong>Power</strong><small>Who the passport opens doors for, and who it shuts out</small></span></a></li>
+      <li data-find="machine mrz lab interactive td3 check digit validator builder ocr-b 9303 icarus"><a href="machine.html" aria-current="page"><span class="rail-num" aria-hidden="true">05</span><span class="rail-txt"><strong>The Machine</strong><small>Build a TD3 MRZ and watch five check digits work</small></span></a></li>
+      <li data-find="contact txiaiw whatsapp email instagram message form"><a href="contact.html"><span class="rail-num" aria-hidden="true">06</span><span class="rail-txt"><strong>Contact</strong><small>Message txiaiw about the dossier</small></span></a></li>
+  </ul>
+  <span class="rail-label">This edition</span>
+  <div class="rail-meta">
+    <dl>
+      <div><dt>Accession</dt><dd>21 Dec 2026</dd></div>
+      <div><dt>Folios</dt><dd>5 + contact</dd></div>
+      <div><dt>Design study</dt><dd>jstor.org</dd></div>
+      <div><dt>Method</dt><dd>Static HTML · CSS · JS</dd></div>
+    </dl>
+  </div>
+  <div class="rail-contact">
+    <span class="rail-label">Studio</span>
+    <a href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99m%20in%20the%20Booklet%20catalogue%20and%20wanted%20to%20ask%20something." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>Message me on WhatsApp</span></a>
+    <a href="mailto:txiaiw@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7.2 8 6 8-6"/></svg><span>txiaiw@gmail.com</span></a>
+    <a href="https://instagram.com/ngixiw" target="_blank" rel="noopener" aria-label="txiaiw on Instagram, @ngixiw (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span>@ngixiw on Instagram</span></a>
+  </div>
+</aside>
+<div class="rail-backdrop" id="railBackdrop"></div>
+<main class="main" id="main">
+<div class="wrap">
+  <header class="page-head">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="index.html">The Object</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <span aria-current="page">The Machine</span>
+    </nav>
+    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Folio 05 &middot; The Machine</p>
+    <h1 class="page-title">Two lines, forty&#8209;four characters,<br><em>five check digits.</em></h1>
+    <p class="page-stand">The machine-readable zone is the most examined part of any passport. It is also the easiest to understand: a fixed-width form with a handful of arithmetic checks. Build a TD3 zone from invented details below, then switch on the tamper test and watch exactly what a border reader would catch.</p>
+    <dl class="page-meta">
+      <div><dt>Standard</dt><dd>ICAO Doc 9303 &middot; Part 1 (TD3)</dd></div>
+      <div><dt>Characters</dt><dd>2 &times; 44 &middot; OCR-B</dd></div>
+      <div><dt>Weights</dt><dd>7 &middot; 3 &middot; 1 repeating</dd></div>
+      <div><dt>Check digits</dt><dd>5 &mdash; positions 10, 20, 28, 43, 44</dd></div>
+    </dl>
+  </header>
+
+  <section class="lab" id="lab" aria-labelledby="lab-title">
+    <div class="lab-head">
+      <span class="rule rule-draw" aria-hidden="true"></span>
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Interactive &middot; MRZ lab</p>
+      <h2 class="sec-title" id="lab-title">Build the last two lines</h2>
+      <p class="lab-intro">Type a fictitious holder&rsquo;s details. Every field is cleaned to the OCR-B character set &mdash; A&ndash;Z, 0&ndash;9 and the filler <code>&lt;</code> &mdash; and the two lines, the five check digits and the audit table rebuild as you type. Everything runs in your browser; nothing typed here leaves the page.</p>
+    </div>
+
+    <div class="lab-grid" id="mrzLab">
+      <form class="lab-form" id="mrzForm" novalidate aria-labelledby="labform-title">
+        <h3 class="lab-form-title" id="labform-title">Holder details</h3>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="mrzDocType">Document code</label>
+            <select id="mrzDocType" name="docType">
+              <option value="P" selected>P &mdash; Passport</option>
+              <option value="PD">PD &mdash; Diplomatic</option>
+              <option value="PO">PO &mdash; Official</option>
+              <option value="PS">PS &mdash; Service</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="mrzIssuing">Issuing state</label>
+            <input type="text" id="mrzIssuing" name="issuing" value="UTO" maxlength="3" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="UTO">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="mrzSurname">Surname</label>
+          <input type="text" id="mrzSurname" name="surname" value="SPECIMEN" maxlength="26" autocomplete="off" autocapitalize="characters" spellcheck="false">
+        </div>
+
+        <div class="field">
+          <label for="mrzGiven">Given names</label>
+          <input type="text" id="mrzGiven" name="given" value="ANNA MARIE" maxlength="32" autocomplete="off" autocapitalize="characters" spellcheck="false">
+          <span class="hint">Spaces and hyphens become single &lt; fillers; apostrophes are dropped.</span>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="mrzPassport">Passport number</label>
+            <input type="text" id="mrzPassport" name="passportNo" value="UT0482916" maxlength="9" autocomplete="off" autocapitalize="characters" spellcheck="false">
+          </div>
+          <div class="field">
+            <label for="mrzNationality">Nationality</label>
+            <input type="text" id="mrzNationality" name="nationality" value="UTO" maxlength="3" autocomplete="off" autocapitalize="characters" spellcheck="false">
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="mrzDob">Date of birth</label>
+            <input type="text" id="mrzDob" name="dob" value="740812" maxlength="6" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="YYMMDD">
+            <span class="hint">Six digits: year, month, day.</span>
+          </div>
+          <div class="field">
+            <label for="mrzSex">Sex</label>
+            <select id="mrzSex" name="sex">
+              <option value="F" selected>F &mdash; Female</option>
+              <option value="M">M &mdash; Male</option>
+              <option value="&lt;">&lt; &mdash; Unspecified</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="mrzExpiry">Date of expiry</label>
+            <input type="text" id="mrzExpiry" name="expiry" value="300415" maxlength="6" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="YYMMDD">
+            <span class="hint">Six digits: year, month, day.</span>
+          </div>
+          <div class="field">
+            <label for="mrzPersonal">Personal number <span class="opt">(optional)</span></label>
+            <input type="text" id="mrzPersonal" name="personal" value="BOOKLET26" maxlength="14" autocomplete="off" autocapitalize="characters" spellcheck="false">
+            <span class="hint">Up to 14 characters; left empty it becomes &lt; fillers.</span>
+          </div>
+        </div>
+
+        <div class="lab-actions">
+          <button class="btn btn--outline" id="mrzTamper" type="button" aria-pressed="false">Tamper test</button>
+          <button class="btn btn--outline" id="mrzReset" type="button">Reset specimen</button>
+        </div>
+        <p class="lab-note">All names, numbers and dates here are fictitious: UTO (Utopia) is not a real issuing state and the bearer does not exist. Never type a real passport&rsquo;s details into any web page, including this one. The tamper test quietly alters one character of the printed passport number without recalculating its check digits, so you can see which checks notice.</p>
+      </form>
+
+      <div class="lab-output">
+        <div class="reader" aria-label="Simulated TD3 reader output">
+          <div class="reader-head">
+            <span class="reader-dot" aria-hidden="true"></span>
+            <span>TD3 reader</span>
+            <span class="reader-state" id="mrzState">5 / 5 pass</span>
+          </div>
+          <div class="mrz-block">
+            <p class="mrz-cap">Line 1 &middot; 44 characters</p>
+            <code class="mrz-line" id="mrzLine1">P&lt;UTOSPECIMEN&lt;&lt;ANNA&lt;MARIE&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</code>
+          </div>
+          <div class="mrz-block">
+            <p class="mrz-cap">Line 2 &middot; 44 characters</p>
+            <code class="mrz-line" id="mrzLine2">UT04829163UTO7408122F3004157BOOKLET26&lt;&lt;&lt;&lt;&lt;50</code>
+          </div>
+          <div class="mrz-ruler" aria-hidden="true"><span>1</span><span>10</span><span>20</span><span>30</span><span>44</span></div>
+          <div class="reader-foot">
+            <p class="lab-status" id="mrzStatus" role="status" aria-live="polite">Valid TD3 layout. All five check digits match the characters printed beside them.</p>
+          </div>
+        </div>
+
+        <div class="audit-wrap">
+          <div class="audit-head">
+            <h3 class="audit-title">Check-digit audit</h3>
+            <span class="audit-count" id="mrzCount">All five check digits match</span>
+          </div>
+          <div class="table-scroll table-scroll--audit">
+            <table class="data-table audit">
+              <caption class="sr-only">Check-digit audit for the current machine-readable zone</caption>
+              <thead>
+                <tr><th scope="col">Check</th><th scope="col" class="num">Weighted sum</th><th scope="col" class="num">Printed</th><th scope="col" class="num">Recomputed</th><th scope="col">Result</th></tr>
+              </thead>
+              <tbody id="mrzAudit">
+            <tr>
+              <th scope="row">Passport number<span class="audit-pos">1–9 · cd 10</span></th>
+              <td class="a-sum">423</td>
+              <td class="a-print">3</td>
+              <td class="a-comp">3</td>
+              <td><span class="badge badge--ok">Pass</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Date of birth<span class="audit-pos">14–19 · cd 20</span></th>
+              <td class="a-sum">122</td>
+              <td class="a-print">2</td>
+              <td class="a-comp">2</td>
+              <td><span class="badge badge--ok">Pass</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Date of expiry<span class="audit-pos">22–27 · cd 28</span></th>
+              <td class="a-sum">57</td>
+              <td class="a-print">7</td>
+              <td class="a-comp">7</td>
+              <td><span class="badge badge--ok">Pass</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Personal number<span class="audit-pos">29–42 · cd 43</span></th>
+              <td class="a-sum">605</td>
+              <td class="a-print">5</td>
+              <td class="a-comp">5</td>
+              <td><span class="badge badge--ok">Pass</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Composite<span class="audit-pos">1–10 · 14–20 · 22–43</span></th>
+              <td class="a-sum">1160</td>
+              <td class="a-print">0</td>
+              <td class="a-comp">0</td>
+              <td><span class="badge badge--ok">Pass</span></td>
+            </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note">Each row recomputes a check digit from the characters actually printed in the zone, then compares it with the digit in the document. The composite row covers positions 1&ndash;10, 14&ndash;20 and 22&ndash;43 of line 2.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how" aria-labelledby="how-title">
+    <div class="section-head">
+      <span class="rule rule-draw" aria-hidden="true"></span>
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Arithmetic</p>
+      <h2 class="sec-title" id="how-title">How a check digit works</h2>
+    </div>
+    <div class="prose">
+      <p>Each character in the zone is given a value: the digits 0&ndash;9 keep their face value, the letters run from <strong>A = 10</strong> to <strong>Z = 35</strong>, and the filler <code>&lt;</code> counts as 0. Multiply each value by a repeating weight of <strong>7, 3, 1</strong>, add up the products, and take the remainder after dividing by 10. That single digit is the check.</p>
+      <div class="worked">
+        <p class="worked-label">Worked example &middot; passport number UT0482916 (positions 1&ndash;9)</p>
+        <div class="wx" role="img" aria-label="Worked check-digit example for passport number UT0482916: weighted sum 423, check digit 3."><span class="wx-cell"><b>U</b><i>30</i><i>×7</i><i>210</i></span><span class="wx-cell"><b>T</b><i>29</i><i>×3</i><i>87</i></span><span class="wx-cell"><b>0</b><i>0</i><i>×1</i><i>0</i></span><span class="wx-cell"><b>4</b><i>4</i><i>×7</i><i>28</i></span><span class="wx-cell"><b>8</b><i>8</i><i>×3</i><i>24</i></span><span class="wx-cell"><b>2</b><i>2</i><i>×1</i><i>2</i></span><span class="wx-cell"><b>9</b><i>9</i><i>×7</i><i>63</i></span><span class="wx-cell"><b>1</b><i>1</i><i>×3</i><i>3</i></span><span class="wx-cell"><b>6</b><i>6</i><i>×1</i><i>6</i></span></div>
+  <p class="wx-sum">30×7 + 29×3 + 0×1 + 4×7 + 8×3 + 2×1 + 9×7 + 1×3 + 6×1 = <strong>423</strong> → <strong>3</strong></p>
+      </div>
+      <p>Change any one character and the weighted sum moves, so the check digit should move with it. That catches a single misread character. The <strong>composite check digit</strong> at position 44 goes further: it is calculated across the passport number, date of birth, date of expiry and personal number &mdash; together with their own check digits &mdash; so someone who alters one field and carefully recomputes only its local check digit still breaks the final one.</p>
+      <p>Two cases are worth knowing. If the personal number is left empty, positions 29&ndash;42 are filled with <code>&lt;</code> and the check digit at position 43 may be written as <code>&lt;</code> or <code>0</code>; this lab prints <code>&lt;</code>. And the check is a proof against accidental error and casual tampering, not a security feature on its own &mdash; it is printed in plain sight, and anyone who knows the weights can calculate it.</p>
+    </div>
+  </section>
+
+  <section class="section" id="checks" aria-labelledby="checks-title">
+    <div class="section-head">
+      <span class="rule rule-draw" aria-hidden="true"></span>
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>At the border</p>
+      <h2 class="sec-title" id="checks-title">What the reader checks</h2>
+    </div>
+    <div class="method-grid">
+      <div class="method-card rise" style="--d:0.00s">
+        <h3>Format</h3>
+        <p>Two lines of exactly 44 characters. Position 1 must be <code>P</code>, the issuing state and nationality must be three letters, dates six digits, and every unused slot must be padded with <code>&lt;</code>. Characters outside the OCR-B set are rejected before any arithmetic runs.</p>
+      </div>
+      <div class="method-card rise" style="--d:0.06s">
+        <h3>Five check digits</h3>
+        <p>Positions 10, 20, 28 and 43 verify the passport number, date of birth, date of expiry and personal number. Position 44 verifies the composite. A real reader recomputes each one and compares it with the printed digit; a single mismatch is enough to send the document to manual inspection.</p>
+      </div>
+      <div class="method-card rise" style="--d:0.12s">
+        <h3>What this lab leaves out</h3>
+        <p>No chip, no photograph and no database. A real border check compares the MRZ with the chip, the printed data page and the person standing in front of the officer. The lab shows the arithmetic layer only &mdash; the part that can be rebuilt from the printed page alone.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="sources" aria-labelledby="sources-title">
+    <div class="section-head">
+      <span class="rule rule-draw" aria-hidden="true"></span>
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Sources</p>
+      <h2 class="sec-title" id="sources-title">Checked against</h2>
+    </div>
+    <ul class="source-list">
+      <li><a href="https://www.icao.int/publications/pages/publication.aspx?docnum=9303" target="_blank" rel="noopener" aria-label="ICAO Doc 9303, Machine Readable Travel Documents (opens in a new tab)"><span class="src-title">ICAO Doc 9303 &mdash; Machine Readable Travel Documents<span class="src-meta">International Civil Aviation Organization &middot; Part 1: passports (TD3)</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Machine-readable_passport" target="_blank" rel="noopener" aria-label="Machine-readable passport on Wikipedia (opens in a new tab)"><span class="src-title">Machine-readable passport<span class="src-meta">Wikipedia &middot; TD3 positions, character values, weights, check digits</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Passport" target="_blank" rel="noopener" aria-label="Passport on Wikipedia (opens in a new tab)"><span class="src-title">Passport<span class="src-meta">Wikipedia &middot; booklet formats and e-passport chips</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+    </ul>
+  </section>
+
+  <nav class="pager" aria-label="Folio navigation">
+    <a class="pager-link" href="power.html">
+      <span class="pager-kicker">Previous folio &middot; 04</span>
+      <span class="pager-title">Power <span class="pager-sub">The same book, different doors</span></span>
+    </a>
+    <a class="pager-link pager-link--next" href="contact.html">
+      <span class="pager-kicker">Next folio &middot; 06</span>
+      <span class="pager-title">Contact <span class="pager-sub">Send a note about the dossier</span></span>
+    </a>
+  </nav>
+</div>
+
+</main>
+</div>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-cta">
+      <div>
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>A txiaiw studio build · one morning, one topic</p>
+        <h2 class="foot-title">A small book that decides <em>who can move.</em></h2>
+      </div>
+      <div class="foot-cta-side">
+        <p>Booklet is a txiaiw studio build: one topic, one design reference, one new technique, every morning. If you want a dossier like this for your own subject — or want to correct a figure — send a note.</p>
+        <div class="btn-row">
+          <a class="btn btn--action" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99ve%20been%20through%20Booklet%20and%20have%20a%20note." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>Message me on WhatsApp</span></a>
+          <a class="btn btn--outline" href="contact.html"><span>Open the contact page</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot-grid">
+      <div class="foot-col">
+        <h3>Booklet</h3>
+        <ul>
+          <li><a href="index.html">The Object</a></li>
+          <li><a href="origins.html">Origins</a></li>
+          <li><a href="anatomy.html">Anatomy</a></li>
+          <li><a href="power.html">Power</a></li>
+          <li><a href="machine.html">The Machine</a></li>
+          <li><a href="contact.html">Contact txiaiw</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>In this dossier</h3>
+        <ul>
+          <li><a href="index.html#dossier">In this dossier</a></li>
+          <li><a href="index.html#why">Why a booklet?</a></li>
+          <li><a href="origins.html#chron">Chronology 1920–1998</a></li>
+          <li><a href="anatomy.html#data-page">The data page</a></li>
+          <li><a href="anatomy.html#mrz">Inside the MRZ</a></li>
+          <li><a href="power.html#ranking">The 2026 ranking</a></li>
+          <li><a href="power.html#fees">What it costs</a></li>
+          <li><a href="machine.html#lab">The MRZ lab</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>Studio &amp; contact</h3>
+        <ul>
+          <li><a href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99ve%20been%20through%20Booklet%20and%20have%20a%20note." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)">Message me on WhatsApp</a></li>
+          <li><a href="mailto:txiaiw@gmail.com">txiaiw@gmail.com</a></li>
+          <li><a href="https://instagram.com/ngixiw" target="_blank" rel="noopener" aria-label="txiaiw on Instagram, @ngixiw (opens in a new tab)">Instagram @ngixiw</a></li>
+          <li><a href="contact.html">Start a project</a></li>
+          <li><a href="../portfolio/index.html">Portfolio home</a></li>
+          <li><a href="../index.html">All txiaiw websites</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>About this build</h3>
+        <ul class="foot-facts">
+          <li><span>Design study: jstor.org</span></li>
+          <li><span>Technique: ICAO 9303 TD3 MRZ builder + check-digit validator</span></li>
+          <li><span>Type: Source Serif 4 · Public Sans · Share Tech Mono</span></li>
+          <li><span>Built 21 December 2026</span></li>
+          <li><span>Facts checked 21 December 2026 against the Henley Passport Index, UNHCR, ICAO Doc 9303 and government fee pages.</span></li>
+          <li><span>The MRZ lab uses fictitious data only. Independent editorial; nothing here is travel advice.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© 2026 txiaiw. All rights reserved.</span>
+      <span>Booklet is an independent editorial dossier about the passport.</span>
+    </div>
+    <div class="foot-attr">
+      <span>A txiaiw studio site · Daily build, 21 December 2026</span>
+      <span>Design study after jstor.org · Free Google Fonts equivalents: Source Serif 4 · Public Sans · Share Tech Mono</span>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99m%20reading%20Booklet%20on%20my%20phone%20and%20wanted%20to%20ask%20something." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>WhatsApp</span></a>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

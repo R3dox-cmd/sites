@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Booklet — A dossier on the passport</title>
+<meta name="description" content="The passport looks like stationery and works like a gate. Booklet is a txiaiw dossier on the 32-page book that decides who can move: its 1920 origins, its anatomy, its power in 2026, and a live ICAO 9303 MRZ lab.">
+<meta name="theme-color" content="#ffffff" id="metaTheme">
+<script>
+(function(){var r=document.documentElement;r.classList.add('js');var t=null;try{t=localStorage.getItem('booklet-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}r.dataset.theme=t;var m=document.getElementById('metaTheme');if(m)m.setAttribute('content',t==='dark'?'#111111':'#ffffff');})();
+</script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Booklet">
+<meta property="og:title" content="Booklet — A dossier on the passport">
+<meta property="og:description" content="The passport looks like stationery and works like a gate. Booklet is a txiaiw dossier on the 32-page book that decides who can move: its 1920 origins, its anatomy, its power in 2026, and a live ICAO 9303 MRZ lab.">
+<meta property="og:image" content="assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Booklet — a dossier on the passport, with a flat specimen passport cover and two lines of machine-readable characters">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Booklet — A dossier on the passport">
+<meta name="twitter:description" content="The passport looks like stationery and works like a gate. Booklet is a txiaiw dossier on the 32-page book that decides who can move: its 1920 origins, its anatomy, its power in 2026, and a live ICAO 9303 MRZ lab.">
+<meta name="twitter:image" content="assets/img/og.png">
+
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;family=Share+Tech+Mono&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar" id="top">
+  <div class="topbar-in">
+    <a class="brand" href="index.html" aria-label="Booklet — home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" aria-hidden="true"><rect x="6" y="2.5" width="20" height="27" rx="2.2" stroke-width="2"/><circle cx="16" cy="12.4" r="4.3" stroke-width="1.6"/><path d="M11.7 12.4h8.6M16 8.1c2 2.5 2 6.1 0 8.6M16 8.1c-2 2.5-2 6.1 0 8.6" stroke-width="1.4"/><path d="M11.5 22.6h9" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+      <span class="brand-text">Booklet<span class="brand-dot">.</span></span>
+      <span class="brand-sub">A dossier on the passport</span>
+    </a>
+    <div class="top-utils">
+      <nav class="top-nav" aria-label="Primary">
+        <a href="origins.html">Origins</a>
+        <a href="anatomy.html">Anatomy</a>
+        <a href="power.html">Power</a>
+        <a href="machine.html">MRZ Lab</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="icon-btn catalogue-btn" id="catalogueBtn" type="button" aria-label="Open catalogue" aria-expanded="false" aria-controls="catalogueRail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M9 7h11M9 12h11M9 17h11M4.5 7h.01M4.5 12h.01M4.5 17h.01"/></svg><span>Catalogue</span></button>
+      <a class="btn btn--action btn--wa-head" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99m%20reading%20Booklet%20and%20have%20a%20question%20about%20passports." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>Message me on WhatsApp</span></a>
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch theme">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3.8"/><path d="M12 2.5v2.2M12 19.3v2.2M4.3 4.3l1.6 1.6M18.1 18.1l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.3 19.7l1.6-1.6M18.1 5.9l1.6-1.6"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-cta">
+    <a class="btn btn--action btn--wa-mobile" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99m%20reading%20Booklet%20and%20have%20a%20question%20about%20passports." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>Message me on WhatsApp</span></a>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile" hidden>
+    <a class="mn-link" href="index.html" aria-current="page"><span class="mn-num" aria-hidden="true">01</span><span class="mn-label">The Object</span></a>
+    <a class="mn-link" href="origins.html"><span class="mn-num" aria-hidden="true">02</span><span class="mn-label">Origins</span></a>
+    <a class="mn-link" href="anatomy.html"><span class="mn-num" aria-hidden="true">03</span><span class="mn-label">Anatomy</span></a>
+    <a class="mn-link" href="power.html"><span class="mn-num" aria-hidden="true">04</span><span class="mn-label">Power</span></a>
+    <a class="mn-link" href="machine.html"><span class="mn-num" aria-hidden="true">05</span><span class="mn-label">The Machine</span></a>
+    <a class="mn-link" href="contact.html"><span class="mn-num" aria-hidden="true">06</span><span class="mn-label">Contact</span></a>
+    <div class="mobile-nav-meta">
+      <a href="https://instagram.com/ngixiw" target="_blank" rel="noopener" aria-label="txiaiw on Instagram, @ngixiw (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span>Instagram · @ngixiw</span></a>
+      <a href="mailto:txiaiw@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7.2 8 6 8-6"/></svg><span>txiaiw@gmail.com</span></a>
+    </div>
+  </nav>
+  <div class="progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+</header>
+<div class="shell">
+<aside class="rail" id="catalogueRail" aria-label="Catalogue">
+  <div class="rail-head">
+    <span class="rail-kicker">Catalogue</span>
+    <button class="icon-btn rail-close" id="railClose" type="button" aria-label="Close catalogue"><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </div>
+  <label class="rail-label" for="railFind">Quick find</label>
+  <div class="rail-find">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+    <input type="search" id="railFind" placeholder="Filter folios…" autocomplete="off" spellcheck="false">
+  </div>
+  <p class="rail-empty" id="railEmpty" role="status" hidden></p>
+  <span class="rail-label" id="railListLabel">Folios</span>
+  <ul class="rail-list" id="railList" aria-labelledby="railListLabel">
+      <li data-find="the object home overview passport introduction dossier"><a href="index.html" aria-current="page"><span class="rail-num" aria-hidden="true">01</span><span class="rail-txt"><strong>The Object</strong><small>A 32-page book that decides who can move</small></span></a></li>
+      <li data-find="origins history 1920 paris league of nations nansen stateless refugee 1922 1980 icao 9303 1998 chip"><a href="origins.html"><span class="rail-num" aria-hidden="true">02</span><span class="rail-txt"><strong>Origins</strong><small>Paris 1920, the Nansen passport, Doc 9303</small></span></a></li>
+      <li data-find="anatomy booklet pages data page chip biometric mrz ocr-b 125 88 td3 id-3 specimen"><a href="anatomy.html"><span class="rail-num" aria-hidden="true">03</span><span class="rail-txt"><strong>Anatomy</strong><small>32 pages, the data page, the chip and the MRZ</small></span></a></li>
+      <li data-find="power ranking henley index visa free 2026 singapore afghanistan fees cost stateless unhcr etias"><a href="power.html"><span class="rail-num" aria-hidden="true">04</span><span class="rail-txt"><strong>Power</strong><small>Who the passport opens doors for, and who it shuts out</small></span></a></li>
+      <li data-find="machine mrz lab interactive td3 check digit validator builder ocr-b 9303 icarus"><a href="machine.html"><span class="rail-num" aria-hidden="true">05</span><span class="rail-txt"><strong>The Machine</strong><small>Build a TD3 MRZ and watch five check digits work</small></span></a></li>
+      <li data-find="contact txiaiw whatsapp email instagram message form"><a href="contact.html"><span class="rail-num" aria-hidden="true">06</span><span class="rail-txt"><strong>Contact</strong><small>Message txiaiw about the dossier</small></span></a></li>
+  </ul>
+  <span class="rail-label">This edition</span>
+  <div class="rail-meta">
+    <dl>
+      <div><dt>Accession</dt><dd>21 Dec 2026</dd></div>
+      <div><dt>Folios</dt><dd>5 + contact</dd></div>
+      <div><dt>Design study</dt><dd>jstor.org</dd></div>
+      <div><dt>Method</dt><dd>Static HTML · CSS · JS</dd></div>
+    </dl>
+  </div>
+  <div class="rail-contact">
+    <span class="rail-label">Studio</span>
+    <a href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99m%20in%20the%20Booklet%20catalogue%20and%20wanted%20to%20ask%20something." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>Message me on WhatsApp</span></a>
+    <a href="mailto:txiaiw@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7.2 8 6 8-6"/></svg><span>txiaiw@gmail.com</span></a>
+    <a href="https://instagram.com/ngixiw" target="_blank" rel="noopener" aria-label="txiaiw on Instagram, @ngixiw (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span>@ngixiw on Instagram</span></a>
+  </div>
+</aside>
+<div class="rail-backdrop" id="railBackdrop"></div>
+<main class="main" id="main">
+<div class="wrap">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Folio 01 &middot; The Object &middot; Accession 2026-12-21</p>
+      <h1 class="hero-title" id="hero-title">A 32-page book that decides <em>who can move.</em></h1>
+      <p class="hero-stand">The passport looks like stationery: a small booklet, a photograph, a row of letters a machine can read. In a century it has become the most consequential document most people will ever hold. <strong>Booklet</strong> is a dossier on how it was designed, what it proves, and where it fails.</p>
+      <div class="hero-ctas">
+        <a class="btn btn--action" href="origins.html"><span>Start with the origins</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--outline" href="machine.html#lab"><span>Open the MRZ lab</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <dl class="hero-meta">
+        <div><dt>Accession</dt><dd>21 December 2026</dd></div>
+        <div><dt>Folios</dt><dd>Five chapters + contact</dd></div>
+        <div><dt>Design study</dt><dd>jstor.org</dd></div>
+        <div><dt>Reading time</dt><dd>About 14 minutes</dd></div>
+      </dl>
+    </div>
+    <figure class="hero-figure">
+      <div class="specimen-frame">
+        <span class="specimen-tag">Plate I &middot; Specimen</span>
+        <svg viewBox="0 0 264 375" role="img" aria-labelledby="coverTitle coverDesc" xmlns="http://www.w3.org/2000/svg">
+  <title id="coverTitle">Specimen passport cover</title>
+  <desc id="coverDesc">A flat burgundy passport cover for the fictional state of Utopia, with a globe emblem, the word Passport and a biometric chip symbol, overprinted Specimen.</desc>
+  <rect x="10" y="10" width="244" height="355" rx="12" fill="#7c1616"/>
+  <path d="M22 10h18v355H22a12 12 0 0 1-12-12V22a12 12 0 0 1 12-12Z" fill="#5f1010"/>
+  <line x1="40" y1="14" x2="40" y2="361" stroke="#4b0c0c" stroke-width="1.5"/>
+  <circle cx="150" cy="80" r="31" fill="none" stroke="#e8d6b0" stroke-width="2.4"/>
+  <ellipse cx="150" cy="80" rx="13" ry="31" fill="none" stroke="#e8d6b0" stroke-width="1.8"/>
+  <line x1="119" y1="80" x2="181" y2="80" stroke="#e8d6b0" stroke-width="1.8"/>
+  <path d="M123 64h54M123 96h54" stroke="#e8d6b0" stroke-width="1.6" fill="none"/>
+  <line x1="150" y1="49" x2="150" y2="111" stroke="#e8d6b0" stroke-width="1.6"/>
+  <text x="152" y="148" text-anchor="middle" font-family="Public Sans, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="5" fill="#e8d6b0">UTOPIA</text>
+  <text x="152" y="190" text-anchor="middle" font-family="'Source Serif 4', Georgia, serif" font-size="31" font-weight="600" letter-spacing="2.5" fill="#f6ead0">PASSPORT</text>
+  <line x1="106" y1="205" x2="198" y2="205" stroke="#e8d6b0" stroke-width="1.4" opacity=".65"/>
+  <text x="152" y="224" text-anchor="middle" font-family="Public Sans, Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="3.2" fill="#dcc79c">SPECIMEN · NOT VALID</text>
+  <text x="152" y="252" transform="rotate(-28 152 252)" text-anchor="middle" font-family="Public Sans, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="4" fill="#ffffff" opacity=".08">SPECIMEN</text>
+  <g fill="none" stroke="#e8d6b0" stroke-width="2">
+    <rect x="129" y="292" width="44" height="32" rx="6"/>
+    <circle cx="151" cy="308" r="5"/>
+    <path d="M140 308a11 11 0 0 1 22 0M135.5 308a15.5 15.5 0 0 1 31 0"/>
+  </g>
+  <text x="152" y="349" text-anchor="middle" font-family="Public Sans, Arial, sans-serif" font-size="7.5" font-weight="600" letter-spacing="2.6" fill="#dcc79c">TRAVEL DOCUMENT · 32 PAGES</text>
+</svg>
+      </div>
+      <figcaption><b>Fig. 1 &mdash; Specimen cover, ordinary booklet.</b> An ICAO ID-3 booklet measures 125 &times; 88 mm closed. This one belongs to Utopia, a country that does not exist; the data inside is invented too.</figcaption>
+    </figure>
+  </section>
+
+  <div class="stat-band" role="list" aria-label="Four figures that frame the passport">
+    <div class="stat" role="listitem">
+      <p class="stat-num">193</p>
+      <p class="stat-label">Destinations open visa-free to the Singapore passport, the strongest of 199 ranked in the Henley Passport Index edition of 16 November 2026.</p>
+    </div>
+    <div class="stat" role="listitem">
+      <p class="stat-num">22</p>
+      <p class="stat-label">Destinations open to the Afghanistan passport, the weakest on the same index. The gap between top and bottom is 171 destinations.</p>
+    </div>
+    <div class="stat" role="listitem">
+      <p class="stat-num">44</p>
+      <p class="stat-label">Characters in each of the two machine-readable lines printed at the foot of a passport data page &mdash; 88 characters in OCR-B.</p>
+    </div>
+    <div class="stat" role="listitem">
+      <p class="stat-num">4.5m</p>
+      <p class="stat-label">People counted as stateless at the end of 2025, according to UNHCR &mdash; people who have no passport to apply for.</p>
+    </div>
+  </div>
+
+  <section class="section" id="dossier" aria-labelledby="dossier-title">
+    <div class="section-head">
+      <span class="rule rule-draw" aria-hidden="true"></span>
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Contents</p>
+      <h2 class="sec-title" id="dossier-title">In this dossier</h2>
+      <p class="sec-lede">Four chapters and a working lab, read in any order. Start at the beginning if you want the century first; jump to the machine if you want to see the check digits fail.</p>
+    </div>
+    <div class="cards">
+      <a class="folio-card rise" style="--d:0.00s" href="origins.html">
+        <span class="folio-thumb"><svg viewBox="0 0 320 200" role="img" aria-label="Timeline plate: 1920 Paris, 1922 Nansen passport, 1980 ICAO Doc 9303, 1998 first e-passport" xmlns="http://www.w3.org/2000/svg">
+  <rect x="30" y="26" width="30" height="40" rx="2.5" fill="var(--action)"/>
+  <line x1="37" y1="26" x2="37" y2="66" stroke="#000" stroke-opacity=".25" stroke-width="2"/>
+  <circle cx="49" cy="41" r="6" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.5"/>
+  <line x1="42" y1="56" x2="56" y2="56" stroke="#fff" stroke-opacity=".85" stroke-width="1.5"/>
+  <text x="74" y="42" font-family="'Source Serif 4', Georgia, serif" font-size="16" font-weight="500" fill="var(--ink)">The 1920 model</text>
+  <text x="74" y="58" font-family="Public Sans, Arial, sans-serif" font-size="9.5" fill="var(--muted)">32 pages · 15.5 × 10.5 cm</text>
+  <line x1="30" y1="122" x2="290" y2="122" stroke="var(--ink)" stroke-width="1.5"/>
+  <circle cx="48" cy="122" r="4.5" fill="var(--canvas)" stroke="var(--ink)" stroke-width="2"/>
+  <circle cx="112" cy="122" r="5.5" fill="var(--action)"/>
+  <circle cx="188" cy="122" r="4.5" fill="var(--canvas)" stroke="var(--ink)" stroke-width="2"/>
+  <circle cx="264" cy="122" r="4.5" fill="var(--canvas)" stroke="var(--ink)" stroke-width="2"/>
+  <g font-family="Public Sans, Arial, sans-serif" font-size="11" font-weight="600" fill="var(--ink)" text-anchor="middle"><text x="48" y="106">1920</text><text x="112" y="106">1922</text><text x="188" y="106">1980</text><text x="264" y="106">1998</text></g>
+  <g font-family="Public Sans, Arial, sans-serif" font-size="8.5" fill="var(--muted)" text-anchor="middle"><text x="48" y="143">Paris</text><text x="112" y="143">Nansen</text><text x="188" y="143">Doc 9303</text><text x="264" y="143">e-passport</text></g>
+</svg></span>
+        <span class="folio-body">
+          <span class="folio-kicker">Folio 02 &middot; Origins</span>
+          <span class="folio-title">The 1920s compromise</span>
+          <span class="folio-desc">From a League of Nations conference in Paris to Fridtjof Nansen&rsquo;s passport for stateless refugees, and the 1980 standard that taught machines to read it.</span>
+          <span class="folio-meta">1920 &rarr; 1998 &middot; 6 min</span>
+        </span>
+      </a>
+      <a class="folio-card rise" style="--d:0.07s" href="anatomy.html">
+        <span class="folio-thumb"><svg viewBox="0 0 320 200" role="img" aria-label="Plate of a passport data page: photo box, field lines and a dark machine-readable zone at the foot" xmlns="http://www.w3.org/2000/svg">
+  <rect x="84" y="24" width="152" height="152" rx="4" fill="var(--canvas)" stroke="var(--border-strong)"/>
+  <rect x="96" y="36" width="36" height="46" fill="var(--surface-2)" stroke="var(--border)"/>
+  <g fill="var(--border-strong)"><rect x="142" y="40" width="80" height="3.4" rx="1.7"/><rect x="142" y="51" width="62" height="3.4" rx="1.7"/><rect x="142" y="62" width="74" height="3.4" rx="1.7"/><rect x="142" y="73" width="48" height="3.4" rx="1.7"/></g>
+  <g fill="var(--border-strong)"><rect x="96" y="94" width="126" height="3.4" rx="1.7"/><rect x="96" y="105" width="104" height="3.4" rx="1.7"/><rect x="96" y="116" width="118" height="3.4" rx="1.7"/></g>
+  <rect x="96" y="134" width="128" height="30" rx="2" fill="#111111" stroke="#333333"/>
+  <g fill="#d8d3c9"><rect x="102" y="140" width="114" height="3" rx="1.5"/><rect x="102" y="148" width="114" height="3" rx="1.5"/><rect x="102" y="156" width="84" height="3" rx="1.5"/></g>
+  <g fill="#ff8f86"><rect x="200" y="140" width="4" height="3"/><rect x="200" y="148" width="4" height="3"/><rect x="200" y="156" width="4" height="3"/></g>
+  <line x1="60" y1="24" x2="60" y2="176" stroke="var(--action)" stroke-width="1.5"/>
+  <line x1="55" y1="24" x2="65" y2="24" stroke="var(--action)" stroke-width="1.5"/>
+  <line x1="55" y1="176" x2="65" y2="176" stroke="var(--action)" stroke-width="1.5"/>
+</svg></span>
+        <span class="folio-body">
+          <span class="folio-kicker">Folio 03 &middot; Anatomy</span>
+          <span class="folio-title">Thirty-two pages, one working page</span>
+          <span class="folio-desc">What is actually inside the booklet: the ID-3 data page, the contactless chip, and the two-line machine-readable zone at its foot.</span>
+          <span class="folio-meta">125 &times; 88 mm &middot; 4 min</span>
+        </span>
+      </a>
+      <a class="folio-card rise" style="--d:0.14s" href="power.html">
+        <span class="folio-thumb"><svg viewBox="0 0 320 200" role="img" aria-label="Bar plate of destinations: 193 for the top passport down to 22 for the bottom" xmlns="http://www.w3.org/2000/svg">
+  <text x="44" y="27" font-family="Public Sans, Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="var(--muted)">DESTINATIONS, VISA-FREE · 2026</text>
+  <line x1="44" y1="33" x2="276" y2="33" stroke="var(--border-strong)"/>
+  <rect x="44" y="40" width="196" height="12" fill="var(--action)" opacity="1"/><text x="248" y="50.4" font-family="'Source Serif 4', Georgia, serif" font-size="11.5" font-weight="500" fill="var(--ink)">193</text><rect x="44" y="63" width="178" height="12" fill="var(--ink)" opacity="0.82"/><text x="230" y="73.4" font-family="'Source Serif 4', Georgia, serif" font-size="11.5" font-weight="500" fill="var(--ink)">188</text><rect x="44" y="86" width="168" height="12" fill="var(--ink)" opacity="0.7"/><text x="220" y="96.4" font-family="'Source Serif 4', Georgia, serif" font-size="11.5" font-weight="500" fill="var(--ink)">185</text><rect x="44" y="109" width="156" height="12" fill="var(--ink)" opacity="0.58"/><text x="208" y="119.4" font-family="'Source Serif 4', Georgia, serif" font-size="11.5" font-weight="500" fill="var(--ink)">179</text><rect x="44" y="132" width="84" height="12" fill="var(--ink)" opacity="0.44"/><text x="136" y="142.4" font-family="'Source Serif 4', Georgia, serif" font-size="11.5" font-weight="500" fill="var(--ink)">100</text><rect x="44" y="155" width="26" height="12" fill="var(--action)" opacity="1"/><text x="78" y="165.4" font-family="'Source Serif 4', Georgia, serif" font-size="11.5" font-weight="500" fill="var(--ink)">22</text>
+</svg></span>
+        <span class="folio-body">
+          <span class="folio-kicker">Folio 04 &middot; Power</span>
+          <span class="folio-title">The same book, different doors</span>
+          <span class="folio-desc">Who the passport opens doors for in 2026, who it shuts out, what it costs to apply, and the next gate &mdash; ETIAS, expected in 2027.</span>
+          <span class="folio-meta">199 passports &middot; 5 min</span>
+        </span>
+      </a>
+      <a class="folio-card rise" style="--d:0.21s" href="machine.html">
+        <span class="folio-thumb"><svg viewBox="0 0 320 200" role="img" aria-label="Plate of a dark MRZ reader showing two rows of character cells with check cells in red" xmlns="http://www.w3.org/2000/svg">
+  <rect x="34" y="34" width="252" height="124" rx="4" fill="#111111" stroke="#333333"/>
+  <rect x="52" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="62" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="72" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="82" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="92" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="102" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="112" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="122" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="132" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="142" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="152" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="162" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="172" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="182" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="192" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="202" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.28"/><rect x="212" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.28"/><rect x="222" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.28"/><rect x="232" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.28"/><rect x="242" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="252" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="262" y="62" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="52" y="98" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="62" y="98" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="72" y="98" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="82" y="98" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="92" y="98" width="7" height="24" rx="1" fill="#ff8f86" opacity="1"/><rect x="102" y="98" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="112" y="98" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="122" y="98" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="132" y="98" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="142" y="98" width="7" height="24" rx="1" fill="#ff8f86" opacity="1"/><rect x="152" y="98" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="162" y="98" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="172" y="98" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="182" y="98" width="7" height="24" rx="1" fill="#ff8f86" opacity="1"/><rect x="192" y="98" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="202" y="98" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="212" y="98" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="222" y="98" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="232" y="98" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="242" y="98" width="7" height="24" rx="1" fill="#d8d3c9" opacity="0.82"/><rect x="252" y="98" width="7" height="24" rx="1" fill="#ff8f86" opacity="1"/><rect x="262" y="98" width="7" height="24" rx="1" fill="#ff8f86" opacity="1"/>
+  <rect x="204" y="34" width="2" height="124" fill="var(--action)"/>
+  <circle cx="205" cy="86" r="4" fill="none" stroke="var(--action)" stroke-width="1.5"/>
+  <text x="160" y="182" text-anchor="middle" font-family="Public Sans, Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1.4" fill="var(--muted)">TD3 · 44 × 2 · OCR-B</text>
+</svg></span>
+        <span class="folio-body">
+          <span class="folio-kicker">Folio 05 &middot; The Machine</span>
+          <span class="folio-title">Build a TD3 machine-readable zone</span>
+          <span class="folio-desc">Type a fictitious holder&rsquo;s details and watch two 44-character lines, five check digits and a live audit table rebuild as you go.</span>
+          <span class="folio-meta">Interactive lab &middot; 3 min</span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <section class="section argument" id="why" aria-labelledby="why-title">
+    <div class="argument-main">
+      <span class="rule rule-draw" aria-hidden="true"></span>
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>The argument</p>
+      <h2 class="sec-title" id="why-title">Why a booklet?</h2>
+      <p>Every travel document is a bundle of claims. A passport makes three of them at once, and they are not the same claim. First, it identifies a person: a name, a date of birth, a face, a number. Second, it identifies a state: who issued it, and therefore whose citizen the bearer is. Third, it speaks to a machine: at the foot of the data page, two lines of letters, digits and filler brackets are built so a reader at a border can check them in seconds.</p>
+      <p>The first two claims are centuries old. Passports, letters of safe conduct and sea letters have been issued since long before the word &ldquo;passport&rdquo; settled on one object. What is new is the third claim, and the fact that all three now live inside a standardised booklet of 32 pages that fits in a jacket pocket. The 1920 model was 15.5 &times; 10.5 cm and cost no more than 10 francs. Today&rsquo;s ICAO ID-3 booklet is 125 &times; 88 mm &mdash; close to the same idea, a little smaller.</p>
+      <p>That standardisation is the quiet part of the story. A document is only useful abroad if the officer at the other end recognises its shape, its languages and its numbers. So states agreed on a format, then on a machine-readable zone, then on a chip. The passport became an interface, and like every interface it decides what passes through.</p>
+    </div>
+    <aside class="argument-side" aria-label="Key points">
+      <div class="pull">
+        <p class="pull-kicker">The short version</p>
+        <p class="pull-text">A passport is not a right to travel. It is a request, bound in card, that another country agree to let you in.</p>
+      </div>
+      <ol class="key-list">
+        <li><span>01</span>A 1920 League of Nations conference proposed the first standard booklet: 32 pages, two languages, a price ceiling.</li>
+        <li><span>02</span>Fridtjof Nansen&rsquo;s 1922 passport gave stateless refugees a document that 52 nations came to recognise.</li>
+        <li><span>03</span>ICAO Doc 9303, published in 1980, fixed the two lines of 44 OCR-B characters that border machines still read.</li>
+      </ol>
+    </aside>
+  </section>
+
+  <section class="teaser" id="lab-teaser" aria-labelledby="teaser-title">
+    <div class="teaser-copy">
+      <p class="eyebrow eyebrow--onDark"><span class="eyebrow-dot" aria-hidden="true"></span>Folio 05 &middot; Interactive</p>
+      <h2 class="teaser-title" id="teaser-title">The last two lines are built to be checked.</h2>
+      <p>Every modern passport ends with two lines of 44 characters. Five positions hold check digits, calculated with repeating weights of 7, 3 and 1. Type an invented holder into the lab, watch the zone assemble itself, then switch on the tamper test and see one changed character break two checks at once.</p>
+      <a class="btn btn--action" href="machine.html#lab"><span>Open the MRZ lab</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="teaser-visual" aria-hidden="true">
+      <div class="teaser-mrz">
+            <span class="tm-line">P&lt;UTOSPECIMEN&lt;&lt;ANNA&lt;MARIE&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</span>
+            <span class="tm-line">UT0482916<mark>3</mark>UTO740812<mark>2</mark>F300415<mark>7</mark>BOOKLET26&lt;&lt;&lt;&lt;&lt;<mark>5</mark><mark>0</mark></span>
+      </div>
+      <p class="tm-cap">Specimen &middot; Line 1 names the bearer &middot; Line 2 carries the check digits (red)</p>
+    </div>
+  </section>
+
+  <section class="section" id="method" aria-labelledby="method-title">
+    <div class="section-head">
+      <span class="rule rule-draw" aria-hidden="true"></span>
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Method</p>
+      <h2 class="sec-title" id="method-title">How this dossier was made</h2>
+    </div>
+    <div class="method-grid">
+      <div class="method-card rise" style="--d:0.00s">
+        <h3>One morning, one topic</h3>
+        <p>Booklet is a txiaiw studio build: a single subject, researched and written in one morning, set in a fresh design study and shipped as static HTML, CSS and JavaScript. No build step runs in your browser and no tracker is loaded.</p>
+      </div>
+      <div class="method-card rise" style="--d:0.06s">
+        <h3>Figures checked 21 December 2026</h3>
+        <p>Rankings come from the Henley Passport Index edition of 16 November 2026; statelessness figures from UNHCR&rsquo;s end-2025 count; the machine-readable zone from ICAO Doc 9303, Part 1. Fees and ETIAS dates come from the US and UK government pages cited on each folio.</p>
+      </div>
+      <div class="method-card rise" style="--d:0.12s">
+        <h3>Fictitious data only</h3>
+        <p>The specimen passport, the holder &ldquo;Anna Marie Specimen&rdquo; and the issuing state UTO (Utopia) are invented for illustration. Never type a real passport number or personal details into a web page &mdash; including this one.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="sources" aria-labelledby="sources-title">
+    <div class="section-head">
+      <span class="rule rule-draw" aria-hidden="true"></span>
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Sources</p>
+      <h2 class="sec-title" id="sources-title">Starting points</h2>
+      <p class="sec-lede">Each folio lists the pages its facts were checked against. These five cover the whole dossier.</p>
+    </div>
+    <ul class="source-list">
+      <li><a href="https://www.henleyglobal.com/passport-index/ranking" target="_blank" rel="noopener" aria-label="Henley Passport Index ranking (opens in a new tab)"><span class="src-title">Henley Passport Index &mdash; ranking<span class="src-meta">Henley &amp; Partners &middot; edition of 16 November 2026</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+      <li><a href="https://www.icao.int/publications/pages/publication.aspx?docnum=9303" target="_blank" rel="noopener" aria-label="ICAO Doc 9303, Machine Readable Travel Documents (opens in a new tab)"><span class="src-title">ICAO Doc 9303 &mdash; Machine Readable Travel Documents<span class="src-meta">International Civil Aviation Organization &middot; Part 1: passports</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Machine-readable_passport" target="_blank" rel="noopener" aria-label="Machine-readable passport on Wikipedia (opens in a new tab)"><span class="src-title">Machine-readable passport<span class="src-meta">Wikipedia &middot; TD3 layout, OCR-B, check digits</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+      <li><a href="https://qz.com/1111001/passport-design-worldwide-was-first-standardized-by-the-league-of-nations-paris-conference-of-1920" target="_blank" rel="noopener" aria-label="Quartz: the 1920 Paris conference standardized the passport (opens in a new tab)"><span class="src-title">The world&rsquo;s first standardized passport<span class="src-meta">Quartz &middot; the 1920 Paris conference</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+      <li><a href="https://www.unhcr.org/about-unhcr/who-we-protect/stateless-people" target="_blank" rel="noopener" aria-label="UNHCR: stateless people (opens in a new tab)"><span class="src-title">Stateless people<span class="src-meta">UNHCR &middot; 4.5 million at the end of 2025</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+    </ul>
+  </section>
+
+  <nav class="pager" aria-label="Folio navigation">
+    <span></span>
+    <a class="pager-link pager-link--next" href="origins.html">
+      <span class="pager-kicker">Next folio &middot; 02</span>
+      <span class="pager-title">Origins <span class="pager-sub">The 1920s compromise</span></span>
+    </a>
+  </nav>
+</div>
+
+</main>
+</div>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-cta">
+      <div>
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>A txiaiw studio build · one morning, one topic</p>
+        <h2 class="foot-title">A small book that decides <em>who can move.</em></h2>
+      </div>
+      <div class="foot-cta-side">
+        <p>Booklet is a txiaiw studio build: one topic, one design reference, one new technique, every morning. If you want a dossier like this for your own subject — or want to correct a figure — send a note.</p>
+        <div class="btn-row">
+          <a class="btn btn--action" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99ve%20been%20through%20Booklet%20and%20have%20a%20note." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>Message me on WhatsApp</span></a>
+          <a class="btn btn--outline" href="contact.html"><span>Open the contact page</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot-grid">
+      <div class="foot-col">
+        <h3>Booklet</h3>
+        <ul>
+          <li><a href="index.html">The Object</a></li>
+          <li><a href="origins.html">Origins</a></li>
+          <li><a href="anatomy.html">Anatomy</a></li>
+          <li><a href="power.html">Power</a></li>
+          <li><a href="machine.html">The Machine</a></li>
+          <li><a href="contact.html">Contact txiaiw</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>In this dossier</h3>
+        <ul>
+          <li><a href="index.html#dossier">In this dossier</a></li>
+          <li><a href="index.html#why">Why a booklet?</a></li>
+          <li><a href="origins.html#chron">Chronology 1920–1998</a></li>
+          <li><a href="anatomy.html#data-page">The data page</a></li>
+          <li><a href="anatomy.html#mrz">Inside the MRZ</a></li>
+          <li><a href="power.html#ranking">The 2026 ranking</a></li>
+          <li><a href="power.html#fees">What it costs</a></li>
+          <li><a href="machine.html#lab">The MRZ lab</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>Studio &amp; contact</h3>
+        <ul>
+          <li><a href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99ve%20been%20through%20Booklet%20and%20have%20a%20note." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)">Message me on WhatsApp</a></li>
+          <li><a href="mailto:txiaiw@gmail.com">txiaiw@gmail.com</a></li>
+          <li><a href="https://instagram.com/ngixiw" target="_blank" rel="noopener" aria-label="txiaiw on Instagram, @ngixiw (opens in a new tab)">Instagram @ngixiw</a></li>
+          <li><a href="contact.html">Start a project</a></li>
+          <li><a href="../portfolio/index.html">Portfolio home</a></li>
+          <li><a href="../index.html">All txiaiw websites</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>About this build</h3>
+        <ul class="foot-facts">
+          <li><span>Design study: jstor.org</span></li>
+          <li><span>Technique: ICAO 9303 TD3 MRZ builder + check-digit validator</span></li>
+          <li><span>Type: Source Serif 4 · Public Sans · Share Tech Mono</span></li>
+          <li><span>Built 21 December 2026</span></li>
+          <li><span>Facts checked 21 December 2026 against the Henley Passport Index, UNHCR, ICAO Doc 9303 and government fee pages.</span></li>
+          <li><span>The MRZ lab uses fictitious data only. Independent editorial; nothing here is travel advice.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© 2026 txiaiw. All rights reserved.</span>
+      <span>Booklet is an independent editorial dossier about the passport.</span>
+    </div>
+    <div class="foot-attr">
+      <span>A txiaiw studio site · Daily build, 21 December 2026</span>
+      <span>Design study after jstor.org · Free Google Fonts equivalents: Source Serif 4 · Public Sans · Share Tech Mono</span>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%E2%80%99m%20reading%20Booklet%20on%20my%20phone%20and%20wanted%20to%20ask%20something." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>WhatsApp</span></a>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

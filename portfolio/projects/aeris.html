@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AERIS — txiaiw</title>
+<meta name="description" content="AERIS: a production-grade demo drone storefront with six products, validated checkout, SQLite orders and a live SSE dashboard. Node built-ins only.">
+<meta name="theme-color" content="#f5f5f0">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AERIS — txiaiw">
+<meta property="og:description" content="A production-grade demo storefront for a fictional aerial-imaging brand, with a protected live order dashboard. No frameworks, no build step.">
+<meta property="og:image" content="../assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/home.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
+<link rel="stylesheet" href="../assets/css/responsive.css">
+<script>(function(){var r=document.documentElement;r.classList.add('js');var t=null;try{t=localStorage.getItem('tx-theme')}catch(e){}if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}r.dataset.theme=t;})();</script>
+</head>
+<body id="top">
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="txiaiw — home">txiaiw<span class="brand-dot" aria-hidden="true"></span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../work.html" aria-current="page">Work</a>
+      <a href="../websites.html">Websites</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn--lime btn--sm header-wa" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20your%20portfolio%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>WhatsApp</span>
+      </a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.4 14.2A8.5 8.5 0 0 1 9.8 3.6 8.5 8.5 0 1 0 20.4 14.2Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button class="burger" type="button" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav class="mobile-nav" aria-label="Mobile">
+    <a href="../index.html">Home <span>01</span></a>
+    <a href="../work.html">Work <span>02</span></a>
+    <a href="../websites.html">Websites <span>03</span></a>
+    <a href="../about.html">About <span>04</span></a>
+    <a href="../contact.html">Contact <span>05</span></a>
+  </nav>
+  <div class="mobile-menu-foot"><a href="mailto:txiaiw@gmail.com">txiaiw@gmail.com</a><a href="https://instagram.com/ngixiw" target="_blank" rel="noopener">@ngixiw</a></div>
+</div>
+<main id="main">
+  <section class="case-hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg> <a href="../work.html">Work</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg> <span>AERIS</span></nav>
+      <div class="case-top">
+        <div class="case-head">
+          <div>
+            <div class="case-kicker"><span>E-commerce · Full-stack</span><span class="dot"></span><span>2026</span></div>
+            <h1>AERIS</h1>
+            <p class="case-summary">A production-grade demo storefront for a fictional aerial-imaging brand, with a protected live order dashboard. No frameworks, no build step.</p>
+          </div>
+          <div class="case-meta-row">
+            <div><span>Role</span><b>Design, front end, server, database, tests</b></div>
+            <div><span>Status</span><b>Working demo · 23 tests</b></div>
+            <div><span>Year</span><b>2026</b></div>
+          </div>
+        </div>
+        <div class="case-visual case-visual--cover case-visual--dark reveal-mask">
+          <span class="case-visual-tag">Storefront</span>
+          <img src="../assets/img/aeris-home.png" alt="AERIS storefront homepage with a drone on a dark background">
+        </div>
+      </div>
+
+      <div class="case-facts">
+        <div class="case-fact"><b>6 products</b><span>Three colourways each</span></div>
+        <div class="case-fact"><b>23 tests</b><span>Integration suite</span></div>
+        <div class="case-fact"><b>SQLite</b><span>Orders and event log</span></div>
+        <div class="case-fact"><b>SSE</b><span>Live order dashboard</span></div>
+        <div class="case-fact"><b>0</b><span>External runtime requests</span></div>
+        <div class="case-fact"><b>No build</b><span>HTML, CSS, ES modules</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="case-layout">
+      <aside class="case-side">
+        <div>
+          <h3>Details</h3>
+          <div class="side-list">
+            <div><span>Category</span><b>E-commerce · Full-stack</b></div>
+            <div><span>Year</span><b>2026</b></div>
+            <div><span>Status</span><b>Working demo · 23 tests</b></div>
+            <div><span>Tool</span><b>Node 22+</b></div><div><span>Tool</span><b>node:sqlite</b></div><div><span>Tool</span><b>Vanilla JS</b></div><div><span>Tool</span><b>Server-Sent Events</b></div><div><span>Tool</span><b>CSS</b></div>
+          </div>
+          <div class="side-links"><a href="../../aeris/README.md">Read the build notes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </div>
+      </aside>
+      <article class="case-content">
+        <p class="lead-p">Most storefront demos stop at the hero. AERIS keeps going through checkout, order persistence and the screen the staff actually use.</p>
+        <p>The visual system borrows Apple's product-page restraint and DJI's technical confidence: a full-bleed monochrome hero, a six-product collection, and a comparison table that doesn't flinch.</p>
+        <p>The server is Node's built-in http module and node:sqlite. No frameworks, no build step, no external runtime requests. The client is HTML, CSS and vanilla ES modules.</p>
+        <h2>The storefront</h2>
+        <p>A sticky glass navigation carries search, a mobile menu and a live bag count. Product cards update price with the selected colour and variant, and open a quick-view dialog without leaving the grid.</p>
+        <p>The bag is a slide-over with quantity steppers, removal and a free-express progress bar, persisted in localStorage. Checkout validates on the client and revalidates every field on the server, with idempotent submission.</p>
+        <h2>The order desk</h2>
+        <p>The /admin route is protected by a signed, HttpOnly session cookie. Orders stream in over Server-Sent Events; status changes broadcast to every open dashboard.</p>
+        <p>A detail drawer shows the customer, shipping address, itemised totals, notes and an event timeline. Pending → Confirmed → Shipped is persisted, never just painted on the screen.</p>
+        <h2>Tested like a product</h2>
+        <p>A 23-test integration suite runs against an isolated temporary database. The seed script uses the public checkout and admin APIs, so it exercises the same validation and pricing pipeline as a customer.</p>
+        <p>The whole thing runs with `npm start` on Node 22.13+, with the database and session secret created automatically on first boot.</p>
+        <h2>What made it work</h2>
+        <ul class="case-highlights">
+          <li><span>01</span><p>Six-product collection with colour and variant pricing.</p></li>
+          <li><span>02</span><p>Persistent bag, validated checkout, idempotent orders.</p></li>
+          <li><span>03</span><p>Password-protected dashboard with live SSE updates.</p></li>
+          <li><span>04</span><p>SQLite persistence for orders and status events.</p></li>
+          <li><span>05</span><p>23 integration tests against a temporary database.</p></li>
+          <li><span>06</span><p>No frameworks, no build step, no external runtime requests.</p></li>
+        </ul>
+        <div class="case-gallery"><figure><div class="shot shot--cover"><img src="../assets/img/aeris-hero.jpg" alt="AERIS One drone hero image" loading="lazy"></div><figcaption>The AERIS One hero: a folding 4/3 camera drone, rendered for the launch page.</figcaption></figure><figure><div class="shot shot--cover"><img src="../assets/img/aeris-one.jpg" alt="AERIS One product image on a dark background" loading="lazy"></div><figcaption>Product imagery stays monochrome and environmental context stays out of the way.</figcaption></figure></div>
+      </article>
+    </div>
+
+    <a class="case-next" href="mari-mimi.html">
+      <div><span class="cn-label">Next project</span><h2>Mari <em>Mimi</em></h2></div>
+      <span class="cn-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+    </a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-panel">
+    <div class="footer-cta">
+      <div>
+        <p class="eyebrow">Start here</p>
+        <h2 style="margin-top:1.2rem">Have a difficult thing to <em>build?</em></h2>
+        <p>Tell me the constraint. I'll tell you what it takes.</p>
+      </div>
+      <a class="btn btn--lime" href="../contact.html">Start a project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-brand"><a class="brand" href="../index.html" aria-label="txiaiw — home">txiaiw<span class="brand-dot" aria-hidden="true"></span></a><p>Independent engineering and design. Hardware, firmware and websites that are built to be used.</p></div>
+      <div class="footer-col"><h3>Pages</h3><ul><li><a href="../work.html">Work</a></li><li><a href="../websites.html">Websites</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h3>Elsewhere</h3><ul><li><a href="https://instagram.com/ngixiw" target="_blank" rel="noopener">Instagram @ngixiw</a></li><li><a href="mailto:txiaiw@gmail.com">txiaiw@gmail.com</a></li><li><a href="https://wa.me/919871222693" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
+      <div class="footer-col"><h3>Studio</h3><ul><li><a href="daily-website-studio.html">Daily website studio</a></li><li><a href="../../index.html">Site register</a></li><li><a href="https://wa.me/919871222693" target="_blank" rel="noopener">Start a project</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> txiaiw. All rights reserved.</span><span>Designed with intent <span class="dot">●</span> built by hand</span><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg></a>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

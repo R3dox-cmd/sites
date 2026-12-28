@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Counterform — A Field Guide to Variable Type</title>
+<meta name="description" content="One file. Every weight between. A hands-on field guide to variable fonts: a live specimen lab, five registered axes, a reading bench, and the history of the idea.">
+<meta name="theme-color" content="#f7f4ee" id="metaTheme">
+<script>
+(function(){var r=document.documentElement;r.classList.add('js');var t=null;try{t=localStorage.getItem('counterform-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}r.dataset.theme=t;var m=document.getElementById('metaTheme');if(m)m.setAttribute('content',t==='dark'?'#0b0b0a':'#f7f4ee');})();
+</script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Counterform">
+<meta property="og:title" content="Counterform — One file. Every weight between.">
+<meta property="og:description" content="Type in the specimen lab, drag the axes, tune a page for reading, and see how variable fonts finally arrived.">
+<meta property="og:image" content="assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Counterform — One file. Every weight between.">
+<meta name="twitter:description" content="Type in the specimen lab, drag the axes, tune a page for reading, and see how variable fonts finally arrived.">
+<meta name="twitter:image" content="assets/img/og.png">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/home.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/more.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="head-inner">
+    <a class="brand" href="index.html" aria-label="Counterform — home">
+      <span class="brand-glyph" aria-hidden="true">Aa</span>
+      <span class="brand-word">Counterform<small>Variable type field guide</small></span>
+    </a>
+    <nav class="nav-pills" aria-label="Primary">
+      <a href="index.html" aria-current="page">Specimen</a>
+      <a href="axes.html">Axes</a>
+      <a href="reading.html">Reading</a>
+      <a href="history.html">History</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="head-actions">
+      <a class="head-ig" href="https://instagram.com/ngixiw" target="_blank" rel="noopener" aria-label="txiaiw on Instagram, @ngixiw (opens in a new tab)">@ngixiw <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <a class="btn btn--accent btn--wa-head" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%27m%20reading%20Counterform%20and%20have%20a%20question." target="_blank" rel="noopener" aria-label="Chat with txiaiw on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>WhatsApp</span></a>
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch theme">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.4 14.2A8.5 8.5 0 0 1 9.8 3.6 8.5 8.5 0 1 0 20.4 14.2Z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile" hidden>
+    <a href="index.html" aria-current="page">Specimen <span aria-hidden="true">01</span></a>
+      <a href="axes.html">Axes <span aria-hidden="true">02</span></a>
+      <a href="reading.html">Reading <span aria-hidden="true">03</span></a>
+      <a href="history.html">History <span aria-hidden="true">04</span></a>
+      <a href="contact.html">Contact <span aria-hidden="true">05</span></a>
+    <div class="mobile-nav-meta">
+      <a href="https://instagram.com/ngixiw" target="_blank" rel="noopener" aria-label="txiaiw on Instagram, @ngixiw (opens in a new tab)"><span>Instagram</span><span>@ngixiw ↗</span></a>
+    </div>
+  </nav>
+  <div class="read-progress" id="readProgress" aria-hidden="true"></div>
+</header>
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="hero-kicker reveal">
+          <p class="eyebrow">Vol. 01 — Variable type field guide</p>
+          <span class="pill pill--soft pill--live">Issued 16 Dec 2026</span>
+        </div>
+        <h1 class="hero-title" id="hero-title" aria-label="One file. Every weight between.">
+          <span class="reveal">One file.</span>
+          <span class="reveal" data-delay="0.06">Every weight</span>
+          <span class="reveal" data-delay="0.12"><em>between.</em></span>
+        </h1>
+        <p class="hero-lede reveal" data-delay="0.16">A variable font is one file with dials. Turn weight, stretch a width, change a letter’s manners for the size it sits at — all from the same outline. Counterform is a hands-on guide to that idea: type into the lab, drag the axes, tune a page for reading, and meet the century of type-making that made it ordinary.</p>
+        <div class="btn-row reveal" data-delay="0.22">
+          <a class="btn btn--accent" href="#lab">Open the specimen lab
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="axes.html">See the five axes
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+        <dl class="hero-stats reveal" data-delay="0.28">
+          <div><dt>Weight range</dt><dd>100–900</dd></div>
+          <div><dt>Registered axes</dt><dd>5</dd></div>
+          <div><dt>Files to load</dt><dd>1 file</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-visual reveal" data-delay="0.14">
+        <figure class="hero-art">
+          <div class="hero-art-top">
+            <span>Specimen / 001</span>
+            <span class="pill">Live</span>
+          </div>
+          <div class="hero-art-stage" aria-hidden="true">
+            <span class="hero-square"></span>
+            <span class="hero-art-glyph">Aa</span>
+            <span class="glyph-chip glyph-chip--1">g</span>
+            <span class="glyph-chip glyph-chip--2">&amp;</span>
+            <span class="glyph-chip glyph-chip--3">?</span>
+            <span class="glyph-chip glyph-chip--4">a</span>
+          </div>
+          <figcaption class="hero-art-foot">
+            <span><b>Archivo</b> Variable</span>
+            <span>wght 100–900 · wdth 62–125</span>
+          </figcaption>
+        </figure>
+        <p class="hero-note">
+          <span><b>Aa</b> is drawn live by the font, not an image.</span>
+          <a href="#lab">Try the dials ↓</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <div class="ticker-group">
+        <span>One file</span><i>✳</i><span>Every weight between</span><i>✳</i><span>wght 100 → 900</span><i>✳</i><span>wdth 62 → 125</span><i>✳</i><span>opsz 9 → 144</span><i>✳</i><span>5 registered axes</span><i>✳</i><span>OpenType 1.8 · 2016</span><i>✳</i>
+      </div>
+      <div class="ticker-group">
+        <span>One file</span><i>✳</i><span>Every weight between</span><i>✳</i><span>wght 100 → 900</span><i>✳</i><span>wdth 62 → 125</span><i>✳</i><span>opsz 9 → 144</span><i>✳</i><span>5 registered axes</span><i>✳</i><span>OpenType 1.8 · 2016</span><i>✳</i>
+      </div>
+    </div>
+  </div>
+
+  <section class="section home-lab" id="lab" aria-labelledby="lab-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">01 — The specimen lab</p>
+          <h2 class="h2" id="lab-heading">Type here. <em>Drag anything.</em></h2>
+        </div>
+        <p class="section-note">Two real variable fonts, live in your browser. Edit the word, switch between Archivo and Fraunces, then move a dial. The CSS snippet below keeps up so you can take the setting with you.</p>
+      </div>
+
+      <div class="lab reveal" id="lab">
+        <div class="lab-bar">
+          <div class="lab-bar-left">
+            <span class="lab-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="lab-file">specimen.woff2</span>
+          </div>
+          <div class="face-tabs" role="group" aria-label="Choose a typeface">
+            <button class="face-tab is-active" type="button" data-face="archivo" aria-pressed="true">Archivo <span>sans</span></button>
+            <button class="face-tab" type="button" data-face="fraunces" aria-pressed="false">Fraunces <span>serif</span></button>
+          </div>
+          <span class="lab-badge">Live</span>
+        </div>
+
+        <div class="lab-body">
+          <div class="lab-stage-wrap">
+            <div class="lab-metrics" aria-hidden="true">
+              <div class="metric" style="top:16%"><span>Ascender</span></div>
+              <div class="metric" style="top:31%"><span>Cap height</span></div>
+              <div class="metric" style="top:47%"><span>x-height</span></div>
+              <div class="metric" style="top:65%"><span>Baseline</span></div>
+              <div class="metric" style="top:82%"><span>Descender</span></div>
+            </div>
+            <div class="specimen-stage">
+              <div class="specimen-text" id="specimenText" contenteditable="true" role="textbox" aria-label="Editable specimen text" aria-multiline="false" spellcheck="false">Counterform</div>
+            </div>
+            <p class="lab-hint">Select the word and type your own. Press Enter when you are done.</p>
+          </div>
+
+          <div class="lab-controls">
+            <div class="lab-presets" role="group" aria-label="Specimen presets">
+              <button class="chip is-active" type="button" data-preset="display" aria-pressed="true">Display</button>
+              <button class="chip" type="button" data-preset="text" aria-pressed="false">Text</button>
+              <button class="chip" type="button" data-preset="narrow" aria-pressed="false">Narrow</button>
+              <button class="chip" type="button" data-preset="soft" aria-pressed="false">Serif soft</button>
+            </div>
+
+            <div class="control" data-axis="wght">
+              <div class="control-head">
+                <label for="labWght">Weight <code>wght</code></label>
+                <output id="labWghtOut" for="labWght">800</output>
+              </div>
+              <input type="range" id="labWght" min="100" max="900" step="1" value="800">
+              <div class="range-ends"><span>100 · Thin</span><span>900 · Black</span></div>
+            </div>
+
+            <div class="control" data-axis="wdth" id="ctrlWdth">
+              <div class="control-head">
+                <label for="labWdth">Width <code>wdth</code></label>
+                <output id="labWdthOut" for="labWdth">84%</output>
+              </div>
+              <input type="range" id="labWdth" min="62" max="125" step="1" value="84">
+              <div class="range-ends"><span>62% · Condensed</span><span>125% · Extended</span></div>
+            </div>
+
+            <div class="control" data-axis="opsz" id="ctrlOpsz" hidden>
+              <div class="control-head">
+                <label for="labOpsz">Optical size <code>opsz</code></label>
+                <output id="labOpszOut" for="labOpsz">120</output>
+              </div>
+              <input type="range" id="labOpsz" min="9" max="144" step="1" value="120">
+              <div class="range-ends"><span>9 · Caption</span><span>144 · Display</span></div>
+            </div>
+
+            <div class="control" data-axis="soft" id="ctrlSoft" hidden>
+              <div class="control-head">
+                <label for="labSoft">Softness <code>SOFT</code></label>
+                <output id="labSoftOut" for="labSoft">35</output>
+              </div>
+              <input type="range" id="labSoft" min="0" max="100" step="1" value="35">
+              <div class="range-ends"><span>0 · Crisp</span><span>100 · Rounded</span></div>
+            </div>
+
+            <div class="control" data-axis="wonk" id="ctrlWonk" hidden>
+              <div class="control-head">
+                <label for="labWonk">Wonk <code>WONK</code></label>
+                <output id="labWonkOut" for="labWonk">1.0</output>
+              </div>
+              <input type="range" id="labWonk" min="0" max="1" step="0.1" value="1">
+              <div class="range-ends"><span>0 · Conventional</span><span>1 · Wonky</span></div>
+            </div>
+
+            <div class="control" data-axis="size">
+              <div class="control-head">
+                <label for="labSize">Size <code>font-size</code></label>
+                <output id="labSizeOut" for="labSize">112px</output>
+              </div>
+              <input type="range" id="labSize" min="56" max="180" step="1" value="112">
+              <div class="range-ends"><span>56px</span><span>180px · auto-fit</span></div>
+            </div>
+
+            <div class="lab-foot">
+              <div class="css-box">
+                <span class="css-label">Live CSS</span>
+                <code id="labCss">font-family: "Archivo", sans-serif;
+font-variation-settings: "wght" 800, "wdth" 84;</code>
+              </div>
+              <div class="lab-foot-actions">
+                <button class="btn btn--chip" type="button" data-copy="#labCss">Copy CSS</button>
+                <button class="mini-btn" type="button" id="labReset">Reset</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--flush-top" aria-labelledby="moves-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">02 — What changes</p>
+          <h2 class="h2" id="moves-heading">Three moves. <em>One outline.</em></h2>
+        </div>
+        <p class="section-note">A variable font interpolates between master outlines. Add deltas along an axis, tell the renderer where you want to land, and everything between the masters is calculated on the spot.</p>
+      </div>
+
+      <div class="moves">
+        <article class="move reveal">
+          <span class="move-num" aria-hidden="true">01</span>
+          <div>
+            <p class="move-kicker">Weight</p>
+            <h3>From hairline to black, without a folder of files.</h3>
+            <p>A static family ships a separate cut for every weight. A variable font stores endpoints and interpolation rules, so 100 and 900 are two points on one continuous track — and 638 is simply a number.</p>
+          </div>
+          <div class="move-demo" aria-hidden="true">
+            <div class="demo-item"><b class="demo-w200">Aa</b><small>200</small></div>
+            <div class="demo-item"><b class="demo-w400">Aa</b><small>400</small></div>
+            <div class="demo-item"><b class="demo-w700">Aa</b><small>700</small></div>
+            <div class="demo-item"><b class="demo-w900">Aa</b><small>900</small></div>
+          </div>
+        </article>
+
+        <article class="move move--feature reveal">
+          <span class="move-num" aria-hidden="true">02</span>
+          <div>
+            <p class="move-kicker">Width</p>
+            <h3>Condensed, normal, extended — on the same dial.</h3>
+            <p>Width changes proportions, spacing and stroke weight together. Archivo stretches from 62% to 125%: tight enough for a poster headline, roomy enough for a loading-dock sign.</p>
+          </div>
+          <div class="move-demo" aria-hidden="true">
+            <div class="demo-item"><b class="demo-wd62">Aa</b><small>62%</small></div>
+            <div class="demo-item"><b class="demo-wd90">Aa</b><small>90%</small></div>
+            <div class="demo-item"><b class="demo-wd125">Aa</b><small>125%</small></div>
+          </div>
+        </article>
+
+        <article class="move reveal">
+          <span class="move-num" aria-hidden="true">03</span>
+          <div>
+            <p class="move-kicker">Optical size &amp; softness</p>
+            <h3>A serif that knows how big it is.</h3>
+            <p>Fraunces carries an optical-size axis from 9 to 144, plus SOFT and WONK for warmth and eccentricity. At caption sizes it stays sturdy; at display sizes the contrast opens up. In CSS, <code>font-optical-sizing: auto</code> lets the browser choose.</p>
+          </div>
+          <div class="move-demo move-demo--split" aria-hidden="true">
+            <div class="demo-item">
+              <b class="demo-serif-big">Ag</b>
+              <small>opsz 144 · display</small>
+            </div>
+            <div class="demo-item">
+              <span class="demo-serif-small">At 9, the strokes stiffen and the details hold together.</span>
+              <small>opsz 9 · caption</small>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--flush-top" aria-labelledby="faces-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">03 — Two voices</p>
+          <h2 class="h2" id="faces-heading">A grotesque and a serif <em>walk in.</em></h2>
+        </div>
+        <p class="section-note">Counterform is set in open-source Google Fonts, so every demonstration on this site is real type you can load yourself. Recursive joins on the axes bench.</p>
+      </div>
+
+      <div class="faces">
+        <article class="face-card reveal">
+          <div class="face-display">
+            <span class="face-glyph">Aa</span>
+            <span class="face-meta">Archivo<br>Variable<br>2020 · Omnibus-Type</span>
+          </div>
+          <h3>Archivo — the workhorse.</h3>
+          <p>A grotesque built for headlines and interfaces, with width and weight running across two continuous axes. It does the heavy lifting on this site: giant hero words, buttons, labels, and the reading bench.</p>
+          <div class="face-pills">
+            <span>wdth 62–125</span>
+            <span>wght 100–900</span>
+            <span>Sans · Grotesque</span>
+          </div>
+        </article>
+
+        <article class="face-card face-card--dark reveal" data-delay="0.08">
+          <div class="face-display">
+            <span class="face-glyph">Aa</span>
+            <span class="face-meta">Fraunces<br>Variable<br>2020 · Undercase Type</span>
+          </div>
+          <h3>Fraunces — the show-off.</h3>
+          <p>A soft, old-style serif with a mischievous streak. Optical size, weight, softness and WONK axes let it play the elegant italic for display lines, or settle down into something calm and sturdy at small sizes.</p>
+          <div class="face-pills">
+            <span>opsz 9–144</span>
+            <span>SOFT 0–100</span>
+            <span>WONK 0–1</span>
+            <span>Italic</span>
+          </div>
+        </article>
+      </div>
+      <p class="source-note">Fonts: Archivo (Omnibus-Type), Fraunces (Undercase Type) and Recursive (Arrow Type), all open-source and served through Google Fonts. Axis ranges shown match the Google Fonts variable-font register.</p>
+    </div>
+  </section>
+
+  <section class="section section--flush-top" aria-labelledby="guide-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">04 — The field guide</p>
+          <h2 class="h2" id="guide-heading">Four more rooms. <em>Take your time.</em></h2>
+        </div>
+        <p class="section-note">Start with the dials, stay for the reading test. Every page is short on purpose and built to be poked at on a phone.</p>
+      </div>
+
+      <div class="guide-list reveal">
+        <a class="guide-row" href="axes.html">
+          <span class="guide-num" aria-hidden="true">02</span>
+          <span>
+            <span class="guide-kicker">Axes bench</span>
+            <span class="guide-title">Five dials. <em>One file.</em></span>
+          </span>
+          <span class="guide-desc">Drive five Recursive axes live, meet the registered OpenType tags, and copy the CSS.</span>
+          <span class="guide-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+        </a>
+        <a class="guide-row" href="reading.html">
+          <span class="guide-num" aria-hidden="true">03</span>
+          <span>
+            <span class="guide-kicker">Reading bench</span>
+            <span class="guide-title">Set it. Then <em>read it.</em></span>
+          </span>
+          <span class="guide-desc">Tune size, measure and leading, then stress-test text spacing against WCAG 1.4.12.</span>
+          <span class="guide-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+        </a>
+        <a class="guide-row" href="history.html">
+          <span class="guide-num" aria-hidden="true">04</span>
+          <span>
+            <span class="guide-kicker">History</span>
+            <span class="guide-title">From metal to <em>math.</em></span>
+          </span>
+          <span class="guide-desc">Benton’s pantograph, Multiple Master, TrueType GX, and the 2016 reset at ATypI Warsaw.</span>
+          <span class="guide-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+        </a>
+        <a class="guide-row" href="contact.html">
+          <span class="guide-num" aria-hidden="true">05</span>
+          <span>
+            <span class="guide-kicker">Contact</span>
+            <span class="guide-title">Say hello. <em>Send a specimen.</em></span>
+          </span>
+          <span class="guide-desc">Two fields build a prefilled WhatsApp message, or reach out by email or Instagram.</span>
+          <span class="guide-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-cta">
+      <div>
+        <p class="eyebrow eyebrow--panel">Next step</p>
+        <h2 class="foot-title">Have a type problem?<br><em>Let's set it.</em></h2>
+      </div>
+      <div class="foot-cta-copy">
+        <p>Questions about variable fonts, a site that needs its own system, or a specimen you want to share? Send a note — it comes straight to me.</p>
+        <div class="btn-row">
+          <a class="btn btn--panel" href="contact.html">Open the contact page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--panel-ghost" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%27ve%20been%20through%20Counterform%20and%20have%20a%20note." target="_blank" rel="noopener" aria-label="Chat with txiaiw on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg><span>WhatsApp</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html" aria-label="Counterform — home">
+      <span class="brand-glyph" aria-hidden="true">Aa</span>
+      <span class="brand-word">Counterform<small>Variable type field guide</small></span>
+    </a>
+        <p>Counterform is a hands-on field guide to variable type: one file, many axes, and the CSS to drive them. Built by txiaiw as part of the daily website studio.</p>
+      </div>
+      <div class="foot-col">
+        <h3>Guide</h3>
+        <a href="index.html">01 / Specimen lab</a>
+        <a href="axes.html">02 / Axes bench</a>
+        <a href="reading.html">03 / Reading bench</a>
+        <a href="history.html">04 / History</a>
+      </div>
+      <div class="foot-col">
+        <h3>Elsewhere</h3>
+        <a href="https://instagram.com/ngixiw" target="_blank" rel="noopener" aria-label="txiaiw on Instagram, @ngixiw (opens in a new tab)">Instagram @ngixiw <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a href="mailto:txiaiw@gmail.com">txiaiw@gmail.com</a>
+        <a href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%27ve%20been%20through%20Counterform%20and%20have%20a%20note." target="_blank" rel="noopener" aria-label="Chat with txiaiw on WhatsApp (opens in a new tab)">WhatsApp</a>
+        <a href="contact.html">Contact page</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 txiaiw</span>
+      <span>Counterform · Vol. 01 · Built at 06:00</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%27m%20reading%20Counterform%20and%20have%20a%20question." target="_blank" rel="noopener" aria-label="Chat with txiaiw on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></svg></a>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
