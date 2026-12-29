@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The moving compass — WAGGLE</title>
+<meta name="description" content="How a honeybee transposes a bearing from the sky onto a vertical comb: gravity as the plumb line, straight up as the sun, and a sun clock that swings the same feeder across the comb by fifteen degrees an hour.">
+<meta name="author" content="txiaiw">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WAGGLE">
+<meta property="og:title" content="The moving compass — WAGGLE">
+<meta property="og:description" content="How a honeybee transposes a bearing from the sky onto a vertical comb: gravity as the plumb line, straight up as the sun, and a sun clock that swings the same feeder across the comb by fifteen degrees an hour.">
+<meta property="og:url" content="https://txiaiw.studio/2026-12-29-waggle/compass.html">
+<meta property="og:image" content="https://txiaiw.studio/2026-12-29-waggle/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="WAGGLE — the moving sun compass on the vertical comb">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The moving compass — WAGGLE">
+<meta name="twitter:description" content="How a honeybee transposes a bearing from the sky onto a vertical comb: gravity as the plumb line, straight up as the sun, and a sun clock that swings the same feeder across the comb by fifteen degrees an hour.">
+<meta name="twitter:image" content="https://txiaiw.studio/2026-12-29-waggle/assets/img/og.png">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+(function(){var r=document.documentElement;r.classList.add('js');var t=null;try{t=localStorage.getItem('waggle-theme')}catch(e){}if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}r.dataset.theme=t;if(t==='dark'){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#101012')}})();
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-compass">
+<a class="skip" href="#main">Skip to content</a>
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="4.6"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.6 6 8.4 7 8.4-7"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.2A8.5 8.5 0 0 1 9.8 3.6 8.5 8.5 0 1 0 20.4 14.2Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.5 5 5L20 6.5"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5v5h5"/><path d="M4.6 10A8.2 8.2 0 1 1 5 15.6"/></g></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v15M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.8v14.4a.8.8 0 0 0 1.2.7l11.2-7.2a.8.8 0 0 0 0-1.4L8.2 4.1A.8.8 0 0 0 7 4.8Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6.4 4h3.8v16H6.4zM13.8 4h3.8v16h-3.8z"/></symbol>
+  </defs>
+</svg>
+<header class="site-header" id="top">
+  <div class="container header-in">
+    <a class="logo" href="index.html" aria-label="WAGGLE — home">
+      <span class="logo-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M7.8 17.2c1.9-2.3.2-3.7-1.7-4.8C4 11.1 3.4 8.6 4.7 6.3 6 4 8.7 3.1 10.9 4"/><path d="M16.2 17.2c-1.9-2.3-.2-3.7 1.7-4.8C20 11.1 20.6 8.6 19.3 6.3 18 4 15.3 3.1 13.1 4"/><circle cx="12" cy="5.2" r="1.7" fill="currentColor" stroke="none"/></svg></span>
+      <span class="logo-word">WAGGLE<span class="logo-dot">.</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="dance.html">The dance</a>
+      <a class="nav-link" href="compass.html" aria-current="page">Compass</a>
+      <a class="nav-link" href="evidence.html">Evidence</a>
+      <a class="nav-link" href="colony.html">Colony</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <a class="btn btn--primary btn--sm header-wa" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20WAGGLE%2C%20your%20field%20guide%20to%20the%20honeybee%20waggle%20dance%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span class="wa-label">Message me on WhatsApp</span></a>
+      <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme"><svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg><svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuPanel" aria-label="Open menu"><span class="menu-bars" aria-hidden="true"><i></i><i></i></span><span class="menu-text">Menu</span></button>
+    </div>
+  </div>
+  <div class="menu-panel" id="menuPanel" hidden>
+    <nav aria-label="Mobile">
+        <a class="menu-link" href="index.html"><span class="menu-num" aria-hidden="true">01</span><span><span class="menu-name">Home</span><span class="menu-note">The field guide at a glance</span></span></a>
+        <a class="menu-link" href="dance.html"><span class="menu-num" aria-hidden="true">02</span><span><span class="menu-name">The dance</span><span class="menu-note">Round, sickle and waggle</span></span></a>
+        <a class="menu-link" href="compass.html" aria-current="page"><span class="menu-num" aria-hidden="true">03</span><span><span class="menu-name">Compass</span><span class="menu-note">Sun, gravity and the moving sky</span></span></a>
+        <a class="menu-link" href="evidence.html"><span class="menu-num" aria-hidden="true">04</span><span><span class="menu-name">Evidence</span><span class="menu-note">From von Frisch to harmonic radar</span></span></a>
+        <a class="menu-link" href="colony.html"><span class="menu-num" aria-hidden="true">05</span><span><span class="menu-name">Colony</span><span class="menu-note">How a swarm makes up its mind</span></span></a>
+        <a class="menu-link" href="contact.html"><span class="menu-num" aria-hidden="true">06</span><span><span class="menu-name">Contact</span><span class="menu-note">Send a note or a correction</span></span></a>
+    </nav>
+    <div class="menu-foot">
+      <a class="btn btn--primary btn--block" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20WAGGLE%2C%20your%20field%20guide%20to%20the%20honeybee%20waggle%20dance%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Message me on WhatsApp</span></a>
+      <a class="btn btn--outline btn--block" href="contact.html">Send a written note</a>
+      <a class="menu-meta" href="https://instagram.com/ngixiw" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg><span>@ngixiw on Instagram</span></a>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Compass</span></nav>
+        <div class="page-chips"><span class="badge badge--rose">Chapter 02</span><span class="badge badge--neutral">Navigation</span></div>
+        <h1 class="page-title">The comb is<br>a live map<span class="tick" aria-hidden="true"></span></h1>
+        <p class="page-lead">A honeybee has no chalk, no paper and no view of the horizon inside the hive. What she does have is <b>gravity</b> under her feet and an <b>internal clock</b> that keeps track of a moving sun.</p>
+      </div>
+      <div class="page-card page-card--rose">
+        <span class="pc-art" aria-hidden="true">
+          <svg width="100" height="100" viewBox="0 0 100 100" fill="none" stroke="var(--acc-rose)" stroke-width="3.5" stroke-linecap="round"><circle cx="50" cy="32" r="12"/><path d="M50 8v6M50 50v6M26 32h6M68 32h6M33 15l4 4M63 45l4 4M67 15l-4 4M37 45l-4 4"/><path d="M50 94V56M50 56l20-14M50 56 30 42" opacity=".6"/></svg>
+        </span>
+        <span class="pc-label">Three transpositions</span>
+        <div class="pc-big">Sky &rarr; comb<small>the same geometry, turned on its side</small></div>
+        <ul>
+          <li><span>Bearing from the sun</span><b>Angle from vertical</b></li>
+          <li><span>Distance to fly</span><b>Run duration</b></li>
+          <li><span>Sun moves 15&deg;/h</span><b>Dance is re-aimed</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="transposeTitle">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">The transposition</span>
+        <h2 class="h2" id="transposeTitle">From the sky to the comb.</h2>
+      </div>
+      <p class="aside">On a horizontal dance floor the dancer can simply point at the food. Indoors, on a vertical comb, she has to transpose the whole map &mdash; and she does it with uncanny accuracy.</p>
+    </div>
+    <div class="split split--center">
+      <div class="figure-card figure-card--white reveal">
+        <svg viewBox="0 0 520 340" role="img" aria-label="Two diagrams side by side. Left: outdoors, the feeder lies 60 degrees to the left of the sun as seen from the hive. Right: on the vertical comb, the waggle run lies 60 degrees to the left of vertical, because straight up stands for the sun.">
+          <defs>
+            <marker id="arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="var(--blue)"/></marker>
+          </defs>
+          <rect x="8" y="8" width="238" height="324" rx="24" fill="var(--surface)" stroke="var(--line-soft)"/>
+          <rect x="274" y="8" width="238" height="324" rx="24" fill="var(--surface)" stroke="var(--line-soft)"/>
+          <text x="30" y="38" font-size="11" font-weight="600" letter-spacing=".08em" fill="var(--ink-3)">OUTDOORS &middot; THE REAL SKY</text>
+          <text x="296" y="38" font-size="11" font-weight="600" letter-spacing=".08em" fill="var(--ink-3)">INDOORS &middot; THE COMB</text>
+
+          <!-- outdoors -->
+          <line x1="127" y1="196" x2="127" y2="92" stroke="var(--line-strong)" stroke-width="1.6" stroke-dasharray="4 6"/>
+          <g>
+            <circle cx="127" cy="76" r="14" fill="var(--yellow)" stroke="var(--ink)" stroke-width="1.8"/>
+            <g stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"><path d="M127 54v-6M127 98v-6M105 76h-6M149 76h-6M112 61l-4-4M142 91l4 4M142 61l4-4M112 91l-4 4"/></g>
+          </g>
+          <text x="160" y="80" font-size="11" font-weight="600" fill="var(--ink-3)">SUN</text>
+          <!-- feeder at 60 deg left of sun: dx = -sin60 * 128 = -110.8, dy = cos60*... up = 64 -->
+          <line x1="127" y1="196" x2="36" y2="128" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M127 144a52 52 0 0 0-45-3" fill="none" stroke="var(--blue)" stroke-width="2.4" stroke-linecap="round"/>
+          <text x="64" y="136" font-size="13" font-weight="600" fill="var(--blue)">60&deg;</text>
+          <g transform="translate(127 196)">
+            <path d="M0-18 15.6-9 15.6 9 0 18-15.6 9-15.6-9Z" fill="var(--yellow)" stroke="var(--ink)" stroke-width="2"/>
+          </g>
+          <text x="127" y="234" text-anchor="middle" font-size="11" font-weight="600" letter-spacing=".07em" fill="var(--ink-3)">HIVE</text>
+          <circle cx="34" cy="126" r="9" fill="var(--card-coral)" stroke="var(--ink)" stroke-width="2"/>
+          <text x="22" y="108" font-size="11" font-weight="600" fill="var(--ink-2)">FEEDER</text>
+          <text x="30" y="286" font-size="12.5" fill="var(--ink-2)">The feeder is 60&deg; to the</text>
+          <text x="30" y="302" font-size="12.5" fill="var(--ink-2)">left of the sun.</text>
+
+          <!-- comb -->
+          <rect x="340" y="62" width="106" height="220" rx="18" fill="var(--canvas)" stroke="var(--line-soft)" stroke-width="1.5"/>
+          <line x1="393" y1="84" x2="393" y2="262" stroke="var(--line-strong)" stroke-width="1.6" stroke-dasharray="4 6"/>
+          <g>
+            <circle cx="393" cy="78" r="11" fill="var(--yellow)" stroke="var(--ink)" stroke-width="1.8"/>
+            <g stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"><path d="M393 61v-5M393 95v5M376 78h-5M410 78h5M381 66l-3.5-3.5M405 90l3.5 3.5M405 66l3.5-3.5M381 90l-3.5 3.5"/></g>
+          </g>
+          <text x="452" y="75" font-size="10" font-weight="600" letter-spacing=".06em" fill="var(--ink-3)">UP =</text>
+          <text x="452" y="89" font-size="10" font-weight="600" letter-spacing=".06em" fill="var(--ink-3)">SUN</text>
+
+          <!-- the whole figure-eight rotated 60 deg left around the run centre (393,210) -->
+          <g transform="rotate(-60 393 210)">
+            <path d="M393 236C438 214 438 176 393 154" fill="none" stroke="var(--line-strong)" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M393 236C348 214 348 176 393 154" fill="none" stroke="var(--line-strong)" stroke-width="4.5" stroke-linecap="round"/>
+            <line x1="393" y1="236" x2="393" y2="154" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/>
+            <line x1="393" y1="236" x2="393" y2="196" stroke="var(--blue)" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="393" cy="222" r="5" fill="var(--card-coral)" stroke="var(--ink)" stroke-width="1.4"/>
+            <circle cx="393" cy="209" r="4.5" fill="var(--card-coral)" stroke="var(--ink)" stroke-width="1.4"/>
+            <g transform="translate(393 174)">
+              <circle r="9.5" fill="var(--yellow)" stroke="var(--ink)" stroke-width="2"/>
+              <path d="M-4 0h8M-3 4h6" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/>
+            </g>
+          </g>
+          <path d="M393 164A46 46 0 0 0 353.2 187" fill="none" stroke="var(--blue)" stroke-width="2.4" stroke-linecap="round"/>
+          <text x="296" y="172" font-size="13" font-weight="600" fill="var(--blue)">60&deg;</text>
+          <text x="296" y="286" font-size="12.5" fill="var(--ink-2)">The straight run is 60&deg; to the</text>
+          <text x="296" y="302" font-size="12.5" fill="var(--ink-2)">left of straight up.</text>
+        </svg>
+        <p class="figcap">The same 60&deg;, read twice: once from the sun in the sky, once from gravity on the comb. A rotation of the whole map, not a mirror image: left stays left, right stays right.</p>
+      </div>
+      <div class="prose reveal">
+        <h2 style="margin-top:0">Gravity stands in for the sun.</h2>
+        <p>When a forager dances on a vertical comb, she cannot point along the ground toward the feeder. Instead she uses the comb&rsquo;s vertical as a stand-in for the sun&rsquo;s direction. If the feeder lies straight toward the sun, she runs straight up. If it lies straight away, she runs straight down.</p>
+        <p>If the feeder is <b>60&deg; to the left of the sun</b>, she runs <b>60&deg; to the left of vertical</b>; if it is to the right, the run leans right by the same angle. The map is rotated into the plane of the comb, not reflected. On a horizontal top-bar or observation floor the bee can bypass the translation and point directly, which is one reason early experiments on horizontal comb were easier to interpret.</p>
+        <div class="callout callout--yellow">
+          <h3>The rule von Frisch spelled out</h3>
+          <p class="big-quote">&ldquo;The direction of the straight run ... is the same as the angle between the direction of the food and the direction of the sun.&rdquo;</p>
+          <cite>After Karl von Frisch, Nobel Lecture, 12 December 1973</cite>
+        </div>
+        <p style="margin-top:16px">The geometry is simple enough to draw on one line: <b>up = toward the sun</b>. Everything else is a rotation. You can test it yourself in the <a href="index.html#dance-floor">Dance Floor</a> at the top of the guide.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft" id="sun-clock" aria-labelledby="clockTitle">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">The moving compass &middot; interactive</span>
+        <h2 class="h2" id="clockTitle">Same feeder, different dance.</h2>
+      </div>
+      <p class="aside">Keep the feeder fixed due south of the hive and wind the day from 06:00 to 18:00. The sun swings 15&deg; an hour, so the dancer must swing her run by the same amount to say the same thing.</p>
+    </div>
+
+    <div class="sunclock reveal">
+      <div class="sc-visual">
+        <figure class="sc-frame" style="margin:0">
+          <svg viewBox="0 0 260 240" role="img" aria-label="Plan view of the hive, a fixed feeder due south and the sun moving around the southern sky from east to west">
+            <path d="M222 118A92 92 0 0 1 38 118" fill="none" stroke="var(--line-strong)" stroke-width="1.5" stroke-dasharray="3 7"/>
+            <text x="130" y="24" text-anchor="middle" font-size="10" font-weight="600" letter-spacing=".08em" fill="var(--ink-3)">N</text>
+            <line x1="130" y1="40" x2="130" y2="62" stroke="var(--line-strong)" stroke-width="1.4"/>
+            <path d="M130 32l8 10h-16z" fill="var(--ink-3)"/>
+            <circle cx="130" cy="118" r="26" fill="none" stroke="var(--line)" stroke-width="1.2"/>
+            <line x1="130" y1="118" x2="130" y2="172" stroke="var(--line-strong)" stroke-width="1.5" stroke-dasharray="3 5"/>
+            <path id="scArc" d="" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round" opacity="0"/>
+            <g transform="translate(130 118)">
+              <path d="M0-16 13.9-8 13.9 8 0 16-13.9 8-13.9-8Z" fill="var(--yellow)" stroke="var(--ink)" stroke-width="2"/>
+              <path d="M0-7 6.1-3.5 6.1 3.5 0 7-6.1 3.5-6.1-3.5Z" fill="none" stroke="var(--ink)" stroke-width="1.4"/>
+            </g>
+            <text x="130" y="152" text-anchor="middle" font-size="9.5" font-weight="600" letter-spacing=".07em" fill="var(--ink-3)">HIVE</text>
+            <circle cx="130" cy="172" r="6.5" fill="var(--card-coral)" stroke="var(--ink)" stroke-width="1.8"/>
+            <text x="142" y="176" font-size="10" font-weight="600" fill="var(--ink-2)">FEEDER</text>
+            <text x="5" y="132" font-size="9.5" font-weight="600" fill="var(--ink-4)">E</text>
+            <text x="247" y="132" font-size="9.5" font-weight="600" fill="var(--ink-4)">W</text>
+            <g id="scSunG">
+              <circle cx="130" cy="118" r="10" fill="var(--yellow)" stroke="var(--ink)" stroke-width="1.8"/>
+              <g stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"><path d="M130 102v-5M130 134v5M114 118h-5M146 118h5M119 107l-3.5-3.5M141 129l3.5 3.5M141 107l3.5-3.5M119 129l-3.5 3.5"/></g>
+            </g>
+          </svg>
+          <figcaption>Plan view &middot; sun and feeder around the hive</figcaption>
+        </figure>
+        <figure class="sc-frame" style="margin:0">
+          <svg viewBox="0 0 200 240" role="img" aria-label="The vertical comb: the waggle run rotates as the sun moves, while the feeder stays fixed to the south">
+            <rect x="40" y="24" width="120" height="196" rx="20" fill="var(--surface)" stroke="var(--line-soft)" stroke-width="1.5"/>
+            <line x1="100" y1="42" x2="100" y2="206" stroke="var(--line-strong)" stroke-width="1.4" stroke-dasharray="4 6"/>
+            <g>
+              <circle cx="100" cy="34" r="8" fill="var(--yellow)" stroke="var(--ink)" stroke-width="1.7"/>
+              <g stroke="var(--ink)" stroke-width="1.4" stroke-linecap="round"><path d="M100 20v-4M100 48v4M86 34h-4M114 34h4"/></g>
+            </g>
+            <text x="100" y="64" text-anchor="middle" font-size="8.5" font-weight="600" letter-spacing=".08em" fill="var(--ink-3)">UP = SUN</text>
+            <g id="scCombRun">
+              <path d="M100 196C144 180 144 144 100 124" fill="none" stroke="var(--line-strong)" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M100 196C56 180 56 144 100 124" fill="none" stroke="var(--line-strong)" stroke-width="4.5" stroke-linecap="round"/>
+              <line x1="100" y1="196" x2="100" y2="124" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/>
+              <line x1="100" y1="196" x2="100" y2="156" stroke="var(--blue)" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="100" cy="185" r="5" fill="var(--card-coral)" stroke="var(--ink)" stroke-width="1.4"/>
+              <circle cx="100" cy="173" r="4.6" fill="var(--card-coral)" stroke="var(--ink)" stroke-width="1.4"/>
+              <g transform="translate(100 142)">
+                <circle r="9" fill="var(--yellow)" stroke="var(--ink)" stroke-width="2"/>
+                <path d="M-4 0h8M-3 4h6" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/>
+              </g>
+            </g>
+            <text x="100" y="212" text-anchor="middle" font-size="8.5" font-weight="600" letter-spacing=".08em" fill="var(--ink-3)">THE COMB</text>
+          </svg>
+          <figcaption>Comb view &middot; the run swings, the feeder does not</figcaption>
+        </figure>
+      </div>
+
+      <div class="sc-controls">
+        <div class="lab-control">
+          <label for="scRange"><span>Time of day</span><output id="scRangeOut" for="scRange">12:00</output></label>
+          <input type="range" id="scRange" min="6" max="18" step="0.25" value="12">
+          <small>06:00 to 18:00 &middot; the sun moves 15&deg; per hour.</small>
+        </div>
+        <div class="sc-chips" role="group" aria-label="Jump to a time of day">
+          <button class="chip-btn sc-chip" type="button" data-hour="6" aria-pressed="false">06:00</button>
+          <button class="chip-btn sc-chip" type="button" data-hour="9" aria-pressed="false">09:00</button>
+          <button class="chip-btn sc-chip" type="button" data-hour="12" aria-pressed="true">12:00</button>
+          <button class="chip-btn sc-chip" type="button" data-hour="15" aria-pressed="false">15:00</button>
+          <button class="chip-btn sc-chip" type="button" data-hour="18" aria-pressed="false">18:00</button>
+        </div>
+        <div class="sc-readouts">
+          <div><span>Time</span><b id="scTime">12:00</b></div>
+          <div><span>Sun azimuth</span><b id="scSun">180&deg;</b></div>
+          <div><span>Run on comb</span><b id="scRel">Straight up</b></div>
+        </div>
+        <p class="sc-note">Azimuth is measured clockwise from north. The feeder stays at 180&deg; (due south). At 06:00 the sun is due east, so the feeder lies 90&deg; to the right of the sun and the dancer runs 90&deg; to the right of vertical. At noon the run points straight up. By 18:00 it has swung to 90&deg; left.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="clockTitle2">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Time compensation</span>
+        <h2 class="h2" id="clockTitle2">A compass with a clock inside it.</h2>
+      </div>
+      <p class="aside">Because the dance outlives the moment of foraging, the bee cannot simply freeze the sun where she last saw it. Her sun compass is continuously re-calibrated by her internal clock.</p>
+    </div>
+    <div class="split split--wide-left">
+      <div class="prose reveal">
+        <h2 style="margin-top:0">Why the same flower needs a new angle every hour.</h2>
+        <p>A forager often keeps dancing for many minutes or even hours after returning, and followers may leave long after she first found the food. The sun, meanwhile, is not still: it moves westward at roughly <b>15&deg; an hour</b>. A dance copied verbatim an hour later would send recruits tens of degrees off course.</p>
+        <p>Honeybees solve this with an internal clock coupled to their sun compass. As time passes, a dancer who keeps repeating a dance for the same feeder steadily rotates the angle of her waggle run, keeping the indicated bearing accurate for the sun of the moment. In classic &ldquo;marathon&rdquo; dances, where foragers were kept dancing for hours, this drift showed up clearly. Martin Lindauer&rsquo;s work on the time-compensated sun compass, and on dancing swarm scouts, made the mechanism famous.</p>
+        <h3>When the sun goes in</h3>
+        <p>The sun compass does not rely only on the direct disc of the sun. Bees also read the pattern of <b>polarised light</b> in the blue sky and can learn landmarks. On overcast days, an experienced forager can still steer by the sky&rsquo;s polarisation pattern; when even that is hidden, she falls back on a remembered terrestrial panorama.</p>
+        <div class="callout callout--teal">
+          <h3>One sentence</h3>
+          <p>The waggle run points at where the sun <em>is now</em>, not where it was when she left the flower &mdash; and her clock keeps the two in step.</p>
+        </div>
+      </div>
+      <div class="card-grid card-grid--two reveal">
+        <div class="info-card info-card--orange">
+          <span class="ic-label">Sun</span>
+          <div class="ic-big">15&deg;<small>/ hour</small></div>
+          <h3>Westward drift</h3>
+          <p>The sun&rsquo;s azimuth advances about 15&deg; every hour. A dance aimed at the sun at 10:00 has to lean 30&deg; further by noon if the feeder stays put.</p>
+        </div>
+        <div class="info-card info-card--lav">
+          <span class="ic-label">Clock</span>
+          <div class="ic-big">24 h<small>endogenous</small></div>
+          <h3>Time compensation</h3>
+          <p>An internal circadian clock tells the bee how much time has passed, letting her rotate the dance to match the sun&rsquo;s new position.</p>
+        </div>
+        <div class="info-card info-card--teal">
+          <span class="ic-label">Sky</span>
+          <div class="ic-big">180&deg;<small>of sky</small></div>
+          <h3>Polarised light</h3>
+          <p>The pattern of polarisation in the sky forms a hidden compass around the sun, readable even when the sun itself sits behind thin cloud.</p>
+        </div>
+        <div class="info-card info-card--rose">
+          <span class="ic-label">Dialects</span>
+          <div class="ic-big">2<small>codes</small></div>
+          <h3>Duration and count</h3>
+          <p>Duration is the simplest distance signal, while the number of waggle cycles is argued to be more precise. Mixed colonies can read the two codes differently.</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:36px" class="reveal">
+      <h3 class="h4" style="margin-bottom:10px">Sources for this page</h3>
+      <ul class="src-list">
+        <li>K. von Frisch, Nobel Lecture, &ldquo;Decoding the language of the bee&rdquo; (12 December 1973); <em>Die T&auml;nze der Bienen</em> (1946).</li>
+        <li>D. R. Tarpy &amp; J. Keller, <em>The Honey Bee Dance Language</em>, NC State Extension AG-646 (rev. 2025) &mdash; transposition of sun angle to vertical.</li>
+        <li>M. Lindauer, <em>Communication among Social Bees</em> (1961) &mdash; time-compensated sun compass and dance drift.</li>
+        <li>R. Sch&uuml;rch et al., &ldquo;Dismantling Babel&rdquo;, <em>Animal Behaviour</em> 150:139&ndash;145 (2019); Frontiers review of waggle-dance dialects (2026).</li>
+      </ul>
+      <p class="small" style="margin-top:14px">Full citations and links are collected on the <a href="evidence.html" style="color:var(--blue);text-decoration:underline;text-underline-offset:3px">Evidence</a> page.</p>
+    </div>
+  </div>
+</section>
+
+<div class="pre-footer">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <span class="eyebrow">Next chapter</span>
+      <h2>How do we know it is not just smell?</h2>
+      <p>For thirty years after von Frisch, sceptics argued that followers only followed the odour of flowers. The experiments that answered them are some of the most ingenious in animal behaviour.</p>
+      <div class="cta-actions">
+        <a class="btn btn--on-dark" href="evidence.html"><span>Follow the evidence</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--ghost-dark" href="index.html#dance-floor"><span>Open the Dance Floor</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="index.html" aria-label="WAGGLE — home">
+          <span class="logo-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M7.8 17.2c1.9-2.3.2-3.7-1.7-4.8C4 11.1 3.4 8.6 4.7 6.3 6 4 8.7 3.1 10.9 4"/><path d="M16.2 17.2c-1.9-2.3-.2-3.7 1.7-4.8C20 11.1 20.6 8.6 19.3 6.3 18 4 15.3 3.1 13.1 4"/><circle cx="12" cy="5.2" r="1.7" fill="currentColor" stroke="none"/></svg></span>
+          <span class="logo-word">WAGGLE<span class="logo-dot">.</span></span>
+        </a>
+        <p>How a honeybee draws a map in the dark. A seven-page field guide with a working Dance Floor, a moving sun compass and the evidence behind both.</p>
+        <div class="footer-tags"><span>miro.com</span><span>Natural history</span><span>No trackers</span></div>
+      </div>
+      <div class="footer-col">
+        <h3>Field guide</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#dance-floor">The Dance Floor</a></li>
+          <li><a href="dance.html">The three dances</a></li>
+          <li><a href="compass.html">The moving compass</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>The evidence</h3>
+        <ul>
+          <li><a href="evidence.html">Timeline &amp; sources</a></li>
+          <li><a href="colony.html">The colony decides</a></li>
+          <li><a href="contact.html">Corrections</a></li>
+          <li><a href="../index.html">All txiaiw sites</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Elsewhere</h3>
+        <ul>
+          <li><a href="../portfolio/index.html">Portfolio</a></li>
+          <li><a href="../portfolio/websites.html">Website register</a></li>
+          <li><a href="../launcher.html">Multi-tab launcher</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20WAGGLE%2C%20your%20field%20guide%20to%20the%20honeybee%20waggle%20dance%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Message me on WhatsApp</span></a></li>
+          <li><a href="https://instagram.com/ngixiw" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg><span>Instagram · @ngixiw</span></a></li>
+          <li><a href="mailto:txiaiw@gmail.com"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg><span>txiaiw@gmail.com</span></a></li>
+          <li><a href="contact.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg><span>Send a written note</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 txiaiw. All rights reserved.</span>
+      <span>WAGGLE · Issue 13 · 29 December 2026 · Set in Noto Sans after Roobert PRO.</span>
+      <button class="legal-auto" type="button" data-theme-auto>Use system theme</button>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20WAGGLE%2C%20your%20field%20guide%20to%20the%20honeybee%20waggle%20dance%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

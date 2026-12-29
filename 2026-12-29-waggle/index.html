@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WAGGLE — How a honeybee draws a map in the dark.</title>
+<meta name="description" content="A field guide to the honeybee waggle dance: a Dance Floor lab that turns distance and bearing into a living figure-eight on the comb, the three dances, the moving sun compass, the evidence from robot bees to harmonic radar, and how a swarm decides.">
+<meta name="author" content="txiaiw">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WAGGLE">
+<meta property="og:title" content="WAGGLE — How a honeybee draws a map in the dark.">
+<meta property="og:description" content="A field guide to the honeybee waggle dance: a Dance Floor lab that turns distance and bearing into a living figure-eight on the comb, the three dances, the moving sun compass, the evidence from robot bees to harmonic radar, and how a swarm decides.">
+<meta property="og:url" content="https://txiaiw.studio/2026-12-29-waggle/">
+<meta property="og:image" content="https://txiaiw.studio/2026-12-29-waggle/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="WAGGLE — a whiteboard illustration of the honeybee waggle dance with pastel sticky notes">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WAGGLE — How a honeybee draws a map in the dark.">
+<meta name="twitter:description" content="A field guide to the honeybee waggle dance: a Dance Floor lab that turns distance and bearing into a living figure-eight on the comb, the three dances, the moving sun compass, the evidence from robot bees to harmonic radar, and how a swarm decides.">
+<meta name="twitter:image" content="https://txiaiw.studio/2026-12-29-waggle/assets/img/og.png">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+(function(){var r=document.documentElement;r.classList.add('js');var t=null;try{t=localStorage.getItem('waggle-theme')}catch(e){}if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}r.dataset.theme=t;if(t==='dark'){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#101012')}})();
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-index">
+<a class="skip" href="#main">Skip to content</a>
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="4.6"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.6 6 8.4 7 8.4-7"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.2A8.5 8.5 0 0 1 9.8 3.6 8.5 8.5 0 1 0 20.4 14.2Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.5 5 5L20 6.5"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5v5h5"/><path d="M4.6 10A8.2 8.2 0 1 1 5 15.6"/></g></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v15M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.8v14.4a.8.8 0 0 0 1.2.7l11.2-7.2a.8.8 0 0 0 0-1.4L8.2 4.1A.8.8 0 0 0 7 4.8Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6.4 4h3.8v16H6.4zM13.8 4h3.8v16h-3.8z"/></symbol>
+  </defs>
+</svg>
+<header class="site-header" id="top">
+  <div class="container header-in">
+    <a class="logo" href="index.html" aria-label="WAGGLE — home">
+      <span class="logo-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M7.8 17.2c1.9-2.3.2-3.7-1.7-4.8C4 11.1 3.4 8.6 4.7 6.3 6 4 8.7 3.1 10.9 4"/><path d="M16.2 17.2c-1.9-2.3-.2-3.7 1.7-4.8C20 11.1 20.6 8.6 19.3 6.3 18 4 15.3 3.1 13.1 4"/><circle cx="12" cy="5.2" r="1.7" fill="currentColor" stroke="none"/></svg></span>
+      <span class="logo-word">WAGGLE<span class="logo-dot">.</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-link" href="index.html" aria-current="page">Home</a>
+      <a class="nav-link" href="dance.html">The dance</a>
+      <a class="nav-link" href="compass.html">Compass</a>
+      <a class="nav-link" href="evidence.html">Evidence</a>
+      <a class="nav-link" href="colony.html">Colony</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <a class="btn btn--primary btn--sm header-wa" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20WAGGLE%2C%20your%20field%20guide%20to%20the%20honeybee%20waggle%20dance%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span class="wa-label">Message me on WhatsApp</span></a>
+      <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme"><svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg><svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuPanel" aria-label="Open menu"><span class="menu-bars" aria-hidden="true"><i></i><i></i></span><span class="menu-text">Menu</span></button>
+    </div>
+  </div>
+  <div class="menu-panel" id="menuPanel" hidden>
+    <nav aria-label="Mobile">
+        <a class="menu-link" href="index.html" aria-current="page"><span class="menu-num" aria-hidden="true">01</span><span><span class="menu-name">Home</span><span class="menu-note">The field guide at a glance</span></span></a>
+        <a class="menu-link" href="dance.html"><span class="menu-num" aria-hidden="true">02</span><span><span class="menu-name">The dance</span><span class="menu-note">Round, sickle and waggle</span></span></a>
+        <a class="menu-link" href="compass.html"><span class="menu-num" aria-hidden="true">03</span><span><span class="menu-name">Compass</span><span class="menu-note">Sun, gravity and the moving sky</span></span></a>
+        <a class="menu-link" href="evidence.html"><span class="menu-num" aria-hidden="true">04</span><span><span class="menu-name">Evidence</span><span class="menu-note">From von Frisch to harmonic radar</span></span></a>
+        <a class="menu-link" href="colony.html"><span class="menu-num" aria-hidden="true">05</span><span><span class="menu-name">Colony</span><span class="menu-note">How a swarm makes up its mind</span></span></a>
+        <a class="menu-link" href="contact.html"><span class="menu-num" aria-hidden="true">06</span><span><span class="menu-name">Contact</span><span class="menu-note">Send a note or a correction</span></span></a>
+    </nav>
+    <div class="menu-foot">
+      <a class="btn btn--primary btn--block" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20WAGGLE%2C%20your%20field%20guide%20to%20the%20honeybee%20waggle%20dance%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Message me on WhatsApp</span></a>
+      <a class="btn btn--outline btn--block" href="contact.html">Send a written note</a>
+      <a class="menu-meta" href="https://instagram.com/ngixiw" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg><span>@ngixiw on Instagram</span></a>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="promo">
+  <div class="container promo-in">
+    <span class="promo-dot" aria-hidden="true"></span>
+    <span>New field guide &middot; Issue 13 &middot; 29 Dec 2026</span>
+    <a class="promo-pill" href="#dance-floor">Open the Dance Floor</a>
+  </div>
+</div>
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="hero-bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div>
+  <div class="container hero-in">
+    <div class="hero-chips">
+      <span class="badge badge--yellow">Daily build &middot; 29 Dec 2026</span>
+      <span class="badge badge--neutral">miro.com</span>
+      <span class="badge badge--teal">Natural history / animal behaviour</span>
+    </div>
+    <h1 class="hero-title" id="heroTitle">A map, drawn in the dark<span class="tick" aria-hidden="true"></span></h1>
+    <p class="hero-sub">A forager honeybee cannot speak, write or see inside the hive. She comes home from a flower field and runs a <b>figure-eight on the comb</b> &mdash; and the colony finds the food. This is how the waggle dance works, and how we know.</p>
+    <div class="hero-actions">
+      <a class="btn btn--primary" href="#dance-floor"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-down"/></svg><span>Open the Dance Floor</span></a>
+      <a class="btn btn--outline" href="dance.html"><span>Start with the three dances</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <p class="hero-note"><span><i></i>Working canvas model</span><span><i></i>Seven pages</span><span><i></i>Sources on every claim</span></p>
+
+    <div class="board-wrap">
+      <div class="board" role="img" aria-label="A whiteboard titled The Dance Floor. On the left, a top-down map shows the hive, the sun above it and a feeder 650 metres away, 35 degrees to the right of the sun. In the centre, a figure-eight waggle dance is sketched on a vertical comb with a bee and three followers. Pastel sticky notes around it record the distance, the duration, the bearing, the waggle count, the followers and the sun's drift.">
+        <div class="board-bar">
+          <span class="board-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="board-name">Waggle &middot; field notes<em>The Dance Floor</em></span>
+          <span class="board-people" aria-hidden="true"><span class="avatar a1">T</span><span class="avatar a2">F</span><span class="avatar a3">+3</span></span>
+          <span class="board-share">Share</span>
+        </div>
+        <div class="board-stage">
+          <div class="board-tools" aria-hidden="true">
+            <span class="tool is-on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19l4-1 10-10-3-3L6 15l-1 4Z"/><path d="M14 6l3 3"/></svg></span>
+            <span class="tool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3 21 18H3L12 3Z"/></svg></span>
+            <span class="tool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="7"/></svg></span>
+            <span class="tool"><span>T</span></span>
+            <span class="tool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 7h14M5 12h14M5 17h9"/></svg></span>
+          </div>
+
+          <svg class="board-map" viewBox="0 0 300 290" aria-hidden="true">
+            <circle cx="150" cy="158" r="104" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="3 6"/>
+            <line x1="150" y1="158" x2="150" y2="58" stroke="var(--ink-4)" stroke-width="1.5" stroke-dasharray="4 5"/>
+            <g>
+              <circle cx="150" cy="38" r="14" fill="var(--yellow)" stroke="var(--ink)" stroke-width="1.8"/>
+              <g stroke="var(--ink)" stroke-width="1.7" stroke-linecap="round">
+                <path d="M150 16v-6M150 66v-6M128 38h-6M178 38h-6M134.5 22.5l-4.2-4.2M169.7 57.7l-4.2-4.2M165.5 22.5l4.2-4.2M130.3 57.7l4.2-4.2"/>
+              </g>
+            </g>
+            <text x="188" y="42" font-size="9.5" font-weight="600" letter-spacing=".08em" fill="var(--ink-3)">TOWARD SUN</text>
+            <path d="M150 108 A50 50 0 0 1 178.7 117" fill="none" stroke="var(--blue)" stroke-width="2.2" stroke-linecap="round"/>
+            <text x="164" y="97" font-size="13" font-weight="600" fill="var(--blue)">35&deg;</text>
+            <line x1="150" y1="158" x2="206" y2="238" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/>
+            <path d="M199 231l11 11-15-2" fill="none" stroke="var(--blue)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <g transform="translate(150 158)">
+              <path d="M0-21 18.2-10.5 18.2 10.5 0 21-18.2 10.5-18.2-10.5Z" fill="var(--yellow)" stroke="var(--ink)" stroke-width="2"/>
+              <path d="M0-10.5 9.1-5.2 9.1 5.2 0 10.5-9.1 5.2-9.1-5.2Z" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
+            </g>
+            <text x="150" y="198" text-anchor="middle" font-size="9.5" font-weight="600" letter-spacing=".08em" fill="var(--ink-3)">HIVE</text>
+            <circle cx="213" cy="250" r="10" fill="var(--card-coral)" stroke="var(--ink)" stroke-width="2"/>
+            <circle cx="213" cy="250" r="3.2" fill="var(--ink)"/>
+            <text x="230" y="246" font-size="9.5" font-weight="600" letter-spacing=".08em" fill="var(--ink-3)">FEEDER</text>
+            <text x="230" y="260" font-size="12" font-weight="600" fill="var(--ink)">650 m</text>
+          </svg>
+
+          <svg class="board-dance" viewBox="0 0 400 356" aria-hidden="true">
+            <defs>
+              <pattern id="hexp" width="26" height="45" patternUnits="userSpaceOnUse">
+                <path d="M13 0 26 7.5 26 22.5 13 30 0 22.5 0 7.5Z M0 30 13 37.5 13 52.5 0 60" fill="none" stroke="var(--line)" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect x="70" y="8" width="260" height="340" rx="26" fill="var(--surface)" stroke="var(--line-soft)" stroke-width="1.5"/>
+            <rect x="82" y="20" width="236" height="316" rx="18" fill="url(#hexp)" opacity=".5"/>
+            <line x1="200" y1="52" x2="200" y2="316" stroke="var(--line-strong)" stroke-width="1.6" stroke-dasharray="4 6"/>
+            <g>
+              <circle cx="200" cy="30" r="9" fill="var(--yellow)" stroke="var(--ink)" stroke-width="1.7"/>
+              <g stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round">
+                <path d="M200 15v-5M200 45v5M185 30h-5M215 30h5M189.5 19.5l-3.5-3.5M210.5 40.5l3.5 3.5M210.5 19.5l3.5-3.5M189.5 40.5l-3.5 3.5"/>
+              </g>
+            </g>
+            <text x="220" y="34" font-size="9.5" font-weight="600" letter-spacing=".07em" fill="var(--ink-3)">toward the sun</text>
+            <path d="M200 142 A46 46 0 0 1 226.4 150.3" fill="none" stroke="var(--blue)" stroke-width="2.4" stroke-linecap="round"/>
+            <text x="239" y="134" font-size="13" font-weight="600" fill="var(--blue)">35&deg;</text>
+            <g transform="rotate(35 200 188)">
+              <path d="M200 250 C 300 226 300 150 200 126" fill="none" stroke="var(--line-strong)" stroke-width="5" stroke-linecap="round"/>
+              <path d="M200 250 C 100 226 100 150 200 126" fill="none" stroke="var(--line-strong)" stroke-width="5" stroke-linecap="round"/>
+              <line x1="200" y1="250" x2="200" y2="126" stroke="var(--ink)" stroke-width="5.5" stroke-linecap="round"/>
+              <line x1="200" y1="250" x2="200" y2="174" stroke="var(--blue)" stroke-width="5.5" stroke-linecap="round"/>
+              <circle cx="200" cy="232" r="6.5" fill="var(--card-coral)" stroke="var(--ink)" stroke-width="1.5"/>
+              <circle cx="200" cy="215" r="6" fill="var(--card-coral)" stroke="var(--ink)" stroke-width="1.5"/>
+              <circle cx="200" cy="199" r="5.5" fill="var(--card-coral)" stroke="var(--ink)" stroke-width="1.5"/>
+              <g transform="translate(200 172)">
+                <ellipse cx="-7" cy="-12" rx="7" ry="4.5" fill="#ffffff" stroke="#1c1c1e" stroke-width="1.5" transform="rotate(-24 -7 -12)"/>
+                <ellipse cx="7" cy="-12" rx="7" ry="4.5" fill="#ffffff" stroke="#1c1c1e" stroke-width="1.5" transform="rotate(24 7 -12)"/>
+                <circle cx="0" cy="0" r="11" fill="#ffd02f" stroke="#1c1c1e" stroke-width="2.2"/>
+                <path d="M-5 0h10M-4 5h8" stroke="#1c1c1e" stroke-width="2.2" stroke-linecap="round"/>
+              </g>
+            </g>
+            <text x="86" y="334" font-size="9.5" font-weight="600" letter-spacing=".07em" fill="var(--ink-3)">COMB &middot; FIGURE-EIGHT</text>
+          </svg>
+
+          <div class="sticky n-yellow s1">650 m<small>distance to the feeder</small></div>
+          <div class="sticky n-teal s2">0.62 s<small>straight waggle run</small></div>
+          <div class="sticky n-coral s3">35&deg; right<small>of the sun, on the comb</small></div>
+          <div class="sticky n-rose s4">9.3 waggles<small>at 15 Hz</small></div>
+          <div class="sticky n-yellow s5">Sun moves 15&deg;/h<small>so she re-aims all day</small></div>
+
+          <span class="board-cursor c1" aria-hidden="true">txiaiw</span>
+          <span class="board-cursor c2" aria-hidden="true">Forager</span>
+        </div>
+        <div class="board-foot" aria-hidden="true">
+          <span class="board-tab is-on">The floor</span>
+          <span class="board-tab">Map</span>
+          <span class="board-tab">Followers</span>
+          <span class="board-zoom">100%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats-band" aria-label="Waggle dance at a glance">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat"><b class="tnum">15<small>Hz</small></b><span>The waggle phase &mdash; the rhythm of the dancer&rsquo;s abdomen along the straight run.</span></div>
+      <div class="stat"><b class="tnum long">250&ndash;300<small>Hz</small></b><span>The near-field wingbeat buzz followers detect with their antennae.</span></div>
+      <div class="stat"><b class="tnum">2.5<small>s &asymp; 2,625 m</small></b><span>A worked example from NC State Extension: the straight run scales with distance.</span></div>
+      <div class="stat"><b class="tnum">5&ndash;15</b><span>Followers crowding behind one dancer, each attending several runs in a row.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="chaptersTitle">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">The field guide</span>
+        <h2 class="h2" id="chaptersTitle">One dance, four questions.</h2>
+      </div>
+      <p class="aside">What does she say? How does a vertical comb hold a map? How do we know it is not just smell? And when does a dance become a colony&rsquo;s decision?</p>
+    </div>
+    <div class="feature-grid">
+      <a class="fcard fcard--wide fcard--teal reveal" href="dance.html">
+        <span class="fcard-kicker">01 &middot; The dances</span>
+        <h3>Three dances for three distances.</h3>
+        <p>Under 50 metres she circles. Between 50 and 150 the run bends into a sickle. Past 150 metres she draws the full figure-eight &mdash; and followers get a distance, a direction and a smell.</p>
+        <span class="fcard-link">Read the dance <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+        <span class="fcard-art" aria-hidden="true">
+          <svg width="220" height="150" viewBox="0 0 220 150" fill="none" stroke="var(--acc-teal)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="42" cy="74" r="22"/><path d="M42 52c10 0 14 10 12 22M42 96c-10 0-14-10-12-22" opacity=".45"/>
+            <path d="M108 96c-20-10-20-34 0-44 14-6 26 4 22 18-4 12-20 18-22 26-2 10 12 16 22 8" opacity=".75"/>
+            <path d="M172 112V38M172 112c30-10 30-34 0-44M172 112c-30-10-30-34 0-44"/>
+          </svg>
+        </span>
+      </a>
+      <a class="fcard fcard--rose reveal" href="compass.html">
+        <span class="fcard-kicker">02 &middot; The compass</span>
+        <h3>Straight up means the sun.</h3>
+        <p>On a dark vertical comb there is no horizon, so gravity becomes north. And because the sun moves about 15&deg; an hour, the same feeder has to be re-aimed all afternoon.</p>
+        <span class="fcard-link">Open the compass <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+        <span class="fcard-art" aria-hidden="true">
+          <svg width="170" height="140" viewBox="0 0 170 140" fill="none" stroke="var(--acc-rose)" stroke-width="4" stroke-linecap="round">
+            <circle cx="100" cy="40" r="13"/><path d="M100 14v6M100 60v6M74 40h6M120 40h6M82 22l4 4M114 54l4 4M118 22l-4 4M86 54l-4 4"/>
+            <path d="M50 118 98 72" stroke-dasharray="2 9"/><path d="M50 118c16-22 34-30 52-34" opacity=".55"/>
+            <path d="M50 118V64" stroke-dasharray="2 9" opacity=".55"/>
+          </svg>
+        </span>
+      </a>
+      <a class="fcard fcard--coral reveal" href="evidence.html">
+        <span class="fcard-kicker">03 &middot; The evidence</span>
+        <h3>A robot bee, then radar.</h3>
+        <p>For decades sceptics said followers were only smelling flowers. A waggling brass bee, harmonic-radar flight paths and a 2023 experiment on where recruits aim settled the argument.</p>
+        <span class="fcard-link">Follow the evidence <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+        <span class="fcard-art" aria-hidden="true">
+          <svg width="172" height="140" viewBox="0 0 172 140" fill="none" stroke="var(--acc-coral)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="86" cy="58" r="19"/><path d="M86 39V24M67 68 52 82M105 68l15 14M70 46 56 36M102 46l14-10"/>
+            <circle cx="86" cy="58" r="4" fill="var(--acc-coral)" stroke="none"/>
+            <path d="M34 110c20-18 34 12 54-2s34 8 50-6" stroke-dasharray="2 10"/>
+          </svg>
+        </span>
+      </a>
+      <a class="fcard fcard--wide fcard--orange reveal" href="colony.html">
+        <span class="fcard-kicker">04 &middot; The colony</span>
+        <h3>A debate, not a broadcast.</h3>
+        <p>Dances are interrupted. Stop signals head-butt rival recruiters, piping warms scouts for flight, and a swarm lifts off only after a quorum agrees on one new home.</p>
+        <span class="fcard-link">Watch the colony decide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+        <span class="fcard-art" aria-hidden="true">
+          <svg width="230" height="150" viewBox="0 0 230 150" fill="none" stroke="var(--acc-orange)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M58 78V22M58 78c26-8 26-30 0-38M58 78c-26-8-26-30 0-38"/>
+            <circle cx="150" cy="42" r="11"/><path d="M136 34 126 26M164 34l10-8M150 53v14"/>
+            <path d="M118 104c16-12 44-12 62 0M180 104l-10-5M180 104l-9 6" />
+            <circle cx="70" cy="116" r="9"/><path d="M56 116h-12M84 116h12"/>
+          </svg>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft" id="dance-floor" aria-labelledby="floorTitle">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">The Dance Floor &middot; interactive</span>
+        <h2 class="h2" id="floorTitle">Turn metres and a bearing into a dance.</h2>
+      </div>
+      <p class="aside">Set a food source and the comb draws the dance. Switch to Decode and scrub a straight run back into metres. It is a teaching model, not a universal calibration &mdash; real bees vary, and the sources disagree on the exact slope.</p>
+    </div>
+
+    <div class="lab-shell reveal">
+      <div class="lab-top">
+        <div class="mode-tabs" role="group" aria-label="Dance Floor mode">
+          <button class="mode-tab" id="modeEncode" type="button" aria-pressed="true">Encode <small>food &rarr; dance</small></button>
+          <button class="mode-tab" id="modeDecode" type="button" aria-pressed="false">Decode <small>run &rarr; metres</small></button>
+        </div>
+        <div class="lab-top-tools">
+          <button class="btn btn--outline btn--sm" id="labPlay" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg><span>Play</span></button>
+          <button class="btn btn--outline btn--sm" id="labReset" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-reset"/></svg><span>Reset</span></button>
+        </div>
+      </div>
+
+      <div class="lab-grid">
+        <div class="lab-stage">
+          <div class="canvas-wrap">
+            <canvas id="labCanvas" width="900" height="520" role="img" aria-label="The Dance Floor canvas: a vertical comb with a figure-eight waggle dance, rotated to the chosen angle from vertical, with a bee, three followers and the sun at the top of the axis."></canvas>
+          </div>
+          <div class="lab-legend" aria-hidden="true">
+            <span><i class="lg-sun"></i>Sun &amp; up</span>
+            <span><i class="lg-arc"></i>Comb angle</span>
+            <span><i class="lg-bee"></i>Dancer</span>
+            <span><i class="lg-follow"></i>Followers</span>
+            <span>Blue trail: path walked</span>
+          </div>
+        </div>
+
+        <div class="lab-panel">
+          <div class="lab-presets" id="labPresets" aria-label="Example food sources">
+            <button class="chip-btn preset-btn" type="button" data-dist="45" data-bear="0" aria-pressed="false">Clover &middot; 45 m</button>
+            <button class="chip-btn preset-btn" type="button" data-dist="300" data-bear="40" aria-pressed="false">Lavender &middot; 300 m &middot; 40&deg; right</button>
+            <button class="chip-btn preset-btn" type="button" data-dist="1200" data-bear="0" aria-pressed="false">Lime tree &middot; 1.2 km &middot; at the sun</button>
+            <button class="chip-btn preset-btn" type="button" data-dist="2400" data-bear="-85" aria-pressed="false">Heather &middot; 2.4 km &middot; 85&deg; left</button>
+          </div>
+
+          <div class="lab-control" id="ctrlDist">
+            <label for="distRange"><span>Distance to the food</span><output id="distOut" for="distRange">650 m</output></label>
+            <input type="range" id="distRange" min="25" max="3000" step="5" value="650">
+            <small>Under 50 m: round dance &middot; 50&ndash;150 m: sickle &middot; over 150 m: waggle.</small>
+          </div>
+
+          <div class="lab-control" id="ctrlDur" hidden>
+            <label for="durRange"><span>Length of the straight waggle run</span><output id="durOut" for="durRange">0.62 s</output></label>
+            <input type="range" id="durRange" min="0.17" max="3" step="0.01" value="0.62">
+            <small>Only full waggle dances are decoded here: 0.17 s of run already implies about 180 m.</small>
+          </div>
+
+          <div class="lab-control" id="ctrlBear">
+            <label for="bearRange"><span id="bearLabel">Food direction relative to the sun</span><output id="bearOut" for="bearRange">35&deg; right of the sun</output></label>
+            <input type="range" id="bearRange" min="-180" max="180" step="1" value="35">
+            <small>On the vertical comb the straight run repeats the same angle to the right or left of straight up.</small>
+          </div>
+
+          <div class="lab-stats">
+            <div class="lab-stat"><span class="lab-stat-label" id="s1Label">Band</span><strong id="s1Value">Waggle dance</strong><span id="s1Sub">over 150 m &mdash; full figure-8</span></div>
+            <div class="lab-stat"><span class="lab-stat-label" id="s2Label">Waggle run</span><strong id="s2Value">0.62 s</strong><span id="s2Sub">9.3 waggles at 15 Hz</span></div>
+            <div class="lab-stat"><span class="lab-stat-label" id="s3Label">Comb angle</span><strong id="s3Value">35&deg; right</strong><span id="s3Sub">from vertical; up = toward the sun</span></div>
+            <div class="lab-stat"><span class="lab-stat-label" id="s4Label">Distance</span><strong id="s4Value">650 m</strong><span id="s4Sub">food source from the hive</span></div>
+          </div>
+
+          <p class="lab-verdict" id="labVerdict"><b>Waggle dance.</b> A straight run of 0.62 s &mdash; about 9.3 waggles at 15 Hz &mdash; pointing 35&deg; right of vertical, then a semicircle back. Followers read the angle against gravity, where straight up means toward the sun.</p>
+
+          <p class="lab-source">Teaching model: run duration = 0.000952 s per metre, chosen to reproduce the NC State Extension worked example (2.5 s &asymp; 2,625 m) and close to published calibrations (Sch&uuml;rch et al. 2019; 1.38&ndash;1.88 s/km across studies, with intercepts near 0.1&ndash;0.17 s). Waggle count = duration &times; 15 Hz. Bands follow NC State Extension AG-646; real subspecies switch at different distances. Not a claim of one universal equation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="indexTitle">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Read the guide</span>
+        <h2 class="h2" id="indexTitle">Five chapters, one figure-eight.</h2>
+      </div>
+      <p class="aside">Every claim links back to the primary papers, reviews and extension guides in the source list on the Evidence page.</p>
+    </div>
+    <div class="index-list reveal">
+      <a class="index-row" href="dance.html">
+        <span class="index-num">01</span>
+        <span class="index-body"><h3>Three dances, one grammar</h3><p>Round under 50 metres, sickle from 50 to 150, waggle beyond: what changes, what stays the same and what the followers actually sense.</p></span>
+        <span class="index-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </a>
+      <a class="index-row" href="compass.html">
+        <span class="index-num">02</span>
+        <span class="index-body"><h3>The comb as a live map</h3><p>How a bee turns the angle between food and sun into an angle from vertical &mdash; and why a sun-clock keeps that map honest.</p></span>
+        <span class="index-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </a>
+      <a class="index-row" href="evidence.html">
+        <span class="index-num">03</span>
+        <span class="index-body"><h3>How the argument was settled</h3><p>Von Frisch&rsquo;s 1946 monograph, the flower-smell sceptics, a brass robot bee, harmonic radar and the 2023 experiment that showed recruits aim for a place.</p></span>
+        <span class="index-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </a>
+      <a class="index-row" href="colony.html">
+        <span class="index-num">04</span>
+        <span class="index-body"><h3>When a dance becomes a decision</h3><p>Scout dances are not speeches. Rival recruiters send stop signals, piping warms would-be liftoff, and a swarm waits for a quorum of ten to fifteen.</p></span>
+        <span class="index-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </a>
+      <a class="index-row" href="contact.html">
+        <span class="index-num">05</span>
+        <span class="index-body"><h3>Corrections, projects and hellos</h3><p>Found a bee that disagrees, a paper I missed or a bug in the Dance Floor? Send a note that opens ready in WhatsApp.</p></span>
+        <span class="index-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="pre-footer">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <span class="eyebrow">From the studio &middot; txiaiw.studio</span>
+      <h2>Have a project, or a correction?</h2>
+      <p>I design and build small, careful things for the web &mdash; field guides, working models and sites that explain themselves. If you have spotted a bee behaving differently, tell me that too.</p>
+      <div class="cta-actions">
+        <a class="btn btn--on-dark" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20WAGGLE%2C%20your%20field%20guide%20to%20the%20honeybee%20waggle%20dance%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Message me on WhatsApp</span></a>
+        <a class="btn btn--ghost-dark" href="contact.html"><span>Send a written note</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="index.html" aria-label="WAGGLE — home">
+          <span class="logo-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M7.8 17.2c1.9-2.3.2-3.7-1.7-4.8C4 11.1 3.4 8.6 4.7 6.3 6 4 8.7 3.1 10.9 4"/><path d="M16.2 17.2c-1.9-2.3-.2-3.7 1.7-4.8C20 11.1 20.6 8.6 19.3 6.3 18 4 15.3 3.1 13.1 4"/><circle cx="12" cy="5.2" r="1.7" fill="currentColor" stroke="none"/></svg></span>
+          <span class="logo-word">WAGGLE<span class="logo-dot">.</span></span>
+        </a>
+        <p>How a honeybee draws a map in the dark. A seven-page field guide with a working Dance Floor, a moving sun compass and the evidence behind both.</p>
+        <div class="footer-tags"><span>miro.com</span><span>Natural history</span><span>No trackers</span></div>
+      </div>
+      <div class="footer-col">
+        <h3>Field guide</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#dance-floor">The Dance Floor</a></li>
+          <li><a href="dance.html">The three dances</a></li>
+          <li><a href="compass.html">The moving compass</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>The evidence</h3>
+        <ul>
+          <li><a href="evidence.html">Timeline &amp; sources</a></li>
+          <li><a href="colony.html">The colony decides</a></li>
+          <li><a href="contact.html">Corrections</a></li>
+          <li><a href="../index.html">All txiaiw sites</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Elsewhere</h3>
+        <ul>
+          <li><a href="../portfolio/index.html">Portfolio</a></li>
+          <li><a href="../portfolio/websites.html">Website register</a></li>
+          <li><a href="../launcher.html">Multi-tab launcher</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20WAGGLE%2C%20your%20field%20guide%20to%20the%20honeybee%20waggle%20dance%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Message me on WhatsApp</span></a></li>
+          <li><a href="https://instagram.com/ngixiw" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg><span>Instagram · @ngixiw</span></a></li>
+          <li><a href="mailto:txiaiw@gmail.com"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg><span>txiaiw@gmail.com</span></a></li>
+          <li><a href="contact.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg><span>Send a written note</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 txiaiw. All rights reserved.</span>
+      <span>WAGGLE · Issue 13 · 29 December 2026 · Set in Noto Sans after Roobert PRO.</span>
+      <button class="legal-auto" type="button" data-theme-auto>Use system theme</button>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20WAGGLE%2C%20your%20field%20guide%20to%20the%20honeybee%20waggle%20dance%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

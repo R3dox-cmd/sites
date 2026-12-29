@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The colony decides — WAGGLE</title>
+<meta name="description" content="How a honeybee swarm chooses a new home: scout dances, stop signals, piping, a quorum of ten to fifteen scouts, and why the waggle dance is a conversation rather than a broadcast.">
+<meta name="author" content="txiaiw">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WAGGLE">
+<meta property="og:title" content="The colony decides — WAGGLE">
+<meta property="og:description" content="How a honeybee swarm chooses a new home: scout dances, stop signals, piping, a quorum of ten to fifteen scouts, and why the waggle dance is a conversation rather than a broadcast.">
+<meta property="og:url" content="https://txiaiw.studio/2026-12-29-waggle/colony.html">
+<meta property="og:image" content="https://txiaiw.studio/2026-12-29-waggle/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="WAGGLE — how a honeybee colony decides">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The colony decides — WAGGLE">
+<meta name="twitter:description" content="How a honeybee swarm chooses a new home: scout dances, stop signals, piping, a quorum of ten to fifteen scouts, and why the waggle dance is a conversation rather than a broadcast.">
+<meta name="twitter:image" content="https://txiaiw.studio/2026-12-29-waggle/assets/img/og.png">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+(function(){var r=document.documentElement;r.classList.add('js');var t=null;try{t=localStorage.getItem('waggle-theme')}catch(e){}if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}r.dataset.theme=t;if(t==='dark'){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#101012')}})();
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-colony">
+<a class="skip" href="#main">Skip to content</a>
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="4.6"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.6 6 8.4 7 8.4-7"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.2A8.5 8.5 0 0 1 9.8 3.6 8.5 8.5 0 1 0 20.4 14.2Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.5 5 5L20 6.5"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5v5h5"/><path d="M4.6 10A8.2 8.2 0 1 1 5 15.6"/></g></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v15M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.8v14.4a.8.8 0 0 0 1.2.7l11.2-7.2a.8.8 0 0 0 0-1.4L8.2 4.1A.8.8 0 0 0 7 4.8Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6.4 4h3.8v16H6.4zM13.8 4h3.8v16h-3.8z"/></symbol>
+  </defs>
+</svg>
+<header class="site-header" id="top">
+  <div class="container header-in">
+    <a class="logo" href="index.html" aria-label="WAGGLE — home">
+      <span class="logo-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M7.8 17.2c1.9-2.3.2-3.7-1.7-4.8C4 11.1 3.4 8.6 4.7 6.3 6 4 8.7 3.1 10.9 4"/><path d="M16.2 17.2c-1.9-2.3-.2-3.7 1.7-4.8C20 11.1 20.6 8.6 19.3 6.3 18 4 15.3 3.1 13.1 4"/><circle cx="12" cy="5.2" r="1.7" fill="currentColor" stroke="none"/></svg></span>
+      <span class="logo-word">WAGGLE<span class="logo-dot">.</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="dance.html">The dance</a>
+      <a class="nav-link" href="compass.html">Compass</a>
+      <a class="nav-link" href="evidence.html">Evidence</a>
+      <a class="nav-link" href="colony.html" aria-current="page">Colony</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <a class="btn btn--primary btn--sm header-wa" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20WAGGLE%2C%20your%20field%20guide%20to%20the%20honeybee%20waggle%20dance%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span class="wa-label">Message me on WhatsApp</span></a>
+      <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme"><svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg><svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuPanel" aria-label="Open menu"><span class="menu-bars" aria-hidden="true"><i></i><i></i></span><span class="menu-text">Menu</span></button>
+    </div>
+  </div>
+  <div class="menu-panel" id="menuPanel" hidden>
+    <nav aria-label="Mobile">
+        <a class="menu-link" href="index.html"><span class="menu-num" aria-hidden="true">01</span><span><span class="menu-name">Home</span><span class="menu-note">The field guide at a glance</span></span></a>
+        <a class="menu-link" href="dance.html"><span class="menu-num" aria-hidden="true">02</span><span><span class="menu-name">The dance</span><span class="menu-note">Round, sickle and waggle</span></span></a>
+        <a class="menu-link" href="compass.html"><span class="menu-num" aria-hidden="true">03</span><span><span class="menu-name">Compass</span><span class="menu-note">Sun, gravity and the moving sky</span></span></a>
+        <a class="menu-link" href="evidence.html"><span class="menu-num" aria-hidden="true">04</span><span><span class="menu-name">Evidence</span><span class="menu-note">From von Frisch to harmonic radar</span></span></a>
+        <a class="menu-link" href="colony.html" aria-current="page"><span class="menu-num" aria-hidden="true">05</span><span><span class="menu-name">Colony</span><span class="menu-note">How a swarm makes up its mind</span></span></a>
+        <a class="menu-link" href="contact.html"><span class="menu-num" aria-hidden="true">06</span><span><span class="menu-name">Contact</span><span class="menu-note">Send a note or a correction</span></span></a>
+    </nav>
+    <div class="menu-foot">
+      <a class="btn btn--primary btn--block" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20WAGGLE%2C%20your%20field%20guide%20to%20the%20honeybee%20waggle%20dance%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Message me on WhatsApp</span></a>
+      <a class="btn btn--outline btn--block" href="contact.html">Send a written note</a>
+      <a class="menu-meta" href="https://instagram.com/ngixiw" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg><span>@ngixiw on Instagram</span></a>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-grid">
+      <div>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Colony</span></nav>
+        <div class="page-chips"><span class="badge badge--coral">Chapter 04</span><span class="badge badge--neutral">Collective behaviour</span></div>
+        <h1 class="page-title">A debate,<br>not a broadcast<span class="tick" aria-hidden="true"></span></h1>
+        <p class="page-lead">A honeybee swarm hanging from a branch has to choose a new home. There is no queen giving orders. Instead, scouts advertise cavities with their feet, interrupt each other with <b>head-butts and buzzing</b>, and lift off when a quorum agrees.</p>
+      </div>
+      <div class="page-card page-card--orange">
+        <span class="pc-art" aria-hidden="true">
+          <svg width="100" height="100" viewBox="0 0 100 100" fill="none" stroke="var(--acc-orange)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18h72"/><path d="M30 18c-8 20-2 48 20 62 22-14 28-42 20-62"/><circle cx="50" cy="46" r="7"/><path d="M36 66c8 6 20 6 28 0" stroke-dasharray="2 6"/></svg>
+        </span>
+        <span class="pc-label">The house-hunt in numbers</span>
+        <div class="pc-big">10&ndash;15+<small>scouts at one site is roughly the quorum</small></div>
+        <ul>
+          <li><span>Stop signal</span><b>~150 ms &middot; ~350 Hz</b></li>
+          <li><span>Scout thorax before lift-off</span><b>about 35&deg;C</b></li>
+          <li><span>Votes counted</span><b>Beetle-like, by feet</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="juryTitle">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">The swarm as a jury</span>
+        <h2 class="h2" id="juryTitle">How a few hundred bees pick one front door.</h2>
+      </div>
+      <p class="aside">Thomas Seeley&rsquo;s decades of swarm experiments turned a metaphor into a mechanism: the colony compares options through parallel recruiting, cross-inhibition and a threshold for action.</p>
+    </div>
+    <div class="split split--wide-left">
+      <div class="figure-card figure-card--white reveal">
+        <svg viewBox="0 0 520 396" role="img" aria-label="A swarm of honeybees hanging from a branch. A scout on the surface dances in a figure-eight to advertise one cavity; a second scout pushes a rival dancer to deliver a stop signal; incoming scouts arrive from the left.">
+          <rect x="8" y="8" width="504" height="380" rx="26" fill="var(--surface)" stroke="var(--line-soft)"/>
+          <text x="36" y="28" font-size="10" font-weight="600" letter-spacing=".07em" fill="var(--ink-3)">QUORUM &rarr; PIPING &rarr; LIFT-OFF</text>
+          <path d="M40 58C150 44 350 72 486 50" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/>
+          <path d="M40 58c-8-14-28-18-40-10M486 50c12-12 24-14 34-6" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+          <path d="M196 62C142 78 130 160 152 232c20 66 56 112 102 118 46-6 82-52 102-118 22-72 10-154-44-170-36-12-80-12-116 0Z" fill="var(--card-orange)" stroke="var(--ink)" stroke-width="2.4"/>
+          <g fill="none" stroke="var(--ink)" stroke-width="1.1" opacity=".25">
+            <path d="M180 124c26-14 58-14 84 0s58 14 84 0M168 172c30-16 68-16 98 0s68 16 98 0M168 222c30-16 68-16 98 0s68 16 98 0M180 270c26-14 58-14 84 0s58 14 84 0M204 312c22-10 46-10 68 0s46 10 68 0"/>
+            <circle cx="222" cy="148" r="14"/><circle cx="256" cy="148" r="14"/><circle cx="290" cy="148" r="14"/><circle cx="324" cy="148" r="14"/>
+            <circle cx="205" cy="194" r="14"/><circle cx="239" cy="194" r="14"/><circle cx="273" cy="194" r="14"/><circle cx="307" cy="194" r="14"/><circle cx="341" cy="194" r="14"/>
+            <circle cx="222" cy="240" r="14"/><circle cx="256" cy="240" r="14"/><circle cx="290" cy="240" r="14"/><circle cx="324" cy="240" r="14"/>
+          </g>
+          <!-- dancing scout on the surface -->
+          <g>
+            <path d="M396 152c38-26 80-2 60 34-18 30-62 24-58-8 4-28 46-34 66-4" fill="none" stroke="var(--blue)" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="2 8"/>
+            <g transform="translate(428 176) rotate(24)">
+              <ellipse cx="-8" cy="-12" rx="8" ry="5" fill="#ffffff" stroke="#1c1c1e" stroke-width="1.6" transform="rotate(-24 -8 -12)"/>
+              <ellipse cx="8" cy="-12" rx="8" ry="5" fill="#ffffff" stroke="#1c1c1e" stroke-width="1.6" transform="rotate(24 8 -12)"/>
+              <circle r="12" fill="#ffd02f" stroke="#1c1c1e" stroke-width="2.2"/>
+              <path d="M-5 0h10M-4 5h8" stroke="#1c1c1e" stroke-width="2.4" stroke-linecap="round"/>
+            </g>
+            <text x="380" y="116" font-size="10.5" font-weight="600" letter-spacing=".07em" fill="var(--ink-3)">SCOUT DANCE</text>
+          </g>
+          <!-- incoming scouts -->
+          <g fill="var(--card-rose)" stroke="var(--ink)" stroke-width="1.8">
+            <circle cx="96" cy="152" r="10"/><circle cx="72" cy="206" r="8"/><circle cx="116" cy="238" r="7"/>
+          </g>
+          <g fill="none" stroke="var(--ink-3)" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2 7">
+            <path d="M100 142c22-20 44-14 56 2"/><path d="M78 200c18-4 34 2 46 14"/><path d="M122 232c16-4 26-2 34 6"/>
+          </g>
+          <!-- stop signal: a scout from another site pushes the dancer -->
+          <g>
+            <g transform="translate(74 292)">
+              <ellipse cx="-6" cy="-10" rx="6" ry="4" fill="#ffffff" stroke="#1c1c1e" stroke-width="1.4"/>
+              <ellipse cx="6" cy="-10" rx="6" ry="4" fill="#ffffff" stroke="#1c1c1e" stroke-width="1.4"/>
+              <circle r="10" fill="#ffd02f" stroke="#1c1c1e" stroke-width="2"/>
+              <path d="M-4 0h8M-3 4h6" stroke="#1c1c1e" stroke-width="2" stroke-linecap="round"/>
+            </g>
+            <g transform="translate(124 276)">
+              <circle r="8.5" fill="var(--card-coral)" stroke="#1c1c1e" stroke-width="1.8"/>
+              <path d="M-3 0h6M-2 3h4" stroke="#1c1c1e" stroke-width="1.8" stroke-linecap="round"/>
+            </g>
+            <path d="M114 279l-9 1M115 284l-11 3M112 274l-6-2" stroke="#9c2b2b" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M52 304c8 5 18 6 26 2M46 290c-5-5-5-12 0-17" fill="none" stroke="var(--ink-3)" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2 5"/>
+          </g>
+          <text x="36" y="330" font-size="10.5" font-weight="600" letter-spacing=".07em" fill="var(--ink-3)">STOP SIGNAL</text>
+          <text x="36" y="344" font-size="11" fill="var(--ink-3)">~150 ms buzz + push</text>
+          <text x="36" y="380" font-size="11" font-weight="600" fill="var(--ink-2)">Cavity A &middot; scout dance</text>
+          <text x="270" y="380" font-size="11" font-weight="600" fill="var(--ink-2)">Cavity B &middot; counter-dance</text>
+        </svg>
+        <p class="figcap">Dancers advertise competing cavities on the surface of the swarm. A scout backing a rival site does not argue with words: she delivers a stop signal, pushing the dancer and buzzing for about 150 ms.</p>
+      </div>
+      <div class="prose reveal">
+        <h2 style="margin-top:0">The house-hunt, step by step.</h2>
+        <ol class="steps">
+          <li><b>Scouts fan out.</b> A few hundred of the swarm&rsquo;s workers leave the cluster to inspect cavities &mdash; hollow trees, wall voids, nest boxes &mdash; often several kilometres away. They judge volume, entrance, height and shelter.</li>
+          <li><b>They dance on the swarm.</b> A scout back from a promising cavity walks across the surface of the cluster and dances. On the horizontal top of the swarm she can point almost directly toward the site; the vigour and persistence of her dance advertise how good she judges it to be.</li>
+          <li><b>Recruits go and check.</b> Bees who follow the dance fly out to see the cavity for themselves. Only if they are impressed do they return and dance too. No scout can conscript another.</li>
+          <li><b>Rivals are interrupted.</b> Scouts backing one site deliver stop signals to dancers advertising another. The signal is brief, around 150 ms at roughly 350 Hz, and it temporarily suppresses the rival&rsquo;s recruiting: cross-inhibition that helps the swarm converge on a single option.</li>
+          <li><b>Quorum, then piping.</b> When roughly 10&ndash;15 or more scouts are committed to one site, the swarm reaches a quorum. Scouts begin piping and warm their flight muscles to about 35&deg;C; within minutes the whole cluster is ready, and the swarm lifts off toward the chosen cavity.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft" aria-labelledby="signalsTitle">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">The signals</span>
+        <h2 class="h2" id="signalsTitle">How a swarm argues without a voice.</h2>
+      </div>
+      <p class="aside">A swarm is a leaderless committee with a strict time limit. Its rules &mdash; parallel advocacy, cross-inhibition, a quorum and a warming phase &mdash; are studied by economists and computer scientists as much as by biologists.</p>
+    </div>
+    <div class="card-grid">
+      <div class="info-card info-card--orange reveal">
+        <span class="ic-label">01 &middot; Advocacy</span>
+        <h3>The scout&rsquo;s dance</h3>
+        <p>On the surface of the swarm, a returning scout dances to say &ldquo;that way, and it is worth a look&rdquo;. Better cavities tend to produce longer, livelier dances and more repeat visits. Recruits must inspect the site before they can dance for it themselves.</p>
+      </div>
+      <div class="info-card info-card--coral reveal">
+        <span class="ic-label">02 &middot; Cross-inhibition</span>
+        <h3>The stop signal</h3>
+        <p>A scout delivers a stop signal by pushing her head into a dancing rival while vibrating her body briefly &mdash; about 150 ms at around 350 Hz. It is not a veto. It temporarily lowers the rival&rsquo;s recruitment, letting support for the better site pull ahead.</p>
+      </div>
+      <div class="info-card info-card--teal reveal">
+        <span class="ic-label">03 &middot; Threshold</span>
+        <h3>The quorum</h3>
+        <p>The swarm does not wait for unanimity. Once roughly 10&ndash;15 or more scouts have committed to the same cavity, a threshold is crossed. The quorum converts many small, independent inspections into one group decision &mdash; fast, but with enough commitment to be reliable.</p>
+      </div>
+      <div class="info-card info-card--rose reveal">
+        <span class="ic-label">04 &middot; Preparation</span>
+        <h3>Piping and 35&deg;C</h3>
+        <p>After quorum, scouts produce piping signals and their thorax temperatures rise toward the 35&deg;C needed for flight. The timing of lift-off tracks how quickly enough scouts reach that temperature: the decision has been made, and the swarm is physically getting ready to go.</p>
+      </div>
+      <div class="info-card info-card--lav reveal">
+        <span class="ic-label">05 &middot; Outcome</span>
+        <h3>Lift-off</h3>
+        <p>Within roughly a minute or two of the last scouts reaching flight temperature, the swarm takes off and travels toward the chosen site. Guides fly through the cluster, and the whole cloud moves to the new home.</p>
+      </div>
+      <div class="info-card info-card--tint reveal">
+        <span class="ic-label">06 &middot; Limits</span>
+        <h3>What the dance cannot say</h3>
+        <p>It carries a net vector and destination, not a turn-by-turn route or a name for a flower. It cannot describe landmarks on the way, and its accuracy depends on the dancer&rsquo;s experience, the subspecies and the attention of her audience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="limitsTitle">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Reading the dance fairly</span>
+        <h2 class="h2" id="limitsTitle">What the waggle dance is &mdash; and is not.</h2>
+      </div>
+      <p class="aside">The temptation is to over-claim: to call the dance a language like English, or to dismiss it as a reflex. The evidence supports neither extreme.</p>
+    </div>
+    <div class="split">
+      <div class="callout callout--teal reveal">
+        <h3>What it does carry</h3>
+        <p><b>A direction relative to the sun</b>, transposed onto gravity on the vertical comb.</p>
+        <p><b>A distance</b>, encoded mainly in how long the straight run lasts and how many waggle cycles it contains.</p>
+        <p><b>A scent and a taste</b>, linking the vector to the particular flowers the dancer visited.</p>
+        <p><b>A quality signal</b>, on the swarm: livelier dancing advertises a better cavity.</p>
+      </div>
+      <div class="callout callout--rose reveal">
+        <h3>What it does not carry</h3>
+        <p><b>A route.</b> Recruits do not receive step-by-step directions; a 2023 experiment suggests they set a course toward the food location as a place on a map.</p>
+        <p><b>A name.</b> There is no evidence for arbitrary symbols for &ldquo;lavender&rdquo; or &ldquo;clover&rdquo;; flower identity travels by scent and taste.</p>
+        <p><b>A fixed code.</b> Duration calibration varies with colony and study, and the 2026 audience study shows the message degrades without attentive followers.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:36px" class="reveal">
+      <h3 class="h4" style="margin-bottom:10px">Sources for this page</h3>
+      <ul class="src-list">
+        <li>Seeley, T. D., Visscher, P. K., Schlegel, T., Hogan, P. M., Franks, N. R. &amp; Marshall, J. A. R. &ldquo;Stop signals provide cross inhibition in collective decision-making by honeybee swarms&rdquo;. <em>Science</em> 335(6064):108&ndash;111 (2012). <a href="https://doi.org/10.1126/science.1210361" target="_blank" rel="noopener">doi:10.1126/science.1210361</a></li>
+        <li>Seeley, T. D. <em>Honeybee Democracy</em>. Princeton University Press (2010) &mdash; the swarm house-hunt, quorum and stop signals.</li>
+        <li>Seeley, T. D. et al. (2003) and Visscher, P. K. &amp; Seeley, T. D. (2007) &mdash; piping, thorax temperature and the timing of swarm lift-off.</li>
+        <li>Wang, Z. et al. (2023), <em>PNAS</em> 120 &mdash; map-based destination inference by recruits. <a href="https://doi.org/10.1073/pnas.2213068120" target="_blank" rel="noopener">doi:10.1073/pnas.2213068120</a></li>
+        <li>Nieh, J. C., Chittka, L., Tan, K. et al. (2026), <em>PNAS</em> &mdash; the audience shapes the information content of the dance. <a href="https://doi.org/10.1073/pnas.2518687123" target="_blank" rel="noopener">doi:10.1073/pnas.2518687123</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="pre-footer">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <span class="eyebrow">End of the guide</span>
+      <h2>Found a bee that disagrees?</h2>
+      <p>Corrections, extra papers, projects or a plain hello are all welcome. The form opens WhatsApp with your note already written.</p>
+      <div class="cta-actions">
+        <a class="btn btn--on-dark" href="contact.html"><span>Send a note</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--ghost-dark" href="index.html#dance-floor"><span>Back to the Dance Floor</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="index.html" aria-label="WAGGLE — home">
+          <span class="logo-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M7.8 17.2c1.9-2.3.2-3.7-1.7-4.8C4 11.1 3.4 8.6 4.7 6.3 6 4 8.7 3.1 10.9 4"/><path d="M16.2 17.2c-1.9-2.3-.2-3.7 1.7-4.8C20 11.1 20.6 8.6 19.3 6.3 18 4 15.3 3.1 13.1 4"/><circle cx="12" cy="5.2" r="1.7" fill="currentColor" stroke="none"/></svg></span>
+          <span class="logo-word">WAGGLE<span class="logo-dot">.</span></span>
+        </a>
+        <p>How a honeybee draws a map in the dark. A seven-page field guide with a working Dance Floor, a moving sun compass and the evidence behind both.</p>
+        <div class="footer-tags"><span>miro.com</span><span>Natural history</span><span>No trackers</span></div>
+      </div>
+      <div class="footer-col">
+        <h3>Field guide</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#dance-floor">The Dance Floor</a></li>
+          <li><a href="dance.html">The three dances</a></li>
+          <li><a href="compass.html">The moving compass</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>The evidence</h3>
+        <ul>
+          <li><a href="evidence.html">Timeline &amp; sources</a></li>
+          <li><a href="colony.html">The colony decides</a></li>
+          <li><a href="contact.html">Corrections</a></li>
+          <li><a href="../index.html">All txiaiw sites</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Elsewhere</h3>
+        <ul>
+          <li><a href="../portfolio/index.html">Portfolio</a></li>
+          <li><a href="../portfolio/websites.html">Website register</a></li>
+          <li><a href="../launcher.html">Multi-tab launcher</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20WAGGLE%2C%20your%20field%20guide%20to%20the%20honeybee%20waggle%20dance%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Message me on WhatsApp</span></a></li>
+          <li><a href="https://instagram.com/ngixiw" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg><span>Instagram · @ngixiw</span></a></li>
+          <li><a href="mailto:txiaiw@gmail.com"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg><span>txiaiw@gmail.com</span></a></li>
+          <li><a href="contact.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg><span>Send a written note</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 txiaiw. All rights reserved.</span>
+      <span>WAGGLE · Issue 13 · 29 December 2026 · Set in Noto Sans after Roobert PRO.</span>
+      <button class="legal-auto" type="button" data-theme-auto>Use system theme</button>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20WAGGLE%2C%20your%20field%20guide%20to%20the%20honeybee%20waggle%20dance%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
