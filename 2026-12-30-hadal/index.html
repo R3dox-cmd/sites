@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HADAL — A research brief on the deepest ocean.</title>
+<meta name="description" content="A seven-page research brief on the hadal zone: a Trieste dive simulator, a pressure bench and crush chamber, six hadal species plates, a TMAO curve, a trench ladder and a seabed-mapping scrubber.">
+<meta name="author" content="txiaiw">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F6F5EE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HADAL">
+<meta property="og:title" content="HADAL — A research brief on the deepest ocean.">
+<meta property="og:description" content="A seven-page research brief on the hadal zone: a Trieste dive simulator, a pressure bench and crush chamber, six hadal species plates, a TMAO curve, a trench ladder and a seabed-mapping scrubber.">
+<meta property="og:url" content="https://txiaiw.studio/2026-12-30-hadal/">
+<meta property="og:image" content="https://txiaiw.studio/2026-12-30-hadal/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HADAL — a trench cross-section from the surface to 10,935 metres">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HADAL — A research brief on the deepest ocean.">
+<meta name="twitter:description" content="A seven-page research brief on the hadal zone: a Trieste dive simulator, a pressure bench and crush chamber, six hadal species plates, a TMAO curve, a trench ladder and a seabed-mapping scrubber.">
+<meta name="twitter:image" content="https://txiaiw.studio/2026-12-30-hadal/assets/img/og.png">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<script>
+(function(){var r=document.documentElement;r.classList.add('js');var t=null;try{t=localStorage.getItem('hadal-theme')}catch(e){}if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}r.dataset.theme=t;if(t==='dark'){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#07100F')}})();
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-index">
+<a class="skip" href="#main">Skip to content</a>
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="4.6"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.6 6 8.4 7 8.4-7"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.2A8.5 8.5 0 0 1 9.8 3.6 8.5 8.5 0 1 0 20.4 14.2Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v15M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5v5h5"/><path d="M4.6 10A8.2 8.2 0 1 1 5 15.6"/></g></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.8v14.4a.8.8 0 0 0 1.2.7l11.2-7.2a.8.8 0 0 0 0-1.4L8.2 4.1A.8.8 0 0 0 7 4.8Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6.4 4h3.8v16H6.4zM13.8 4h3.8v16h-3.8z"/></symbol>
+  </defs>
+</svg>
+<header class="site-header" id="top">
+  <div class="container header-in">
+    <a class="logo" href="index.html" aria-label="HADAL — home">
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="31" r="21" fill="none" stroke="#2E7D7A" stroke-opacity=".45" stroke-width="2.4"/><circle cx="32" cy="31" r="14" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width="2"/><path d="M12 24h10l10 18 10-18h10" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="47" r="3.6" fill="#F0B35C"/></svg>
+      <span class="logo-word">HADAL<span>.</span></span>
+      <span class="logo-tag">Research brief</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-link" href="index.html" aria-current="page">Overview</a>
+      <a class="nav-link" href="descent.html">Descent</a>
+      <a class="nav-link" href="pressure.html">Pressure</a>
+      <a class="nav-link" href="life.html">Life</a>
+      <a class="nav-link" href="atlas.html">Atlas</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <a class="btn btn--solid btn--sm header-wa" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span class="wa-long">Message me on WhatsApp</span><span class="wa-short">WhatsApp</span></a>
+      <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme"><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuPanel" aria-label="Open menu"><span class="menu-bars" aria-hidden="true"><i></i><i></i></span><span class="menu-text">Menu</span></button>
+    </div>
+  </div>
+  <div class="menu-panel" id="menuPanel" hidden>
+    <nav aria-label="Mobile">
+        <a class="menu-link" href="index.html" aria-current="page"><span class="menu-num" aria-hidden="true">01</span><span><span class="menu-name">Overview</span><span class="menu-note">The brief at a glance</span></span></a>
+        <a class="menu-link" href="descent.html"><span class="menu-num" aria-hidden="true">02</span><span><span class="menu-name">Descent</span><span class="menu-note">Trieste, ballast and hull stress</span></span></a>
+        <a class="menu-link" href="pressure.html"><span class="menu-num" aria-hidden="true">03</span><span><span class="menu-name">Pressure</span><span class="menu-note">A tonne on every square centimetre</span></span></a>
+        <a class="menu-link" href="life.html"><span class="menu-num" aria-hidden="true">04</span><span><span class="menu-name">Life</span><span class="menu-note">Six plates and the TMAO curve</span></span></a>
+        <a class="menu-link" href="atlas.html"><span class="menu-num" aria-hidden="true">05</span><span><span class="menu-name">Atlas</span><span class="menu-note">Ten trenches and a blank map</span></span></a>
+        <a class="menu-link" href="contact.html"><span class="menu-num" aria-hidden="true">06</span><span><span class="menu-name">Contact</span><span class="menu-note">Send a note or a correction</span></span></a>
+    </nav>
+    <div class="menu-foot">
+      <a class="btn btn--solid btn--block" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Message me on WhatsApp</span></a>
+      <a class="btn btn--ghost btn--block" href="contact.html">Send a written note</a>
+      <a class="menu-meta" href="https://instagram.com/ngixiw" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg><span>@ngixiw on Instagram</span></a>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="container">
+    <div class="hero-col">
+      <div class="dateline reveal">
+        <span class="kicker">Research brief &middot; Oceanography &middot; The hadal zone</span>
+        <span class="date">30 December 2026</span>
+      </div>
+      <h1 class="hero-title reveal">Eleven kilometres down, the ocean keeps its own counsel.</h1>
+      <p class="hero-deck reveal">Everything below 6,000 metres is <b>hadal</b> &mdash; a thin, cold, crushing layer of ocean named for Hades. It reaches almost twice as deep as the average seafloor and holds a tenth of the planet&rsquo;s tectonic scars. This brief descends into it: how a steel sphere held, what lives under the pressure, and how much of the map is still blank.</p>
+    </div>
+
+    <figure class="hero-figure reveal" aria-label="Cross-section illustration of the Challenger Deep trench, from the surface to 10,935 metres">
+      <svg viewBox="0 0 1200 630" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A stylised trench cross-section falling from the sunlit surface to the seafloor at 10,935 metres, with depth rulers, a dashed line marking the height of Everest and a small amber submersible">
+        <defs>
+          <linearGradient id="hw" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#17545B"/><stop offset=".2" stop-color="#0D3A41"/><stop offset=".55" stop-color="#071F24"/><stop offset="1" stop-color="#020809"/>
+          </linearGradient>
+          <linearGradient id="ht" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#0E3B40"/><stop offset=".5" stop-color="#082429"/><stop offset="1" stop-color="#030D0F"/>
+          </linearGradient>
+          <radialGradient id="hs" cx=".5" cy="0" r=".75">
+            <stop offset="0" stop-color="#6FC9C0" stop-opacity=".45"/><stop offset=".45" stop-color="#2A8A88" stop-opacity=".12"/><stop offset="1" stop-color="#020809" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="hl" cx=".5" cy=".5" r=".5">
+            <stop offset="0" stop-color="#F0B35C" stop-opacity=".55"/><stop offset="1" stop-color="#F0B35C" stop-opacity="0"/>
+          </radialGradient>
+          <pattern id="hg" width="7" height="7" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r=".7" fill="#EAF7F2" opacity=".07"/><circle cx="4.5" cy="4" r=".5" fill="#EAF7F2" opacity=".05"/>
+          </pattern>
+        </defs>
+        <rect width="1200" height="630" fill="url(#hw)"/>
+        <rect width="1200" height="490" fill="url(#hs)"/>
+
+        <!-- bathymetric contour lines -->
+        <g fill="none" stroke="#7FD9CC">
+          <polyline points="0,120 120,128 240,150 360,196 470,272 540,352 600,418 660,352 730,272 840,196 960,150 1080,128 1200,120" stroke-opacity=".2" stroke-width="1.3"/>
+          <polyline points="0,196 120,204 240,228 360,276 470,356 540,432 600,492 660,432 730,356 840,276 960,228 1080,204 1200,196" stroke-opacity=".16" stroke-width="1.2"/>
+          <polyline points="0,286 120,296 240,322 360,368 470,438 540,498 600,540 660,498 730,438 840,368 960,322 1080,296 1200,286" stroke-opacity=".3" stroke-width="1.4"/>
+          <polyline points="0,386 90,396 180,418 290,462 400,512 500,548 600,566 700,548 800,512 910,462 1020,418 1110,396 1200,386" stroke-opacity=".2" stroke-width="1.2"/>
+          <polyline points="0,480 90,488 200,512 310,548 430,574 600,586 770,574 890,548 1000,512 1110,488 1200,480" stroke-opacity=".14" stroke-width="1.1"/>
+        </g>
+
+        <!-- depth grid -->
+        <g stroke="#A9F0E4" stroke-opacity=".16" stroke-width="1" stroke-dasharray="3 9">
+          <line x1="0" y1="135" x2="1200" y2="135"/>
+          <line x1="0" y1="236" x2="1200" y2="236"/>
+          <line x1="0" y1="337" x2="1200" y2="337"/>
+          <line x1="0" y1="438" x2="1200" y2="438"/>
+          <line x1="0" y1="539" x2="1200" y2="539"/>
+        </g>
+        <g font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#A9F0E4" fill-opacity=".65" letter-spacing="1.2">
+          <text x="26" y="131">2,000 m</text>
+          <text x="26" y="232">4,000 m</text>
+          <text x="26" y="333">6,000 m</text>
+          <text x="26" y="434">8,000 m</text>
+          <text x="26" y="535">10,000 m</text>
+        </g>
+
+        <!-- Everest dashed line at 8,849 m -->
+        <line x1="0" y1="481" x2="1200" y2="481" stroke="#F0B35C" stroke-opacity=".75" stroke-width="1.5" stroke-dasharray="7 6"/>
+        <g font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#F0B35C" letter-spacing="1.4">
+          <text x="1000" y="474">EVEREST, 8,849 m</text>
+          <text x="1000" y="491" fill-opacity=".7">measured down from the surface</text>
+        </g>
+
+        <!-- sea surface -->
+        <path d="M0 34 C 60 26, 120 42, 180 34 S 300 26, 360 34 S 480 42, 540 34 S 660 26, 720 34 S 840 42, 900 34 S 1020 26, 1080 34 S 1170 40, 1200 34" fill="none" stroke="#A9F0E4" stroke-opacity=".65" stroke-width="2"/>
+        <line x1="0" y1="34" x2="1200" y2="34" stroke="#A9F0E4" stroke-opacity=".16" stroke-width="1"/>
+        <g font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#DDF5EE" fill-opacity=".7" letter-spacing="1.6">
+          <text x="1064" y="24">SEA LEVEL</text>
+        </g>
+
+        <!-- trench silhouette and seabed -->
+        <path d="M0 34 L0 300 C 60 290, 120 320, 180 360 C 250 408, 310 470, 380 520 C 460 572, 540 600, 600 604 C 660 600, 740 572, 820 520 C 890 470, 950 408, 1020 360 C 1080 320, 1140 290, 1200 300 L1200 34 Z" fill="url(#ht)" opacity=".55"/>
+        <path d="M0 330 C 80 336, 150 370, 230 428 C 320 492, 390 560, 480 588 C 530 602, 570 606, 600 606 C 630 606, 670 602, 720 588 C 810 560, 880 492, 970 428 C 1050 370, 1120 336, 1200 330 L1200 630 L0 630 Z" fill="#030C0E"/>
+        <path d="M0 330 C 80 336, 150 370, 230 428 C 320 492, 390 560, 480 588 C 530 602, 570 606, 600 606 C 630 606, 670 602, 720 588 C 810 560, 880 492, 970 428 C 1050 370, 1120 336, 1200 330" fill="none" stroke="#A9F0E4" stroke-opacity=".8" stroke-width="2.4"/>
+        <!-- seabed sediment dots -->
+        <g fill="#7FD9CC" fill-opacity=".4">
+          <circle cx="552" cy="594" r="1.6"/><circle cx="574" cy="600" r="1.2"/><circle cx="611" cy="598" r="1.5"/><circle cx="642" cy="592" r="1.3"/><circle cx="666" cy="584" r="1.7"/>
+          <circle cx="520" cy="584" r="1.3"/><circle cx="690" cy="574" r="1.4"/><circle cx="486" cy="572" r="1.2"/><circle cx="724" cy="560" r="1.3"/><circle cx="452" cy="552" r="1.5"/>
+        </g>
+
+        <!-- sonar arcs from the floor -->
+        <g fill="none" stroke="#A9F0E4" stroke-opacity=".3" stroke-width="1.2">
+          <path d="M 556 598 A 46 46 0 0 1 644 598"/>
+          <path d="M 524 574 A 82 82 0 0 1 676 574" stroke-dasharray="3 7" stroke-opacity=".24"/>
+          <path d="M 488 540 A 120 120 0 0 1 712 540" stroke-opacity=".18"/>
+        </g>
+
+        <!-- submersible descending with light cone -->
+        <g transform="translate(600 336)">
+          <path d="M 0 36 L -96 214 L 96 214 Z" fill="url(#hl)" opacity=".42"/>
+          <ellipse cx="0" cy="44" rx="34" ry="12" fill="url(#hl)" opacity=".85"/>
+          <line x1="0" y1="-92" x2="0" y2="-14" stroke="#F0B35C" stroke-opacity=".65" stroke-width="1.4" stroke-dasharray="2 6"/>
+          <rect x="-27" y="-18" width="54" height="22" rx="8" fill="#0F3B40" stroke="#EDF3EC" stroke-width="2.2"/>
+          <circle cx="0" cy="17" r="15" fill="#051214" stroke="#EDF3EC" stroke-width="3.4"/>
+          <circle cx="0" cy="17" r="6" fill="#F0B35C"/>
+          <rect x="-17" y="34" width="13" height="8" rx="2" fill="#F0B35C"/>
+          <rect x="4" y="34" width="13" height="8" rx="2" fill="#F0B35C"/>
+          <rect x="-27" y="-23" width="54" height="6" rx="3" fill="#0F3B40" stroke="#A9F0E4" stroke-width="1.4"/>
+        </g>
+        <!-- descending guide line from surface to submersible -->
+        <line x1="600" y1="36" x2="600" y2="318" stroke="#A9F0E4" stroke-opacity=".35" stroke-width="1.2" stroke-dasharray="2 8"/>
+
+        <!-- floor marker -->
+        <circle cx="600" cy="606" r="16" fill="none" stroke="#F0B35C" stroke-opacity=".45" stroke-width="1.4"/>
+        <circle cx="600" cy="606" r="5" fill="#F0B35C"/>
+        <g font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" fill="#F0B35C" letter-spacing="1.4">
+          <line x1="616" y1="600" x2="664" y2="576" stroke="#F0B35C" stroke-opacity=".55" stroke-width="1.2"/>
+          <text x="670" y="580">10,935 m</text>
+        </g>
+
+        <!-- marine snow -->
+        <g fill="#DDF5EE">
+          <circle cx="120" cy="96" r="1.6" opacity=".4"/><circle cx="204" cy="170" r="1.1" opacity=".3"/><circle cx="310" cy="110" r="1.8" opacity=".26"/><circle cx="410" cy="180" r="1.2" opacity=".34"/><circle cx="486" cy="260" r="1.5" opacity=".3"/>
+          <circle cx="742" cy="150" r="1.4" opacity=".32"/><circle cx="834" cy="240" r="1.8" opacity=".26"/><circle cx="934" cy="126" r="1.2" opacity=".36"/><circle cx="1046" cy="210" r="1.6" opacity=".28"/><circle cx="1104" cy="110" r="1.3" opacity=".34"/>
+          <circle cx="160" cy="360" r="1.4" opacity=".3"/><circle cx="284" cy="430" r="1.8" opacity=".24"/><circle cx="372" cy="342" r="1.1" opacity=".3"/><circle cx="812" cy="376" r="1.5" opacity=".26"/><circle cx="962" cy="452" r="1.3" opacity=".28"/>
+          <circle cx="740" cy="500" r="1.6" opacity=".22"/><circle cx="1040" cy="520" r="1.4" opacity=".25"/><circle cx="150" cy="540" r="1.2" opacity=".22"/><circle cx="450" cy="470" r="1.4" opacity=".24"/><circle cx="690" cy="420" r="1.2" opacity=".3"/>
+        </g>
+
+        <rect width="1200" height="630" fill="url(#hg)"/>
+        <rect x=".75" y=".75" width="1198.5" height="628.5" fill="none" stroke="#A9F0E4" stroke-opacity=".16" stroke-width="1.5"/>
+      </svg>
+      <span class="art-tag art-tag--dot art-tag--tl"><b>Challenger Deep</b> &middot; 10,935 &plusmn; 6 m</span>
+      <span class="art-tag art-tag--tr">Mariana Trench &middot; 11.37&deg;N 142.59&deg;E</span>
+      <span class="art-tag art-tag--br">1,086 bar &middot; 1&ndash;4 &deg;C &middot; no sunlight</span>
+    </figure>
+    <div class="hero-cap">
+      <span><b>Figure 1.</b> The hadal zone, drawn to scale against Everest. Depth grid after modern multibeam soundings; the dashed amber line marks 8,849 m below the surface.</span>
+      <span>Illustration &middot; HADAL</span>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" aria-label="Key figures">
+  <div class="container">
+    <div class="figures reveal">
+      <div class="figure">
+        <b>10,935 m</b>
+        <span>Deepest sounding</span>
+        <p>Challenger Deep, Mariana Trench &mdash; &plusmn; 6 m after six modern transects.</p>
+      </div>
+      <div class="figure">
+        <b>28.7%</b>
+        <span>Seafloor mapped</span>
+        <p>To modern standards in GEBCO_2026 &mdash; about 104 million km&sup2; of a 361 million km&sup2; ocean.</p>
+      </div>
+      <div class="figure">
+        <b>8,336 m</b>
+        <span>Deepest fish filmed</span>
+        <p>A juvenile snailfish, <em>Pseudoliparis</em>, filmed in the Izu-Ogasawara Trench on 15 August 2022.</p>
+      </div>
+      <div class="figure">
+        <b>1,086 bar</b>
+        <span>Pressure at the floor</span>
+        <p>Roughly 1,071 atmospheres, or a tonne pressing on every square centimetre.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--warm" aria-labelledby="chaptersTitle">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">The brief in four chapters</span>
+        <h2 class="h2" id="chaptersTitle">Start at the surface. End on the floor.</h2>
+      </div>
+      <p class="aside">Each chapter is a short read with one working model. Nothing to install, no account, no trackers &mdash; just arithmetic you can push around.</p>
+    </div>
+
+    <div class="brief-list">
+      <article class="brief-card reveal">
+        <a class="brief-thumb" href="descent.html" tabindex="-1" aria-hidden="true"><img src="assets/img/plate-trench.svg" width="800" height="600" alt="" loading="lazy"></a>
+        <div class="brief-body">
+          <div class="brief-meta"><span class="cat">Chapter 01 &middot; Descent</span><span>Simulator &middot; 6 min read</span></div>
+          <h3 class="brief-title"><a href="descent.html">Four hours forty-seven minutes into the dark</a></h3>
+          <p class="brief-desc">On 23 January 1960, Jacques Piccard and Don Walsh rode a 127-millimetre steel sphere down to the Challenger Deep. Take the same trip: drop shot to slow the fall, watch the hull stress climb, crack the outer porthole at nine thousand metres and release the ballast to come home.</p>
+          <span class="brief-more">Open the descent lab <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </div>
+      </article>
+
+      <article class="brief-card reveal">
+        <a class="brief-thumb" href="pressure.html" tabindex="-1" aria-hidden="true"><img src="assets/img/plate-sphere.svg" width="800" height="600" alt="" loading="lazy"></a>
+        <div class="brief-body">
+          <div class="brief-meta"><span class="cat">Chapter 02 &middot; Pressure</span><span>Two benches &middot; 5 min read</span></div>
+          <h3 class="brief-title"><a href="pressure.html">A tonne on every square centimetre</a></h3>
+          <p class="brief-desc">Depth is the easy part; pressure is what it costs. Slide from the beach to the bottom of the Mariana Trench, then put a sealed bottle, a balloon, a foam cup and a steel sphere into Boyle&rsquo;s-law crush chamber and see which one survives.</p>
+          <span class="brief-more">Open the pressure bench <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </div>
+      </article>
+
+      <article class="brief-card reveal">
+        <a class="brief-thumb" href="life.html" tabindex="-1" aria-hidden="true"><img src="assets/img/plate-fauna.svg" width="800" height="600" alt="" loading="lazy"></a>
+        <div class="brief-body">
+          <div class="brief-meta"><span class="cat">Chapter 03 &middot; Life</span><span>Field plates &middot; 7 min read</span></div>
+          <h3 class="brief-title"><a href="life.html">Six lives at the bottom of the world</a></h3>
+          <p class="brief-desc">Snailfish, supergiant amphipods, a single cell the size of a palm. Leaf through six original plates, then trace the molecule that lets fish proteins keep their shape &mdash; and the depth where that trick runs out.</p>
+          <span class="brief-more">Open the field plates <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </div>
+      </article>
+
+      <article class="brief-card reveal">
+        <a class="brief-thumb" href="atlas.html" tabindex="-1" aria-hidden="true"><img src="assets/img/plate-atlas.svg" width="800" height="600" alt="" loading="lazy"></a>
+        <div class="brief-body">
+          <div class="brief-meta"><span class="cat">Chapter 04 &middot; Atlas</span><span>Ladder &amp; map &middot; 5 min read</span></div>
+          <h3 class="brief-title"><a href="atlas.html">Ten trenches, one Everest and a mostly blank map</a></h3>
+          <p class="brief-desc">Rank the deepest point in each ocean, hang Everest against the deepest track, then scrub through a decade of seabed mapping &mdash; from 6% in 2017 to 28.7% in 2026, and the arithmetic of finishing by 2030.</p>
+          <span class="brief-more">Open the atlas <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="shortTitle">
+  <div class="container">
+    <div class="split">
+      <aside class="split-side reveal">
+        <span class="eyebrow">The short version</span>
+        <h2 class="h2" id="shortTitle">A thin layer that is hard to reach and easy to forget.</h2>
+        <p>The hadal zone is named for Hades, and the name is the least dramatic thing about it.</p>
+      </aside>
+      <div class="split-main reveal">
+        <p class="dropcap">The ocean covers about 71% of Earth&rsquo;s surface and averages 3,682 metres deep. Almost all of that is familiar water: sunlight reaches the top 200 metres, photosynthesis stalls below it, and by 1,000 metres the last blue photon is gone. The hadal zone begins much deeper still, at 6,000 metres, where the seafloor is folded into narrow trenches that run for thousands of kilometres and occupy a sliver of the ocean&rsquo;s area but nearly half of its depth range.</p>
+        <p>Those trenches are where one tectonic plate slides beneath another. The Pacific&rsquo;s western rim holds most of them, which is why the deepest water on the planet lies in the Mariana Trench, east of the Philippines and south of Japan. The same subduction that digs the trench also frames its isolation: each trench is a cold, dark cul-de-sac separated from its neighbours by shallower ridges, and many of its animals never leave.</p>
+        <h3>What it takes to go there</h3>
+        <p>Water pressure rises by one atmosphere for every ten metres of depth. At the bottom of the Challenger Deep, 10,935 metres down, that adds up to about 1,086 bar &mdash; roughly 1,071 times the air pressure at sea level. A sealed steel sphere survives by being round and thick-walled: the 1960 Trieste cabin had walls 127 millimetres thick and an inside diameter of 2.16 metres, and even then its designers did not trust the entrance tube, which carried a separate outer pane of Plexiglas. That pane cracked near 9,000 metres. The steel sphere did not.</p>
+        <h3>What lives there</h3>
+        <p>Life in the trenches is sparse, strange and unexpectedly busy. Hadal snailfish keep their proteins working under pressure with high concentrations of a small molecule called TMAO; the strategy scales with depth until about 8,200 metres, where a fish&rsquo;s body chemistry would become saltier than seawater. No bony fish has been recorded below roughly 8,400 metres, though amphipods, xenophyophores and other invertebrates go all the way to the deepest sediment. We have also left marks: a 2017 study found PCBs and flame retardants in hadal amphipods from the Mariana and Kermadec trenches, carried down by sinking carrion and plastic.</p>
+        <h3>What we still don&rsquo;t know</h3>
+        <p>Most of the seafloor has never been surveyed at modern resolution. As of 2026, 28.7% has been mapped to the standard Seabed 2030 is chasing, which means more than seven-tenths of the ocean floor remains blank on the best maps we have. Every submersible dive adds a few pixels. This brief is about the pixels we have, and the arithmetic of the ones we do not.</p>
+
+        <blockquote class="pullquote">
+          &ldquo;Set Everest on the floor of the Challenger Deep and its summit would still be 2,086 metres under water.&rdquo;
+          <cite>Arithmetic &middot; 10,935 m sounding minus 8,849 m summit</cite>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--warm" aria-labelledby="insideTitle">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Index</span>
+        <h2 class="h2" id="insideTitle">What is inside the brief</h2>
+      </div>
+      <p class="aside">Four chapters, seven pages, one argument: the deepest ocean is a measurable place with an unmeasured map.</p>
+    </div>
+    <div class="index-list reveal">
+      <a class="index-row" href="descent.html">
+        <span class="index-num">01</span>
+        <span class="index-body"><h3>Descent lab &mdash; the Trieste dive</h3><p>Ballast, buoyancy and hull stress from the surface to 10,935 m, with a milestone log and a crack at 9,000 m.</p></span>
+        <span class="index-go" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="index-row" href="pressure.html">
+        <span class="index-num">02</span>
+        <span class="index-body"><h3>Pressure bench &amp; crush chamber</h3><p>1,086 bar at full depth, converted six ways, and Boyle&rsquo;s law applied to objects you could hold.</p></span>
+        <span class="index-go" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="index-row" href="life.html">
+        <span class="index-num">03</span>
+        <span class="index-body"><h3>Six lives &amp; the TMAO curve</h3><p>A tabbed field gallery and the depth-limit curve for the molecule that makes deep-sea fish possible.</p></span>
+        <span class="index-go" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="index-row" href="atlas.html">
+        <span class="index-num">04</span>
+        <span class="index-body"><h3>Trench ladder &amp; mapping scrubber</h3><p>Ten hadal depths against Everest, and a decade of Seabed 2030 progress on a hundred-cell grid.</p></span>
+        <span class="index-go" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="index-row" href="contact.html">
+        <span class="index-num">05</span>
+        <span class="index-body"><h3>Corrections &amp; correspondence</h3><p>Found a figure that is off, or want a brief built for your own subject? Send a note straight to WhatsApp.</p></span>
+        <span class="index-go" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-arrow"/></svg></span>
+      </a>
+    </div>
+
+    <div class="note-box reveal">
+      <h3>A note on the numbers</h3>
+      <p>HADAL leans on primary sources: the 2021 multibeam re-survey of Challenger Deep, the 2014 TMAO paper in <i>PNAS</i>, the 2017 pollution survey in <i>Nature Ecology &amp; Evolution</i>, and the 2026 GEBCO_2026 mapping announcement. Depth and pressure are reported as the commonly cited values and rounded consistently; where a figure is an estimate, the chapter says so. Full references sit at the foot of each chapter.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pre-footer">
+  <div class="container">
+    <div class="cta-band reveal">
+      <svg class="cta-sonar" viewBox="0 0 340 340" aria-hidden="true"><g fill="none" stroke="#A9F0E4"><circle cx="170" cy="170" r="40" stroke-opacity=".5"/><circle cx="170" cy="170" r="78" stroke-opacity=".35"/><circle cx="170" cy="170" r="116" stroke-opacity=".24" stroke-dasharray="4 8"/><circle cx="170" cy="170" r="154" stroke-opacity=".15"/></g><circle cx="170" cy="170" r="5" fill="#F0B35C"/></svg>
+      <div>
+        <span class="eyebrow">Correspondence</span>
+        <h2>Have a correction, or a subject worth descending into?</h2>
+        <p>HADAL is the fourteenth daily topic site from txiaiw&rsquo;s studio. Send a correction, ask for the sources, or bring a subject of your own.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn--solid" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Message me on WhatsApp</span></a>
+        <a class="btn" href="contact.html">Send a written note</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="index.html" aria-label="HADAL — home">
+          <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="31" r="21" fill="none" stroke="#2E7D7A" stroke-opacity=".45" stroke-width="2.4"/><circle cx="32" cy="31" r="14" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width="2"/><path d="M12 24h10l10 18 10-18h10" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="47" r="3.6" fill="#F0B35C"/></svg>
+          <span class="footer-word">HADAL<span>.</span></span>
+        </a>
+        <p>A research brief on the deepest ocean: four chapters, seven pages and three working models, from a 1960 steel sphere to the 2026 seabed map.</p>
+        <div class="footer-tags"><span>research.perplexity.ai</span><span>Oceanography</span><span>No trackers</span></div>
+      </div>
+      <div class="footer-col">
+        <h3>The brief</h3>
+        <ul>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="descent.html">01 &middot; Descent lab</a></li>
+          <li><a href="pressure.html">02 &middot; Pressure bench</a></li>
+          <li><a href="life.html">03 &middot; Field plates</a></li>
+          <li><a href="atlas.html">04 &middot; Atlas</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>More briefs</h3>
+        <ul>
+          <li><a href="../2026-12-29-waggle/index.html">WAGGLE &middot; 29 Dec</a></li>
+          <li><a href="../2026-12-27-mechane/index.html">MECHANE &middot; 27 Dec</a></li>
+          <li><a href="../2026-12-26-sett/index.html">SETT &middot; 26 Dec</a></li>
+          <li><a href="../portfolio/websites.html">Website register</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Studio</h3>
+        <ul>
+          <li><a href="../portfolio/index.html">Portfolio</a></li>
+          <li><a href="../index.html">All txiaiw sites</a></li>
+          <li><a href="../launcher.html">Multi-tab launcher</a></li>
+          <li><a href="robots.txt">robots.txt</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Message me on WhatsApp</span></a></li>
+          <li><a href="https://instagram.com/ngixiw" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg><span>Instagram &middot; @ngixiw</span></a></li>
+          <li><a href="mailto:txiaiw@gmail.com"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg><span>txiaiw@gmail.com</span></a></li>
+          <li><a href="contact.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg><span>Send a written note</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 txiaiw. All rights reserved.</span>
+      <span>HADAL · Issue 14 · 30 December 2026 · Set in Fraunces and JetBrains Mono after GT Canon and Berkeley Mono.</span>
+      <button class="legal-auto" type="button" data-theme-auto>Use system theme</button>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descent lab — HADAL</title>
+<meta name="description" content="Take the Trieste dive: drop shot, track hull stress and depth to 10,935 m, crack the outer porthole at 9,000 m and release the ballast to ascend. The 1960 Challenger Deep descent, modelled.">
+<meta name="author" content="txiaiw">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F6F5EE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HADAL">
+<meta property="og:title" content="Descent lab — HADAL">
+<meta property="og:description" content="Take the Trieste dive: drop shot, track hull stress and depth to 10,935 m, crack the outer porthole at 9,000 m and release the ballast to ascend. The 1960 Challenger Deep descent, modelled.">
+<meta property="og:url" content="https://txiaiw.studio/2026-12-30-hadal/descent.html">
+<meta property="og:image" content="https://txiaiw.studio/2026-12-30-hadal/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HADAL — the Trieste descent lab">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Descent lab — HADAL">
+<meta name="twitter:description" content="Take the Trieste dive: drop shot, track hull stress and depth to 10,935 m, crack the outer porthole at 9,000 m and release the ballast to ascend. The 1960 Challenger Deep descent, modelled.">
+<meta name="twitter:image" content="https://txiaiw.studio/2026-12-30-hadal/assets/img/og.png">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<script>
+(function(){var r=document.documentElement;r.classList.add('js');var t=null;try{t=localStorage.getItem('hadal-theme')}catch(e){}if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}r.dataset.theme=t;if(t==='dark'){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#07100F')}})();
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-descent">
+<a class="skip" href="#main">Skip to content</a>
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="4.6"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.6 6 8.4 7 8.4-7"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.2A8.5 8.5 0 0 1 9.8 3.6 8.5 8.5 0 1 0 20.4 14.2Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v15M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5v5h5"/><path d="M4.6 10A8.2 8.2 0 1 1 5 15.6"/></g></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.8v14.4a.8.8 0 0 0 1.2.7l11.2-7.2a.8.8 0 0 0 0-1.4L8.2 4.1A.8.8 0 0 0 7 4.8Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6.4 4h3.8v16H6.4zM13.8 4h3.8v16h-3.8z"/></symbol>
+  </defs>
+</svg>
+<header class="site-header" id="top">
+  <div class="container header-in">
+    <a class="logo" href="index.html" aria-label="HADAL — home">
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="31" r="21" fill="none" stroke="#2E7D7A" stroke-opacity=".45" stroke-width="2.4"/><circle cx="32" cy="31" r="14" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width="2"/><path d="M12 24h10l10 18 10-18h10" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="47" r="3.6" fill="#F0B35C"/></svg>
+      <span class="logo-word">HADAL<span>.</span></span>
+      <span class="logo-tag">Research brief</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-link" href="index.html">Overview</a>
+      <a class="nav-link" href="descent.html" aria-current="page">Descent</a>
+      <a class="nav-link" href="pressure.html">Pressure</a>
+      <a class="nav-link" href="life.html">Life</a>
+      <a class="nav-link" href="atlas.html">Atlas</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <a class="btn btn--solid btn--sm header-wa" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span class="wa-long">Message me on WhatsApp</span><span class="wa-short">WhatsApp</span></a>
+      <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme"><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuPanel" aria-label="Open menu"><span class="menu-bars" aria-hidden="true"><i></i><i></i></span><span class="menu-text">Menu</span></button>
+    </div>
+  </div>
+  <div class="menu-panel" id="menuPanel" hidden>
+    <nav aria-label="Mobile">
+        <a class="menu-link" href="index.html"><span class="menu-num" aria-hidden="true">01</span><span><span class="menu-name">Overview</span><span class="menu-note">The brief at a glance</span></span></a>
+        <a class="menu-link" href="descent.html" aria-current="page"><span class="menu-num" aria-hidden="true">02</span><span><span class="menu-name">Descent</span><span class="menu-note">Trieste, ballast and hull stress</span></span></a>
+        <a class="menu-link" href="pressure.html"><span class="menu-num" aria-hidden="true">03</span><span><span class="menu-name">Pressure</span><span class="menu-note">A tonne on every square centimetre</span></span></a>
+        <a class="menu-link" href="life.html"><span class="menu-num" aria-hidden="true">04</span><span><span class="menu-name">Life</span><span class="menu-note">Six plates and the TMAO curve</span></span></a>
+        <a class="menu-link" href="atlas.html"><span class="menu-num" aria-hidden="true">05</span><span><span class="menu-name">Atlas</span><span class="menu-note">Ten trenches and a blank map</span></span></a>
+        <a class="menu-link" href="contact.html"><span class="menu-num" aria-hidden="true">06</span><span><span class="menu-name">Contact</span><span class="menu-note">Send a note or a correction</span></span></a>
+    </nav>
+    <div class="menu-foot">
+      <a class="btn btn--solid btn--block" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Message me on WhatsApp</span></a>
+      <a class="btn btn--ghost btn--block" href="contact.html">Send a written note</a>
+      <a class="menu-meta" href="https://instagram.com/ngixiw" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg><span>@ngixiw on Instagram</span></a>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs reveal" aria-label="Breadcrumb"><a href="index.html">Overview</a><span aria-hidden="true">/</span><span aria-current="page">Descent</span></nav>
+    <div class="dateline reveal">
+      <span class="kicker">Chapter 01 &middot; The descent</span>
+      <span class="date">23 January 1960</span>
+    </div>
+    <h1 class="hero-title reveal">A steel sphere, a tank of petrol and four hours forty-seven.</h1>
+    <p class="hero-deck reveal">The bathyscaphe <i>Trieste</i> did not dive to the bottom of the sea. It <b>floated down</b>. This is a working model of that descent &mdash; and of the single decision that got Jacques Piccard and Don Walsh back to the surface.</p>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="labTitle">
+  <div class="container">
+    <div class="lab reveal" id="diveLab">
+      <div class="lab-head">
+        <span class="eyebrow">Interactive &middot; Descent lab</span>
+        <h2 class="h2" id="labTitle">Take Trieste down</h2>
+        <p class="lab-intro">Press start and the ballast pulls the sphere down. Drop two-tonne slugs of shot to slow the fall; at the bottom, release what is left and the gasoline floats bring you home. The clock runs in time-lapse by default.</p>
+      </div>
+
+      <div class="dive-top">
+        <div class="dive-state">
+          <span class="mono-tag">Dive status</span>
+          <strong id="diveState">Ready at the surface &middot; Guam</strong>
+        </div>
+        <div class="dive-clock-wrap">
+          <span class="mono-tag">Elapsed dive time</span>
+          <span class="mono-big" id="telClock">00:00:00</span>
+        </div>
+      </div>
+
+      <div class="dive-stage">
+        <canvas id="diveCanvas" role="img" aria-label="Animated cross-section of the Trieste descending through the water column to the seafloor at 10,935 metres"></canvas>
+      </div>
+
+      <div class="telemetry" aria-live="off">
+        <div class="tel">
+          <span class="mono-tag">Depth</span>
+          <b id="telDepth">0 m</b>
+          <span class="tel-note">of 10,935 m</span>
+        </div>
+        <div class="tel">
+          <span class="mono-tag">Vertical speed</span>
+          <b id="telSpeed">0.00 m/s</b>
+          <span class="tel-note">down is positive</span>
+        </div>
+        <div class="tel">
+          <span class="mono-tag">Outside pressure</span>
+          <b id="telPressure">1 bar</b>
+          <span class="tel-note">1.0 atm</span>
+        </div>
+        <div class="tel">
+          <span class="mono-tag">Shot remaining</span>
+          <b id="telShot">9 &times; 2 t</b>
+          <span class="tel-note">18,000 kgf in water</span>
+        </div>
+        <div class="tel tel--wide">
+          <span class="mono-tag">Hull stress &middot; 127 mm steel</span>
+          <b id="telHull">1 MPa <span class="hull-pct">&middot; 0% of yield</span></b>
+          <div class="meter" aria-hidden="true"><i id="hullMeter"></i></div>
+          <span class="tel-note">Thick-sphere estimate, 690 MPa yield &middot; &sigma; = p (r<sub>o</sub>&sup3; + 2r<sub>i</sub>&sup3;) / 2(r<sub>o</sub>&sup3; &minus; r<sub>i</sub>&sup3;)</span>
+        </div>
+        <div class="tel tel--wide">
+          <span class="mono-tag">Depth zone</span>
+          <b id="telZone">Sunlit surface</b>
+          <span class="tel-note" id="telZoneNote">Top 200 m &middot; photosynthesis is still possible here.</span>
+        </div>
+      </div>
+
+      <div class="dive-controls">
+        <div class="dive-btns">
+          <button class="btn btn--solid" id="diveStart" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg><span id="diveStartLabel">Start the dive</span></button>
+          <button class="btn" id="diveShot" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-down"/></svg><span>Drop 2 t shot</span></button>
+          <button class="btn" id="diveRelease" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-reset"/></svg><span>Release all shot</span></button>
+          <button class="btn btn--ghost" id="diveReset" type="button"><span>Reset</span></button>
+        </div>
+        <div class="speed-set" role="group" aria-label="Time-lapse speed">
+          <span class="mono-tag">Time-lapse</span>
+          <button class="chip-btn speed-btn" type="button" data-speed="100" aria-pressed="false">&times;100</button>
+          <button class="chip-btn speed-btn" type="button" data-speed="300" aria-pressed="true">&times;300</button>
+          <button class="chip-btn speed-btn" type="button" data-speed="1000" aria-pressed="false">&times;1000</button>
+        </div>
+      </div>
+
+      <div class="dive-event" id="diveEvent" role="status" aria-live="polite">Surface check complete. Start the dive to release the descent.</div>
+
+      <ol class="dive-log" id="diveLog" aria-label="Milestones">
+        <li data-ms="200"><span>200 m</span>Sunlight fades</li>
+        <li data-ms="1000"><span>1,000 m</span>Last photon gone</li>
+        <li data-ms="3682"><span>3,682 m</span>Average ocean depth</li>
+        <li data-ms="4000"><span>4,000 m</span>Abyssal plain begins</li>
+        <li data-ms="6000"><span>6,000 m</span>Hadal zone begins</li>
+        <li data-ms="8336"><span>8,336 m</span>Deepest fish filmed</li>
+        <li data-ms="8849"><span>8,849 m</span>Everest&rsquo;s height below you</li>
+        <li data-ms="9000"><span>9,000 m</span>Outer porthole cracks</li>
+        <li data-ms="10935"><span>10,935 m</span>Challenger Deep floor</li>
+      </ol>
+
+      <details class="model-note">
+        <summary>How the model works</summary>
+        <div class="model-body">
+          <p><b>Buoyancy.</b> The floats hold 85 m&sup3; of gasoline (density 730 kg/m&sup3;) that compresses with depth as <code>V(z) = 85 (1 &minus; 6.2&times;10&#8315;&#8310; z)</code>. Seawater density rises slightly as <code>&rho;(z) = 1,025 + 0.0046 z</code> kg/m&sup3;, so buoyancy is <code>&rho;(z) V(z)</code> kilograms-force.</p>
+          <p><b>Weights.</b> Gasoline weighs 62,050 kgf; the structure adds 12,000 kgf in water; nine slugs of iron shot add 2,000 kgf each in water, 18,000 kgf in total. Net force is buoyancy minus weight, with quadratic drag <code>F = 10,000 v&sup2;</code> opposing motion.</p>
+          <p><b>Hull stress.</b> The cabin is treated as a thick-walled sphere with inner radius 1.08 m and outer radius 1.207 m (127 mm wall), using the thick-sphere relation <code>&sigma; = p (r<sub>o</sub>&sup3; + 2r<sub>i</sub>&sup3;) / 2(r<sub>o</sub>&sup3; &minus; r<sub>i</sub>&sup3;)</code> as a textbook estimate. At 10,935 m the model gives about 466 MPa, roughly two-thirds of the 690 MPa yield strength of the Krupp steel.</p>
+          <p><b>Caveats.</b> This is a teaching model, not a reconstruction. Trieste carried ballast in two hoppers, dropped shot during the descent to slow itself and released the rest at the bottom; real drag, compressibility and trim are more complicated. The 1,086 bar figure follows the commonly cited convention (see Chapter 02).</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="storyTitle">
+  <div class="container">
+    <div class="split">
+      <aside class="split-side reveal">
+        <span class="eyebrow">What actually happened</span>
+        <h2 class="h2" id="storyTitle">A balloon, a bathtub and a very patient crew.</h2>
+        <p>Trieste was designed by Auguste Piccard, who had already been to the stratosphere in a balloon. He turned the idea upside down.</p>
+      </aside>
+      <div class="split-main reveal">
+        <p>Trieste was not a submarine in any ordinary sense. It could not travel under its own power at depth; it was a float &mdash; a huge tank of gasoline, lighter than water &mdash; with a steel cabin slung underneath like a gondola. Gasoline is nearly incompressible and lighter than seawater, so it made a buoyancy tank that would not collapse. Air-filled floats at that depth would have been crushed. Iron shot, held by electromagnets, gave the craft negative buoyancy. To rise, the crew switched off the magnets.</p>
+        <p>By January 1960 the bathyscaphe had been bought by the US Navy and was working out of Guam. On the morning of 23 January, Jacques Piccard and Lieutenant Don Walsh climbed into the sphere and were sealed in. The descent took 4 hours and 47 minutes. At the bottom they stayed for about 20 minutes, stirring up a cloud of pale sediment, before the ascent took another 3 hours and 15 minutes. The cabin stayed near 7 &deg;C while the water outside hovered around 1&ndash;4 &deg;C.</p>
+        <h3>The number they brought back</h3>
+        <p>Trieste&rsquo;s echo sounding reported 10,916 metres. Modern multibeam surveys, including six transects by the submersible <i>Limiting Factor</i> in June 2020, put the deepest point of the Challenger Deep at <b>10,935 &plusmn; 6 metres</b> (Greenaway et al., 2021). The depth also depends on where you are: the trench floor is a narrow, uneven trench-bottom plain, and sound speed in cold, dense water has to be corrected carefully before a sonar return becomes a depth.</p>
+        <h3>The crack at nine thousand metres</h3>
+        <p>Near 9,000 metres the outer pane of the entrance tube&rsquo;s Plexiglas window cracked. The tube led to the cabin hatch, not through the pressure sphere itself; the 127-millimetre steel wall stayed intact. In the model on this page the crack is logged at 9,000 m and nothing else changes &mdash; which is more or less the point. Everything that kept the crew alive was already inside the sphere.</p>
+        <h3>Who has been back</h3>
+        <p>For 52 years nobody returned. James Cameron reached the Challenger Deep in the <i>Deepsea Challenger</i> in 2012, reporting 10,908 metres. Victor Vescovo&rsquo;s <i>Limiting Factor</i> began repeat dives in 2019; Kathy Sullivan became the first woman there in 2020 and Dawn Wright followed in 2022. By mid-2022, more than two dozen people had made the trip &mdash; still a smaller club than the crews who walked on the Moon, though the margin is now a matter of careful counting.</p>
+      </div>
+    </div>
+
+    <div class="note-box reveal">
+      <div class="table-wrap">
+        <table class="data-table data-table--flush">
+          <caption>The Trieste at a glance</caption>
+          <thead><tr><th scope="col">Item</th><th scope="col">Figure</th><th scope="col">Note</th></tr></thead>
+          <tbody>
+            <tr><td>Pressure sphere</td><td>2.16 m inside diameter</td><td>Krupp steel, 127 mm walls</td></tr>
+            <tr><td>Gasoline floats</td><td>85,000 litres</td><td>about 62 tonnes of gasoline</td></tr>
+            <tr><td>Iron shot ballast</td><td>about 9 tonnes</td><td>held by electromagnets, released to rise</td></tr>
+            <tr><td>Descent</td><td>4 h 47 min</td><td>23 January 1960</td></tr>
+            <tr><td>Time on the bottom</td><td>about 20 min</td><td>cabin about 7 &deg;C</td></tr>
+            <tr><td>Ascent</td><td>3 h 15 min</td><td>no propulsion needed</td></tr>
+            <tr><td>Reported depth</td><td>10,916 m</td><td>modern value 10,935 &plusmn; 6 m</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="note-box reveal">
+      <h3>Sources for this chapter</h3>
+      <ol class="src-list">
+        <li><b>Greenaway, S. F. et al. (2021).</b> <a href="https://doi.org/10.1016/j.dsr.2021.103644" target="_blank" rel="noopener">High-resolution multibeam bathymetry of the deepest place in each ocean.</a> <span>Deep-Sea Research Part I, 178, 103644 &middot; doi:10.1016/j.dsr.2021.103644</span></li>
+        <li><b>NOAA Office of Ocean Exploration and Research.</b> <a href="https://oceanexplorer.noaa.gov/okeanos/explorations/ex1605/logs/may9/welcome.html" target="_blank" rel="noopener">The Bathyscaphe Trieste and the 1960 Challenger Deep dive.</a> <span>oceanexplorer.noaa.gov &middot; background on the 23 January 1960 dive</span></li>
+        <li><b>Piccard, J. &amp; Dietz, R. S. (1961).</b> <a href="https://doi.org/10.1016/0146-6313(61)90016-0" target="_blank" rel="noopener">Seven miles down: the story of the bathyscaph Trieste.</a> <span>G. P. Putnam&rsquo;s Sons, New York &middot; first-hand account</span></li>
+        <li><b>Bongiovanni, C. et al. (2022).</b> <a href="https://doi.org/10.1002/gdj3.122" target="_blank" rel="noopener">High-resolution multibeam sonar bathymetry of the deepest place in each ocean.</a> <span>Geoscience Data Journal, 9, 108&ndash;123 &middot; doi:10.1002/gdj3.122</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="pre-footer">
+  <div class="container">
+    <div class="cta-band reveal">
+      <svg class="cta-sonar" viewBox="0 0 340 340" aria-hidden="true"><g fill="none" stroke="#A9F0E4"><circle cx="170" cy="170" r="40" stroke-opacity=".5"/><circle cx="170" cy="170" r="78" stroke-opacity=".35"/><circle cx="170" cy="170" r="116" stroke-opacity=".24" stroke-dasharray="4 8"/><circle cx="170" cy="170" r="154" stroke-opacity=".15"/></g><circle cx="170" cy="170" r="5" fill="#F0B35C"/></svg>
+      <div>
+        <span class="eyebrow">Next chapter &middot; 02 Pressure</span>
+        <h2>What does 1,086 bar actually feel like?</h2>
+        <p>Convert the pressure at full depth six ways, then put four everyday objects into a Boyle&rsquo;s-law crush chamber.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn--solid" href="pressure.html">Open the pressure bench <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn" href="atlas.html">Jump to the atlas</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="index.html" aria-label="HADAL — home">
+          <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="31" r="21" fill="none" stroke="#2E7D7A" stroke-opacity=".45" stroke-width="2.4"/><circle cx="32" cy="31" r="14" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width="2"/><path d="M12 24h10l10 18 10-18h10" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="47" r="3.6" fill="#F0B35C"/></svg>
+          <span class="footer-word">HADAL<span>.</span></span>
+        </a>
+        <p>A research brief on the deepest ocean: four chapters, seven pages and three working models, from a 1960 steel sphere to the 2026 seabed map.</p>
+        <div class="footer-tags"><span>research.perplexity.ai</span><span>Oceanography</span><span>No trackers</span></div>
+      </div>
+      <div class="footer-col">
+        <h3>The brief</h3>
+        <ul>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="descent.html">01 &middot; Descent lab</a></li>
+          <li><a href="pressure.html">02 &middot; Pressure bench</a></li>
+          <li><a href="life.html">03 &middot; Field plates</a></li>
+          <li><a href="atlas.html">04 &middot; Atlas</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>More briefs</h3>
+        <ul>
+          <li><a href="../2026-12-29-waggle/index.html">WAGGLE &middot; 29 Dec</a></li>
+          <li><a href="../2026-12-27-mechane/index.html">MECHANE &middot; 27 Dec</a></li>
+          <li><a href="../2026-12-26-sett/index.html">SETT &middot; 26 Dec</a></li>
+          <li><a href="../portfolio/websites.html">Website register</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Studio</h3>
+        <ul>
+          <li><a href="../portfolio/index.html">Portfolio</a></li>
+          <li><a href="../index.html">All txiaiw sites</a></li>
+          <li><a href="../launcher.html">Multi-tab launcher</a></li>
+          <li><a href="robots.txt">robots.txt</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Message me on WhatsApp</span></a></li>
+          <li><a href="https://instagram.com/ngixiw" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg><span>Instagram &middot; @ngixiw</span></a></li>
+          <li><a href="mailto:txiaiw@gmail.com"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg><span>txiaiw@gmail.com</span></a></li>
+          <li><a href="contact.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg><span>Send a written note</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 txiaiw. All rights reserved.</span>
+      <span>HADAL · Issue 14 · 30 December 2026 · Set in Fraunces and JetBrains Mono after GT Canon and Berkeley Mono.</span>
+      <button class="legal-auto" type="button" data-theme-auto>Use system theme</button>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

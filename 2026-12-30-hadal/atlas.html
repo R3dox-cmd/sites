@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas — HADAL</title>
+<meta name="description" content="Rank the deepest point in each ocean against Everest and scrub nine years of Seabed 2030 progress, from 6% mapped in 2017 to 28.7% in 2026, plus what “mapped” actually means.">
+<meta name="author" content="txiaiw">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F6F5EE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HADAL">
+<meta property="og:title" content="Atlas — HADAL">
+<meta property="og:description" content="Rank the deepest point in each ocean against Everest and scrub nine years of Seabed 2030 progress, from 6% mapped in 2017 to 28.7% in 2026, plus what “mapped” actually means.">
+<meta property="og:url" content="https://txiaiw.studio/2026-12-30-hadal/atlas.html">
+<meta property="og:image" content="https://txiaiw.studio/2026-12-30-hadal/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HADAL — trench depth ladder and Seabed 2030 mapping scrubber">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Atlas — HADAL">
+<meta name="twitter:description" content="Rank the deepest point in each ocean against Everest and scrub nine years of Seabed 2030 progress, from 6% mapped in 2017 to 28.7% in 2026, plus what “mapped” actually means.">
+<meta name="twitter:image" content="https://txiaiw.studio/2026-12-30-hadal/assets/img/og.png">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<script>
+(function(){var r=document.documentElement;r.classList.add('js');var t=null;try{t=localStorage.getItem('hadal-theme')}catch(e){}if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}r.dataset.theme=t;if(t==='dark'){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#07100F')}})();
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-atlas">
+<a class="skip" href="#main">Skip to content</a>
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="4.6"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.6 6 8.4 7 8.4-7"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.2A8.5 8.5 0 0 1 9.8 3.6 8.5 8.5 0 1 0 20.4 14.2Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v15M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5v5h5"/><path d="M4.6 10A8.2 8.2 0 1 1 5 15.6"/></g></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.8v14.4a.8.8 0 0 0 1.2.7l11.2-7.2a.8.8 0 0 0 0-1.4L8.2 4.1A.8.8 0 0 0 7 4.8Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6.4 4h3.8v16H6.4zM13.8 4h3.8v16h-3.8z"/></symbol>
+  </defs>
+</svg>
+<header class="site-header" id="top">
+  <div class="container header-in">
+    <a class="logo" href="index.html" aria-label="HADAL — home">
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="31" r="21" fill="none" stroke="#2E7D7A" stroke-opacity=".45" stroke-width="2.4"/><circle cx="32" cy="31" r="14" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width="2"/><path d="M12 24h10l10 18 10-18h10" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="47" r="3.6" fill="#F0B35C"/></svg>
+      <span class="logo-word">HADAL<span>.</span></span>
+      <span class="logo-tag">Research brief</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-link" href="index.html">Overview</a>
+      <a class="nav-link" href="descent.html">Descent</a>
+      <a class="nav-link" href="pressure.html">Pressure</a>
+      <a class="nav-link" href="life.html">Life</a>
+      <a class="nav-link" href="atlas.html" aria-current="page">Atlas</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <a class="btn btn--solid btn--sm header-wa" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span class="wa-long">Message me on WhatsApp</span><span class="wa-short">WhatsApp</span></a>
+      <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme"><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuPanel" aria-label="Open menu"><span class="menu-bars" aria-hidden="true"><i></i><i></i></span><span class="menu-text">Menu</span></button>
+    </div>
+  </div>
+  <div class="menu-panel" id="menuPanel" hidden>
+    <nav aria-label="Mobile">
+        <a class="menu-link" href="index.html"><span class="menu-num" aria-hidden="true">01</span><span><span class="menu-name">Overview</span><span class="menu-note">The brief at a glance</span></span></a>
+        <a class="menu-link" href="descent.html"><span class="menu-num" aria-hidden="true">02</span><span><span class="menu-name">Descent</span><span class="menu-note">Trieste, ballast and hull stress</span></span></a>
+        <a class="menu-link" href="pressure.html"><span class="menu-num" aria-hidden="true">03</span><span><span class="menu-name">Pressure</span><span class="menu-note">A tonne on every square centimetre</span></span></a>
+        <a class="menu-link" href="life.html"><span class="menu-num" aria-hidden="true">04</span><span><span class="menu-name">Life</span><span class="menu-note">Six plates and the TMAO curve</span></span></a>
+        <a class="menu-link" href="atlas.html" aria-current="page"><span class="menu-num" aria-hidden="true">05</span><span><span class="menu-name">Atlas</span><span class="menu-note">Ten trenches and a blank map</span></span></a>
+        <a class="menu-link" href="contact.html"><span class="menu-num" aria-hidden="true">06</span><span><span class="menu-name">Contact</span><span class="menu-note">Send a note or a correction</span></span></a>
+    </nav>
+    <div class="menu-foot">
+      <a class="btn btn--solid btn--block" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Message me on WhatsApp</span></a>
+      <a class="btn btn--ghost btn--block" href="contact.html">Send a written note</a>
+      <a class="menu-meta" href="https://instagram.com/ngixiw" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg><span>@ngixiw on Instagram</span></a>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs reveal" aria-label="Breadcrumb"><a href="index.html">Overview</a><span aria-hidden="true">/</span><span aria-current="page">Atlas</span></nav>
+    <div class="dateline reveal">
+      <span class="kicker">Chapter 04 &middot; The atlas</span>
+      <span class="date">Ten trenches &middot; 28.7% mapped</span>
+    </div>
+    <h1 class="hero-title reveal">Ten trenches, one Everest and a mostly blank map.</h1>
+    <p class="hero-deck reveal">The deepest point in each ocean fits on one ladder &mdash; until you hang Everest against it. Below, pick a trench for its details, switch the mountain on and off, then scrub through nine years of seabed mapping.</p>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="ladderTitle">
+  <div class="container">
+    <div class="lab reveal" id="ladderLab">
+      <div class="ladder-head">
+        <div class="lab-head lab-head--flush">
+          <span class="eyebrow">Interactive 01 &middot; Trench ladder</span>
+          <h2 class="h2" id="ladderTitle">The deepest point in every ocean</h2>
+          <p class="lab-intro">Ten deeps, ranked by depth and drawn to the same scale. Select a row to read where it is, who measured it and what lives nearby.</p>
+        </div>
+        <label class="switch" for="everestToggle">
+          <input type="checkbox" id="everestToggle">
+          <span class="switch-ui" aria-hidden="true"></span>
+          <span>Show Everest at 8,849 m</span>
+        </label>
+      </div>
+
+      <div class="ladder" id="ladder" role="group" aria-label="Trenches ranked by depth">
+        <button class="ladder-row" type="button" data-name="Challenger Deep" data-loc="Mariana Trench &middot; Western Pacific &middot; 11.37&deg;N 142.59&deg;E" data-depth="10,935 &plusmn; 6 m" data-ocean="Pacific Ocean" data-survey="Six multibeam transects, June 2020" data-note="Named after HMS Challenger, whose 1875 sounding of 8,184 m was the first hint of the abyss. Trieste reached the floor in 1960; modern multibeam surveys place the deepest point at 10,935 &plusmn; 6 m." aria-pressed="true">
+          <span class="ladder-name"><b>Challenger Deep</b><small>Mariana Trench &middot; Pacific</small></span>
+          <span class="ladder-track"><i class="ladder-bar" style="--w:100%"></i><i class="ladder-everest" aria-hidden="true"></i></span>
+          <span class="ladder-val">10,935 m</span>
+        </button>
+        <button class="ladder-row" type="button" data-name="Horizon Deep" data-loc="Tonga Trench &middot; South Pacific &middot; 23.25&deg;S 174.73&deg;W" data-depth="10,823 &plusmn; 10 m" data-ocean="Pacific Ocean" data-survey="Multibeam sonar, Bongiovanni et al. 2022" data-note="The second-deepest point on Earth and the deepest in the Southern Hemisphere. Tonga&rsquo;s trenches sit at the collision of the Pacific and Indo-Australian plates; the seafloor here drops off faster than almost anywhere else." aria-pressed="false">
+          <span class="ladder-name"><b>Horizon Deep</b><small>Tonga Trench &middot; Pacific</small></span>
+          <span class="ladder-track"><i class="ladder-bar" style="--w:98.98%"></i><i class="ladder-everest" aria-hidden="true"></i></span>
+          <span class="ladder-val">10,823 m</span>
+        </button>
+        <button class="ladder-row" type="button" data-name="Emden Deep" data-loc="Philippine Trench &middot; Western Pacific &middot; 10.16&deg;N 126.59&deg;E" data-depth="about 10,540 m" data-ocean="Pacific Ocean" data-survey="Modern multibeam and submersible soundings" data-note="Also called the Galathea Deep, after the Danish expedition that sounded it in 1951. It is the third-deepest trench system on the planet and lies just east of the Philippines." aria-pressed="false">
+          <span class="ladder-name"><b>Emden Deep</b><small>Philippine Trench &middot; Pacific</small></span>
+          <span class="ladder-track"><i class="ladder-bar" style="--w:96.39%"></i><i class="ladder-everest" aria-hidden="true"></i></span>
+          <span class="ladder-val">10,540 m</span>
+        </button>
+        <button class="ladder-row" type="button" data-name="Scholl Deep" data-loc="Kermadec Trench &middot; South Pacific &middot; 30.5&deg;S 176.5&deg;W" data-depth="about 10,047 m" data-ocean="Pacific Ocean" data-survey="Multibeam sonar and lander surveys" data-note="The Kermadec Trench runs north-east from New Zealand&rsquo;s North Island. Its amphipods were among the first hadal animals tested for industrial pollutants, and every sample carried PCBs." aria-pressed="false">
+          <span class="ladder-name"><b>Scholl Deep</b><small>Kermadec Trench &middot; Pacific</small></span>
+          <span class="ladder-track"><i class="ladder-bar" style="--w:91.88%"></i><i class="ladder-everest" aria-hidden="true"></i></span>
+          <span class="ladder-val">10,047 m</span>
+        </button>
+        <button class="ladder-row" type="button" data-name="Izu-Ogasawara Trench" data-loc="Izu-Ogasawara Trench &middot; North-west Pacific &middot; 29.1&deg;N 142.9&deg;E" data-depth="about 9,826 m" data-ocean="Pacific Ocean" data-survey="Multibeam sonar, Bongiovanni et al. 2022" data-note="South of Japan and east of the Izu Islands. On 15 August 2022 a lander camera here filmed a juvenile snailfish at 8,336 m &mdash; the deepest fish ever recorded." aria-pressed="false">
+          <span class="ladder-name"><b>Izu-Ogasawara Trench</b><small>Izu-Ogasawara &middot; Pacific</small></span>
+          <span class="ladder-track"><i class="ladder-bar" style="--w:89.86%"></i><i class="ladder-everest" aria-hidden="true"></i></span>
+          <span class="ladder-val">9,826 m</span>
+        </button>
+        <button class="ladder-row" type="button" data-name="Kuril-Kamchatka Trench" data-loc="Kuril-Kamchatka Trench &middot; North-west Pacific &middot; 44.5&deg;N 151.0&deg;E" data-depth="about 9,604 m" data-ocean="Pacific Ocean" data-survey="Multibeam sonar, Bongiovanni et al. 2022" data-note="Stretches from Hokkaido to the Kamchatka Peninsula, framing the north-west Pacific. Snailfish and supergiant amphipods have both been recorded from its hadal floor." aria-pressed="false">
+          <span class="ladder-name"><b>Kuril-Kamchatka Trench</b><small>Kuril-Kamchatka &middot; Pacific</small></span>
+          <span class="ladder-track"><i class="ladder-bar" style="--w:87.83%"></i><i class="ladder-everest" aria-hidden="true"></i></span>
+          <span class="ladder-val">9,604 m</span>
+        </button>
+        <button class="ladder-row" type="button" data-name="Milwaukee Deep" data-loc="Puerto Rico Trench &middot; North Atlantic &middot; 19.71&deg;N 67.31&deg;W" data-depth="8,376 &plusmn; 5 m (CTD) &middot; 8,378 &plusmn; 5 m (sonar)" data-ocean="Atlantic Ocean" data-survey="EM124 multibeam and submersible CTD, 2019" data-shallow="true" data-note="Also called Brownson Deep, and the deepest point in the Atlantic Ocean. It sits at the boundary between the Caribbean Sea and the open Atlantic, north of Puerto Rico." aria-pressed="false">
+          <span class="ladder-name"><b>Milwaukee Deep</b><small>Puerto Rico Trench &middot; Atlantic</small></span>
+          <span class="ladder-track"><i class="ladder-bar" style="--w:76.60%"></i><i class="ladder-everest" aria-hidden="true"></i></span>
+          <span class="ladder-val">8,376 m</span>
+        </button>
+        <button class="ladder-row" type="button" data-name="Meteor Deep" data-loc="South Sandwich Trench &middot; South Atlantic &middot; 55.5&deg;S 26.2&deg;W" data-depth="8,265 &plusmn; 13 m" data-ocean="Atlantic Ocean" data-survey="EM124 multibeam sonar, Bongiovanni et al. 2022" data-shallow="true" data-note="The deepest point of the South Sandwich Trench. Because of the way the Southern Ocean is defined, the 2022 survey classifies Meteor Deep as lying in the Atlantic rather than the Southern Ocean." aria-pressed="false">
+          <span class="ladder-name"><b>Meteor Deep</b><small>South Sandwich Trench &middot; Atlantic</small></span>
+          <span class="ladder-track"><i class="ladder-bar" style="--w:75.58%"></i><i class="ladder-everest" aria-hidden="true"></i></span>
+          <span class="ladder-val">8,265 m</span>
+        </button>
+        <button class="ladder-row" type="button" data-name="Java Trench" data-loc="Java (Sunda) Trench &middot; Eastern Indian Ocean &middot; 11.12&deg;S 114.93&deg;E" data-depth="7,187 m (about 7,192 m in some surveys)" data-ocean="Indian Ocean" data-survey="Multibeam sonar; Five Deeps Expedition, April 2019" data-shallow="true" data-note="The deepest point in the Indian Ocean. Landers on the Five Deeps Expedition filmed a dumbo octopus at 6,957 m here in April 2019, the deepest octopus ever recorded." aria-pressed="false">
+          <span class="ladder-name"><b>Java Trench</b><small>Java Trench &middot; Indian</small></span>
+          <span class="ladder-track"><i class="ladder-bar" style="--w:65.72%"></i><i class="ladder-everest" aria-hidden="true"></i></span>
+          <span class="ladder-val">7,187 m</span>
+        </button>
+        <button class="ladder-row" type="button" data-name="Molloy Hole" data-loc="Fram Strait &middot; Arctic Ocean &middot; 79.19&deg;N 2.71&deg;E" data-depth="5,550 m (5,551 &plusmn; 14 m sonar)" data-ocean="Arctic Ocean" data-survey="EM124 multibeam and CTD, 2019" data-shallow="true" data-note="A narrow, steep-sided hole west of Svalbard and the deepest point in the Arctic Ocean. Its depth was confirmed by the Five Deeps Expedition in 2019." aria-pressed="false">
+          <span class="ladder-name"><b>Molloy Hole</b><small>Fram Strait &middot; Arctic</small></span>
+          <span class="ladder-track"><i class="ladder-bar" style="--w:50.75%"></i><i class="ladder-everest" aria-hidden="true"></i></span>
+          <span class="ladder-val">5,550 m</span>
+        </button>
+      </div>
+
+      <div class="ladder-detail">
+        <div>
+          <span class="mono-tag">Selected deep</span>
+          <h4 id="ldName">Challenger Deep</h4>
+          <p class="ld-loc" id="ldLoc">Mariana Trench &middot; Western Pacific &middot; 11.37&deg;N 142.59&deg;E</p>
+        </div>
+        <dl class="ld-stats">
+          <div><dt class="mono-tag">Depth</dt><dd><b id="ldDepth">10,935 &plusmn; 6 m</b></dd></div>
+          <div><dt class="mono-tag">Ocean</dt><dd><b id="ldOcean">Pacific Ocean</b></dd></div>
+          <div><dt class="mono-tag">Survey</dt><dd><b id="ldSurvey">Six multibeam transects, June 2020</b></dd></div>
+        </dl>
+        <p class="ld-note" id="ldNote">Named after HMS Challenger, whose 1875 sounding of 8,184 m was the first hint of the abyss. Trieste reached the floor in 1960; modern multibeam surveys place the deepest point at 10,935 &plusmn; 6 m.</p>
+      </div>
+      <p class="tmao-state" id="everestState" role="status" aria-live="polite">Everest is switched off. Turn it on to draw the mountain&rsquo;s 8,849 m down from the surface on every bar.</p>
+    </div>
+
+    <div class="lab lab--gap reveal" id="mapLab">
+      <div class="map-head">
+        <div class="lab-head lab-head--flush">
+          <span class="eyebrow">Interactive 02 &middot; Mapping scrubber</span>
+          <h2 class="h2" id="mapTitle">How much of the seafloor is on the map?</h2>
+          <p class="lab-intro">Each square in the grid is one percent of the ocean floor. Scrub through the GEBCO/Seabed 2030 milestones to see how many squares have been filled to modern standards.</p>
+        </div>
+        <div class="map-total">
+          <span class="mono-tag" id="mapYear">2026</span>
+          <b id="mapPct">28.7%</b>
+          <span>of the ocean floor mapped</span>
+        </div>
+      </div>
+
+      <input class="range" id="mapRange" type="range" min="0" max="4" step="1" value="4" aria-label="Year of Seabed 2030 mapping milestone">
+      <div class="map-ticks" id="mapTicks" aria-hidden="true"><span>2017</span><span>2022</span><span>2024</span><span>2025</span><span>2026</span></div>
+
+      <div class="map-grid-wrap">
+        <div>
+          <div class="map-grid" id="mapGrid" aria-hidden="true"></div>
+          <p class="map-pace" id="mapPace"></p>
+        </div>
+        <div>
+          <p class="map-note" id="mapNote" role="status" aria-live="polite"></p>
+          <dl class="map-facts">
+            <div><dt>Mapped area, est.</dt><dd id="mapArea">103.9 million km&sup2;</dd></div>
+            <div><dt>Added since 2017</dt><dd id="mapAdded">82.0 million km&sup2;</dd></div>
+            <div><dt>Still unmapped</dt><dd id="mapUnmapped">257.2 million km&sup2;</dd></div>
+          </dl>
+          <p class="map-pace" id="mapFacts2">For scale, the whole ocean floor is about 361 million km&sup2;. GEBCO_2026 counts about 104 million km&sup2; mapped, with almost 5 million km&sup2; added in the past year and 220 contributing organisations.</p>
+        </div>
+      </div>
+      <details class="model-note">
+        <summary>What &ldquo;mapped&rdquo; means here</summary>
+        <div class="model-body">
+          <p>Seabed 2030 counts a square of seafloor as mapped when it has been surveyed by modern multibeam sonar, or by an equivalent method, at a resolution that meets its technical standards &mdash; broadly a grid of about 100 metres or better in deep water. Satellite altimetry, which infers the shape of the seafloor from bumps in the sea surface, does not count: it gives a blurry view at best and misses seamounts and trenches.</p>
+          <p>The figures in the scrubber are the milestone announcements from 2017 to 2026. Percentages are rounded as published, and the area figures are calculated from them using a 361 million km&sup2; ocean. The 2030 deadline is four years after the 2026 milestone.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="atlasStory">
+  <div class="container">
+    <div class="split">
+      <aside class="split-side reveal">
+        <span class="eyebrow">Reading the map</span>
+        <h2 class="h2" id="atlasStory">A trench is a seam, not a hole.</h2>
+        <p>Most of the deep ocean is abyssal plain. The real extremes are narrow, and they run for thousands of kilometres along the edges of tectonic plates.</p>
+      </aside>
+      <div class="split-main reveal">
+        <p>Ocean trenches form where one plate of oceanic crust bends and slides beneath another. The Mariana Trench, where the Pacific Plate dives under the Philippine Sea Plate, is the deepest, but it is only one arc in a chain that runs from the Kuril Islands south past Japan, the Philippines and Tonga to New Zealand. The Tonga Trench alone is long enough to contain the Horizon Deep, the second-deepest point on Earth.</p>
+        <p>Because trenches are isolated from one another by shallower seafloor, hadal animals often evolve into endemic species &mdash; residents of a single trench. The same isolation applies to the water itself: each trench tends to have its own temperature, salinity and oxygen profile, and even a fraction of a degree matters to a snailfish living near its physiological limit.</p>
+        <h3>How deep numbers are made</h3>
+        <p>A depth is not a single fact. A ship sends sound pulses to the seafloor and times their return; the speed of sound depends on temperature, salinity and pressure, so the water column has to be measured as well. The deepest points have been revised repeatedly: the Challenger Deep was 10,916 m in 1960, about 10,994 m in some later estimates, and 10,935 &plusmn; 6 m in the 2021 survey using six independent multibeam transects (Greenaway et al., 2021). The uncertainty is now smaller than the height of a large building.</p>
+        <p>The 2022 survey of the deepest point in each ocean used a consistent method across all five oceans, which is why the ladder above uses its numbers and notes where older soundings differ. It also corrected a geographic detail: the Meteor Deep lies inside the Atlantic, not the Southern Ocean.</p>
+        <h3>Why map at all?</h3>
+        <p>Seabed mapping is infrastructure. Cable and pipeline routes are laid on it, tsunami models run on it, fisheries are managed with it, and the search for critical minerals is being argued over with reference to it. Yet as of 2026 only 28.7% of the ocean floor has been mapped to modern standards. More than 98% of the ocean&rsquo;s volume is water, of course, but the shape of the floor is what steers currents, funnels sediment and decides where life can settle. Every map is a first draft of a landscape that, as of now, mostly lives in the blank squares.</p>
+
+        <blockquote class="pullquote">
+          &ldquo;28.7% mapped in 2026. At the 2017&ndash;2026 average pace, the remaining 71.3% would take until about 2054.&rdquo;
+          <cite>Arithmetic &middot; Seabed 2030 milestones, 6% &rarr; 28.7% in nine years</cite>
+        </blockquote>
+      </div>
+    </div>
+
+    <div class="note-box reveal">
+      <h3>Sources &amp; further reading</h3>
+      <ol class="src-list">
+        <li><b>Nippon Foundation-GEBCO Seabed 2030 (20 April 2026).</b> <a href="https://seabed2030.org/2026/04/20/global-seabed-mapping-reaches-new-milestone-as-five-million-square-kilometres-added-in-a-year" target="_blank" rel="noopener">Global seabed mapping reaches new milestone as five million square kilometres added in a year.</a> <span>28.7% mapped, about 104 million km&sup2;, 220 contributing organisations</span></li>
+        <li><b>Greenaway, S. F. et al. (2021).</b> <a href="https://doi.org/10.1016/j.dsr.2021.103644" target="_blank" rel="noopener">High-resolution multibeam bathymetry of the deepest place in each ocean.</a> <span>Deep-Sea Research Part I, 178, 103644 &middot; Challenger Deep at 10,935 &plusmn; 6 m</span></li>
+        <li><b>Bongiovanni, C. et al. (2022).</b> <a href="https://doi.org/10.1002/gdj3.122" target="_blank" rel="noopener">High-resolution multibeam sonar bathymetry of the deepest place in each ocean.</a> <span>Geoscience Data Journal, 9, 108&ndash;123 &middot; doi:10.1002/gdj3.122</span></li>
+        <li><b>Nippon Foundation-GEBCO Seabed 2030.</b> <a href="https://seabed2030.org/" target="_blank" rel="noopener">The Seabed 2030 Project.</a> <span>seabed2030.org &middot; mandate, technical standards and annual GEBCO grid releases</span></li>
+        <li><b>NOAA Office of Ocean Exploration and Research.</b> <a href="https://oceanexplorer.noaa.gov/facts/explored.html" target="_blank" rel="noopener">How much of the ocean has been explored?</a> <span>oceanexplorer.noaa.gov &middot; context on exploration coverage</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="pre-footer">
+  <div class="container">
+    <div class="cta-band reveal">
+      <svg class="cta-sonar" viewBox="0 0 340 340" aria-hidden="true"><g fill="none" stroke="#A9F0E4"><circle cx="170" cy="170" r="40" stroke-opacity=".5"/><circle cx="170" cy="170" r="78" stroke-opacity=".35"/><circle cx="170" cy="170" r="116" stroke-opacity=".24" stroke-dasharray="4 8"/><circle cx="170" cy="170" r="154" stroke-opacity=".15"/></g><circle cx="170" cy="170" r="5" fill="#F0B35C"/></svg>
+      <div>
+        <span class="eyebrow">End of the brief</span>
+        <h2>Found a number that needs correcting?</h2>
+        <p>HADAL is a research brief built in public. If a sounding, a citation or a simulation is off, tell me and I will fix it.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn--solid" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Message me on WhatsApp</span></a>
+        <a class="btn" href="contact.html">Send a written note</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="index.html" aria-label="HADAL — home">
+          <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="31" r="21" fill="none" stroke="#2E7D7A" stroke-opacity=".45" stroke-width="2.4"/><circle cx="32" cy="31" r="14" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width="2"/><path d="M12 24h10l10 18 10-18h10" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="47" r="3.6" fill="#F0B35C"/></svg>
+          <span class="footer-word">HADAL<span>.</span></span>
+        </a>
+        <p>A research brief on the deepest ocean: four chapters, seven pages and three working models, from a 1960 steel sphere to the 2026 seabed map.</p>
+        <div class="footer-tags"><span>research.perplexity.ai</span><span>Oceanography</span><span>No trackers</span></div>
+      </div>
+      <div class="footer-col">
+        <h3>The brief</h3>
+        <ul>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="descent.html">01 &middot; Descent lab</a></li>
+          <li><a href="pressure.html">02 &middot; Pressure bench</a></li>
+          <li><a href="life.html">03 &middot; Field plates</a></li>
+          <li><a href="atlas.html">04 &middot; Atlas</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>More briefs</h3>
+        <ul>
+          <li><a href="../2026-12-29-waggle/index.html">WAGGLE &middot; 29 Dec</a></li>
+          <li><a href="../2026-12-27-mechane/index.html">MECHANE &middot; 27 Dec</a></li>
+          <li><a href="../2026-12-26-sett/index.html">SETT &middot; 26 Dec</a></li>
+          <li><a href="../portfolio/websites.html">Website register</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Studio</h3>
+        <ul>
+          <li><a href="../portfolio/index.html">Portfolio</a></li>
+          <li><a href="../index.html">All txiaiw sites</a></li>
+          <li><a href="../launcher.html">Multi-tab launcher</a></li>
+          <li><a href="robots.txt">robots.txt</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Message me on WhatsApp</span></a></li>
+          <li><a href="https://instagram.com/ngixiw" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg><span>Instagram &middot; @ngixiw</span></a></li>
+          <li><a href="mailto:txiaiw@gmail.com"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg><span>txiaiw@gmail.com</span></a></li>
+          <li><a href="contact.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg><span>Send a written note</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 txiaiw. All rights reserved.</span>
+      <span>HADAL · Issue 14 · 30 December 2026 · Set in Fraunces and JetBrains Mono after GT Canon and Berkeley Mono.</span>
+      <button class="legal-auto" type="button" data-theme-auto>Use system theme</button>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

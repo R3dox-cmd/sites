@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pressure bench — HADAL</title>
+<meta name="description" content="From beach to Challenger Deep: convert 1,086 bar into atmospheres, psi, megapascals and tonnes per cm², then crush a bottle, balloon, foam cup and steel sphere with Boyle’s law.">
+<meta name="author" content="txiaiw">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F6F5EE">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HADAL">
+<meta property="og:title" content="Pressure bench — HADAL">
+<meta property="og:description" content="From beach to Challenger Deep: convert 1,086 bar into atmospheres, psi, megapascals and tonnes per cm², then crush a bottle, balloon, foam cup and steel sphere with Boyle’s law.">
+<meta property="og:url" content="https://txiaiw.studio/2026-12-30-hadal/pressure.html">
+<meta property="og:image" content="https://txiaiw.studio/2026-12-30-hadal/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HADAL — the pressure bench and crush chamber">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pressure bench — HADAL">
+<meta name="twitter:description" content="From beach to Challenger Deep: convert 1,086 bar into atmospheres, psi, megapascals and tonnes per cm², then crush a bottle, balloon, foam cup and steel sphere with Boyle’s law.">
+<meta name="twitter:image" content="https://txiaiw.studio/2026-12-30-hadal/assets/img/og.png">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<script>
+(function(){var r=document.documentElement;r.classList.add('js');var t=null;try{t=localStorage.getItem('hadal-theme')}catch(e){}if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}r.dataset.theme=t;if(t==='dark'){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#07100F')}})();
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-pressure">
+<a class="skip" href="#main">Skip to content</a>
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.42 15.1L2 22l5.05-1.57A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 0 1 6.86 12.42 8.1 8.1 0 0 1-11.9 1.65l-.35-.3-3 .93.95-2.92-.32-.37A8.1 8.1 0 0 1 12.04 3.8Zm-3.1 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15s.93 2.5 1.06 2.67c.13.17 1.8 2.86 4.4 3.9 2.16.86 2.6.69 3.07.65.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.23-.06-.1-.24-.17-.5-.3-.26-.13-1.52-.75-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.09-.4-2.07-1.28-.77-.68-1.28-1.52-1.43-1.78-.15-.26-.02-.4.11-.53.12-.12.26-.3.39-.46.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5Z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="4.6"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.6 6 8.4 7 8.4-7"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.4 14.2A8.5 8.5 0 0 1 9.8 3.6 8.5 8.5 0 1 0 20.4 14.2Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v15M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5v5h5"/><path d="M4.6 10A8.2 8.2 0 1 1 5 15.6"/></g></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.8v14.4a.8.8 0 0 0 1.2.7l11.2-7.2a.8.8 0 0 0 0-1.4L8.2 4.1A.8.8 0 0 0 7 4.8Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6.4 4h3.8v16H6.4zM13.8 4h3.8v16h-3.8z"/></symbol>
+  </defs>
+</svg>
+<header class="site-header" id="top">
+  <div class="container header-in">
+    <a class="logo" href="index.html" aria-label="HADAL — home">
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="31" r="21" fill="none" stroke="#2E7D7A" stroke-opacity=".45" stroke-width="2.4"/><circle cx="32" cy="31" r="14" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width="2"/><path d="M12 24h10l10 18 10-18h10" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="47" r="3.6" fill="#F0B35C"/></svg>
+      <span class="logo-word">HADAL<span>.</span></span>
+      <span class="logo-tag">Research brief</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-link" href="index.html">Overview</a>
+      <a class="nav-link" href="descent.html">Descent</a>
+      <a class="nav-link" href="pressure.html" aria-current="page">Pressure</a>
+      <a class="nav-link" href="life.html">Life</a>
+      <a class="nav-link" href="atlas.html">Atlas</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <a class="btn btn--solid btn--sm header-wa" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span class="wa-long">Message me on WhatsApp</span><span class="wa-short">WhatsApp</span></a>
+      <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark theme"><svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg><svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuPanel" aria-label="Open menu"><span class="menu-bars" aria-hidden="true"><i></i><i></i></span><span class="menu-text">Menu</span></button>
+    </div>
+  </div>
+  <div class="menu-panel" id="menuPanel" hidden>
+    <nav aria-label="Mobile">
+        <a class="menu-link" href="index.html"><span class="menu-num" aria-hidden="true">01</span><span><span class="menu-name">Overview</span><span class="menu-note">The brief at a glance</span></span></a>
+        <a class="menu-link" href="descent.html"><span class="menu-num" aria-hidden="true">02</span><span><span class="menu-name">Descent</span><span class="menu-note">Trieste, ballast and hull stress</span></span></a>
+        <a class="menu-link" href="pressure.html" aria-current="page"><span class="menu-num" aria-hidden="true">03</span><span><span class="menu-name">Pressure</span><span class="menu-note">A tonne on every square centimetre</span></span></a>
+        <a class="menu-link" href="life.html"><span class="menu-num" aria-hidden="true">04</span><span><span class="menu-name">Life</span><span class="menu-note">Six plates and the TMAO curve</span></span></a>
+        <a class="menu-link" href="atlas.html"><span class="menu-num" aria-hidden="true">05</span><span><span class="menu-name">Atlas</span><span class="menu-note">Ten trenches and a blank map</span></span></a>
+        <a class="menu-link" href="contact.html"><span class="menu-num" aria-hidden="true">06</span><span><span class="menu-name">Contact</span><span class="menu-note">Send a note or a correction</span></span></a>
+    </nav>
+    <div class="menu-foot">
+      <a class="btn btn--solid btn--block" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Message me on WhatsApp</span></a>
+      <a class="btn btn--ghost btn--block" href="contact.html">Send a written note</a>
+      <a class="menu-meta" href="https://instagram.com/ngixiw" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg><span>@ngixiw on Instagram</span></a>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs reveal" aria-label="Breadcrumb"><a href="index.html">Overview</a><span aria-hidden="true">/</span><span aria-current="page">Pressure</span></nav>
+    <div class="dateline reveal">
+      <span class="kicker">Chapter 02 &middot; Pressure</span>
+      <span class="date">One atmosphere per ten metres</span>
+    </div>
+    <h1 class="hero-title reveal">A tonne on every square centimetre.</h1>
+    <p class="hero-deck reveal">Every ten metres of seawater adds roughly one atmosphere. Below, slide from the beach to the floor of the Challenger Deep, then place four familiar objects in a chamber that squeezes the air inside them.</p>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="benchTitle">
+  <div class="container">
+    <div class="lab reveal" id="pressureLab">
+      <div class="lab-head">
+        <span class="eyebrow">Interactive 01 &middot; Pressure bench</span>
+        <h2 class="h2" id="benchTitle">From the beach to 10,935 metres</h2>
+        <p class="lab-intro">Drag the slider or jump to a landmark. The six readouts are the same pressure written in different units; the note explains what is doing the squeezing at that depth.</p>
+      </div>
+      <div class="pl-grid">
+        <div class="pl-col">
+          <div class="pl-depth-row">
+            <span class="pl-depth" id="plDepthOut">0 m</span>
+            <span class="pl-landmark" id="plLandmark">Sea level</span>
+          </div>
+          <input class="range" id="plDepth" type="range" min="0" max="10935" step="1" value="0" aria-label="Depth in metres">
+          <div class="pl-scale" aria-hidden="true"><span>0 m</span><span>2,000</span><span>4,000</span><span>6,000</span><span>8,000</span><span>10,935 m</span></div>
+          <div class="pl-chips" role="group" aria-label="Depth landmarks">
+            <button class="chip-btn pl-chip" type="button" data-depth="0" data-name="Sea level" aria-pressed="true">Sea level</button>
+            <button class="chip-btn pl-chip" type="button" data-depth="200" data-name="Shelf edge">200 m &middot; shelf edge</button>
+            <button class="chip-btn pl-chip" type="button" data-depth="332" data-name="Deepest scuba">332 m &middot; scuba record</button>
+            <button class="chip-btn pl-chip" type="button" data-depth="1000" data-name="Last light">1,000 m &middot; last light</button>
+            <button class="chip-btn pl-chip" type="button" data-depth="3682" data-name="Average ocean depth">3,682 m &middot; average depth</button>
+            <button class="chip-btn pl-chip" type="button" data-depth="6000" data-name="Hadal zone">6,000 m &middot; hadal begins</button>
+            <button class="chip-btn pl-chip" type="button" data-depth="8336" data-name="Deepest fish">8,336 m &middot; deepest fish</button>
+            <button class="chip-btn pl-chip" type="button" data-depth="8849" data-name="Height of Everest">8,849 m &middot; Everest</button>
+            <button class="chip-btn pl-chip" type="button" data-depth="10935" data-name="Challenger Deep">10,935 m &middot; Challenger Deep</button>
+          </div>
+          <p class="pl-note" id="plNote" role="status" aria-live="polite">At sea level the air already presses down with 1.01 bar &mdash; about one kilogram on every square centimetre. Everything below adds to it.</p>
+        </div>
+        <div class="pl-col">
+          <div class="pl-readouts">
+            <div><dt>Bar</dt><dd><b id="plBar">1.01</b>bar</dd></div>
+            <div><dt>Atmospheres</dt><dd><b id="plAtm">1.0</b>atm</dd></div>
+            <div><dt>Pounds per inch&sup2;</dt><dd><b id="plPsi">14.7</b>psi</dd></div>
+            <div><dt>Megapascals</dt><dd><b id="plMpa">0.10</b>MPa</dd></div>
+            <div><dt>Tonnes per cm&sup2;</dt><dd><b id="plKgcm">0.01</b>t/cm&sup2;</dd></div>
+            <div><dt>Depth in feet</dt><dd><b id="plFeet">0</b>ft</dd></div>
+          </div>
+          <div class="note-box bench-note">
+            <p><b>Reading the numbers.</b> 1 bar = 100 kPa &asymp; 0.987 atm &asymp; 14.50 psi &asymp; 1.020 kilograms-force per square centimetre (0.00102 tonnes-force per cm&sup2;). The model uses the commonly cited 1,086 bar at 10,935 m, which corresponds to an average density of about 1,012 kg/m&sup3; over the column.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lab lab--gap reveal" id="crushLab">
+      <div class="lab-head">
+        <span class="eyebrow">Interactive 02 &middot; Crush chamber</span>
+        <h2 class="h2" id="labTitle2">What pressure does to the air inside things</h2>
+        <p class="lab-intro">Boyle&rsquo;s law says the volume of a fixed amount of gas is inversely proportional to pressure. Choose an object, then lower the chamber from the surface to the bottom of the trench.</p>
+      </div>
+      <div class="pl-grid">
+        <div class="pl-col">
+          <span class="mono-tag">Choose an object</span>
+          <div class="crush-objects" role="group" aria-label="Object in the chamber">
+            <button class="chip-btn crush-btn" type="button" data-obj="bottle" aria-pressed="true">Sealed bottle &middot; 1 L air</button>
+            <button class="chip-btn crush-btn" type="button" data-obj="balloon" aria-pressed="false">Balloon &middot; 2 L air</button>
+            <button class="chip-btn crush-btn" type="button" data-obj="cup" aria-pressed="false">Foam cup</button>
+            <button class="chip-btn crush-btn" type="button" data-obj="steel" aria-pressed="false">Steel sphere</button>
+          </div>
+          <div class="crush-stage" aria-hidden="true">
+            <div class="crush-water"></div>
+            <span class="crush-depth-tag" id="crushDepthTag">0 m &middot; 1.0 atm</span>
+            <div class="crush-floor"></div>
+            <div class="crush-obj">
+              <svg class="crush-shape is-on" data-shape="bottle" viewBox="0 0 150 190" aria-hidden="true">
+                <rect x="58" y="6" width="34" height="18" rx="4" fill="#F0B35C" stroke="#F0B35C" stroke-width="2"/>
+                <path d="M 61 24 C 61 42, 46 44, 40 62 C 34 78, 34 100, 34 120 L 34 174 C 34 183, 40 188, 48 188 L 102 188 C 110 188, 116 183, 116 174 L 116 120 C 116 100, 116 78, 110 62 C 104 44, 89 42, 89 24 Z" fill="#0F3B40" fill-opacity=".72" stroke="#A9F0E4" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M 44 118 L 106 118 L 106 168 L 44 168 Z" fill="#7FD9CC" fill-opacity=".14" stroke="#7FD9CC" stroke-opacity=".5" stroke-width="1.5"/>
+                <path d="M 48 118 L 50 72 M 44 176 L 44 124" stroke="#DDF5EE" stroke-opacity=".45" stroke-width="2.4" stroke-linecap="round"/>
+                <line x1="50" y1="132" x2="100" y2="132" stroke="#A9F0E4" stroke-opacity=".45" stroke-width="1.4"/><line x1="50" y1="143" x2="86" y2="143" stroke="#A9F0E4" stroke-opacity=".45" stroke-width="1.4"/>
+              </svg>
+              <svg class="crush-shape" data-shape="balloon" viewBox="0 0 150 190" aria-hidden="true">
+                <path d="M 75 4 C 118 4, 141 44, 141 86 C 141 128, 112 164, 82 170 L 75 184 L 68 170 C 38 164, 9 128, 9 86 C 9 44, 32 4, 75 4 Z" fill="#0F3B40" fill-opacity=".72" stroke="#A9F0E4" stroke-width="3"/>
+                <path d="M 75 184 C 86 196, 62 200, 74 212" fill="none" stroke="#F0B35C" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M 38 50 C 48 26, 72 18, 92 24" fill="none" stroke="#DDF5EE" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+                <ellipse cx="75" cy="90" rx="42" ry="48" fill="none" stroke="#7FD9CC" stroke-opacity=".3" stroke-width="1.5" stroke-dasharray="3 6"/>
+              </svg>
+              <svg class="crush-shape" data-shape="cup" viewBox="0 0 150 190" aria-hidden="true">
+                <path d="M 32 22 L 118 22 L 100 178 C 99 185, 93 188, 86 188 L 64 188 C 57 188, 51 185, 50 178 Z" fill="#0F3B40" fill-opacity=".8" stroke="#A9F0E4" stroke-width="3" stroke-linejoin="round"/>
+                <ellipse cx="75" cy="22" rx="43" ry="10" fill="#0A2428" stroke="#A9F0E4" stroke-width="2.6"/>
+                <path d="M 36 52 L 114 52 M 42 86 L 108 86 M 48 120 L 102 120 M 54 152 L 96 152" stroke="#7FD9CC" stroke-opacity=".35" stroke-width="1.6"/>
+                <path d="M 44 60 L 56 164" stroke="#DDF5EE" stroke-opacity=".35" stroke-width="2.4" stroke-linecap="round"/>
+                <text x="75" y="114" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#A9F0E4" fill-opacity=".8" letter-spacing="1">FOAM</text>
+              </svg>
+              <svg class="crush-shape" data-shape="steel" viewBox="0 0 150 190" aria-hidden="true">
+                <circle cx="75" cy="102" r="74" fill="#0D3034" stroke="#A9F0E4" stroke-width="3.2"/>
+                <circle cx="75" cy="102" r="52" fill="#061315" stroke="#A9F0E4" stroke-width="2.6"/>
+                <path d="M 26 70 A 56 56 0 0 1 76 42" fill="none" stroke="#DDF5EE" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+                <path d="M 118 134 A 56 56 0 0 1 82 162" fill="none" stroke="#F0B35C" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/>
+                <line x1="75" y1="28" x2="75" y2="176" stroke="#7FD9CC" stroke-opacity=".28" stroke-width="1.4" stroke-dasharray="3 5"/>
+              </svg>
+            </div>
+          </div>
+          <div class="crush-readout">
+            <div><span class="mono-tag" id="crushVolLabel">Gas volume</span><b id="crushVol">1.000 L</b></div>
+            <div><span class="mono-tag">Squeeze factor</span><b id="crushRatio">1 : 1</b></div>
+          </div>
+        </div>
+        <div class="pl-col">
+          <div class="pl-depth-row">
+            <span class="pl-depth" id="crushDepth">0 m</span>
+            <span class="pl-landmark" id="crushObjName">Sealed bottle</span>
+          </div>
+          <input class="range" id="crushRange" type="range" min="0" max="10935" step="5" value="0" aria-label="Chamber depth in metres">
+          <div class="pl-scale" aria-hidden="true"><span>Surface</span><span>3,682</span><span>6,000</span><span>8,336</span><span>10,935 m</span></div>
+          <div class="pl-chips" role="group" aria-label="Chamber depth presets">
+            <button class="chip-btn crush-chip" type="button" data-depth="0">Surface</button>
+            <button class="chip-btn crush-chip" type="button" data-depth="1000">1,000 m</button>
+            <button class="chip-btn crush-chip" type="button" data-depth="3682">3,682 m</button>
+            <button class="chip-btn crush-chip" type="button" data-depth="6000">6,000 m</button>
+            <button class="chip-btn crush-chip" type="button" data-depth="8336">8,336 m</button>
+            <button class="chip-btn crush-chip" type="button" data-depth="10935">10,935 m</button>
+          </div>
+          <p class="crush-verdict" id="crushVerdict" role="status" aria-live="polite">A sealed one-litre bottle of air at the surface. Lower the chamber and the gas inside has nowhere to go.</p>
+        </div>
+      </div>
+      <details class="model-note">
+        <summary>How the crush chamber works</summary>
+        <div class="model-body">
+          <p>For the bottle and balloon we assume the air behaves as an ideal gas at constant temperature: <code>V = V&#8320; / (1 + z/10)</code>, where <code>z</code> is depth in metres and the denominator is the pressure in atmospheres. That is Boyle&rsquo;s law with one atmosphere added every ten metres. At 10,935 m the squeeze factor is about 1,095, so 1 litre of air would occupy roughly 0.9 millilitres.</p>
+          <p>A real sealed glass bottle does not shrink &mdash; it implodes and fills with water long before the bottom, because the pressure difference across its wall reaches tens of bar within a few hundred metres. A balloon collapses as its gas compresses; a foam cup shrinks because gas trapped in its foam cells is forced out and the plastic does not spring back. Steel is treated separately: it compresses by only about 0.07% at full ocean pressure.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="pressureStory">
+  <div class="container">
+    <div class="split">
+      <aside class="split-side reveal">
+        <span class="eyebrow">The arithmetic</span>
+        <h2 class="h2" id="pressureStory">Ten metres, one atmosphere, no exceptions.</h2>
+        <p>Pressure is weight: the mass of everything above you, pressed onto every centimetre below.</p>
+      </aside>
+      <div class="split-main reveal">
+        <p>Air has weight. At sea level the atmosphere presses down with 101,325 pascals, or 1.01325 bar, which is why a barometer reads about 1 bar on a calm day. Water is roughly 800 times denser than air, so a column of seawater only ten metres tall weighs the same as the whole atmosphere above it. Add ten metres of depth and you add one atmosphere. Add 10,000 metres and you have added a thousand.</p>
+        <p>The exact pressure depends on the density of the water above, and density changes with temperature, salinity and pressure itself. Cold, salty water is denser; deep water is slightly compressed. That is why the pressure at 10,935 metres is commonly quoted as 1,086 bar rather than the 1,095 bar you would get by multiplying ten metres per atmosphere. The difference is about 1%, which matters to an engineer and hardly at all to the fish.</p>
+        <h3>What the pressure does &mdash; and does not do</h3>
+        <p>Pressure acts in every direction at once. It crushes hollow things because the inside and outside no longer balance: a sealed bottle at 1,000 metres has roughly 100 bar outside and 1 bar inside. It does not crush solid steel or turn water into a solid, and it does not squash a fish the way a boot squashes a paper cup. A fish&rsquo;s tissues are mostly water, which is nearly incompressible; what pressure actually attacks is the delicate shape of proteins and cell membranes. That is the problem life has to solve, and the subject of the next chapter.</p>
+        <h3>The scale, written down</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>Pressure at selected depths &middot; model values</caption>
+            <thead><tr><th scope="col">Depth</th><th scope="col">Bar</th><th scope="col">Atmospheres</th><th scope="col">In the water column</th></tr></thead>
+            <tbody>
+              <tr><td>0 m</td><td>1.01</td><td>1.0</td><td>Sea level</td></tr>
+              <tr><td>10 m</td><td>2.01</td><td>2.0</td><td>One extra atmosphere</td></tr>
+              <tr><td>100 m</td><td>10.9</td><td>10.8</td><td>Recreational scuba limit is 40 m</td></tr>
+              <tr><td>332 m</td><td>34.0</td><td>33.5</td><td>Deepest scuba dive, Ahmed Gabr, 2014</td></tr>
+              <tr><td>1,000 m</td><td>100.2</td><td>98.9</td><td>Sunlight gone; bathypelagic zone</td></tr>
+              <tr><td>3,682 m</td><td>366.3</td><td>361.5</td><td>Average ocean depth</td></tr>
+              <tr><td>6,000 m</td><td>596.4</td><td>588.6</td><td>Top of the hadal zone</td></tr>
+              <tr><td>8,849 m</td><td>878.8</td><td>867.3</td><td>Height of Everest, measured downward</td></tr>
+              <tr><td>10,935 m</td><td>1,086</td><td>1,072</td><td>Challenger Deep</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-footnote">Values use <i>P</i> = 1.01325 + 1,084.99 &times; <i>z</i> / 10,935 bar. At 10,935 m that is 108.6 MPa, 15,751 psi or 11.07 tonnes-force per square centimetre.</p>
+      </div>
+    </div>
+
+    <div class="note-box reveal">
+      <h3>Sources for this chapter</h3>
+      <ol class="src-list">
+        <li><b>NOAA Office of Ocean Exploration and Research.</b> <a href="https://oceanexplorer.noaa.gov/facts/pressure.html" target="_blank" rel="noopener">How does pressure change with ocean depth?</a> <span>oceanexplorer.noaa.gov &middot; one atmosphere per ten metres</span></li>
+        <li><b>Guinness World Records.</b> <a href="https://www.guinnessworldrecords.com/world-records/deepest-scuba-dive-male" target="_blank" rel="noopener">Deepest scuba dive (male): Ahmed Gabr, 332 m.</a> <span>Red Sea, Egypt &middot; 18 September 2014</span></li>
+        <li><b>Greenaway, S. F. et al. (2021).</b> <a href="https://doi.org/10.1016/j.dsr.2021.103644" target="_blank" rel="noopener">High-resolution multibeam bathymetry of the deepest place in each ocean.</a> <span>Deep-Sea Research Part I, 178, 103644</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="pre-footer">
+  <div class="container">
+    <div class="cta-band reveal">
+      <svg class="cta-sonar" viewBox="0 0 340 340" aria-hidden="true"><g fill="none" stroke="#A9F0E4"><circle cx="170" cy="170" r="40" stroke-opacity=".5"/><circle cx="170" cy="170" r="78" stroke-opacity=".35"/><circle cx="170" cy="170" r="116" stroke-opacity=".24" stroke-dasharray="4 8"/><circle cx="170" cy="170" r="154" stroke-opacity=".15"/></g><circle cx="170" cy="170" r="5" fill="#F0B35C"/></svg>
+      <div>
+        <span class="eyebrow">Next chapter &middot; 03 Life</span>
+        <h2>How do you build a fish that survives 800 bar?</h2>
+        <p>Meet six hadal residents, then find out why the chemistry works down to about 8,200 metres &mdash; and not much further.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn--solid" href="life.html">Open the field plates <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn" href="atlas.html">Jump to the atlas</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="index.html" aria-label="HADAL — home">
+          <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="31" r="21" fill="none" stroke="#2E7D7A" stroke-opacity=".45" stroke-width="2.4"/><circle cx="32" cy="31" r="14" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width="2"/><path d="M12 24h10l10 18 10-18h10" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="47" r="3.6" fill="#F0B35C"/></svg>
+          <span class="footer-word">HADAL<span>.</span></span>
+        </a>
+        <p>A research brief on the deepest ocean: four chapters, seven pages and three working models, from a 1960 steel sphere to the 2026 seabed map.</p>
+        <div class="footer-tags"><span>research.perplexity.ai</span><span>Oceanography</span><span>No trackers</span></div>
+      </div>
+      <div class="footer-col">
+        <h3>The brief</h3>
+        <ul>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="descent.html">01 &middot; Descent lab</a></li>
+          <li><a href="pressure.html">02 &middot; Pressure bench</a></li>
+          <li><a href="life.html">03 &middot; Field plates</a></li>
+          <li><a href="atlas.html">04 &middot; Atlas</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>More briefs</h3>
+        <ul>
+          <li><a href="../2026-12-29-waggle/index.html">WAGGLE &middot; 29 Dec</a></li>
+          <li><a href="../2026-12-27-mechane/index.html">MECHANE &middot; 27 Dec</a></li>
+          <li><a href="../2026-12-26-sett/index.html">SETT &middot; 26 Dec</a></li>
+          <li><a href="../portfolio/websites.html">Website register</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Studio</h3>
+        <ul>
+          <li><a href="../portfolio/index.html">Portfolio</a></li>
+          <li><a href="../index.html">All txiaiw sites</a></li>
+          <li><a href="../launcher.html">Multi-tab launcher</a></li>
+          <li><a href="robots.txt">robots.txt</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Message me on WhatsApp</span></a></li>
+          <li><a href="https://instagram.com/ngixiw" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg><span>Instagram &middot; @ngixiw</span></a></li>
+          <li><a href="mailto:txiaiw@gmail.com"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg><span>txiaiw@gmail.com</span></a></li>
+          <li><a href="contact.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg><span>Send a written note</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 txiaiw. All rights reserved.</span>
+      <span>HADAL · Issue 14 · 30 December 2026 · Set in Fraunces and JetBrains Mono after GT Canon and Berkeley Mono.</span>
+      <button class="legal-auto" type="button" data-theme-auto>Use system theme</button>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/919871222693?text=Hi%20txiaiw%20%E2%80%94%20I%20found%20HADAL%2C%20your%20research%20brief%20on%20the%20deepest%20ocean%2C%20and%20would%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Message me on WhatsApp (opens in a new tab)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
